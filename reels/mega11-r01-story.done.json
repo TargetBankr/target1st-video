@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "title": "Haryana Group D Practice Set 2 (Haryana GK, Indian GK, Science) · भाग 1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 11",
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "इस प्रश्न का जवाब आता है? आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "इस प्रश्न का जवाब आता है?",
+  "intro_small": "जवाब सोचिए, फिर मिलाइए",
+  "promo": true,
+  "reel_of": "1/10",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "हरियाणा में सरस्वती नदी के पुनरुद्धार से जुड़ा प्रमुख स्थल किस जिले में है?",
+   "options": [
+    "यमुनानगर",
+    "सिरसा",
+    "फतेहाबाद",
+    "महेंद्रगढ़"
+   ],
+   "answer": "A",
+   "points": [
+    "यमुनानगर के आदि बद्री क्षेत्र को सरस्वती उद्गम से जोड़ा जाता है।",
+    "प्राचीन सरस्वती नदी मार्ग के पुनर्जीवन पर कार्य चल रहा है।",
+    "यह क्षेत्र हरियाणा के धार्मिक व ऐतिहासिक महत्व से जुड़ा है।"
+   ],
+   "trick": "सरस्वती पुनरुद्धार की शुरुआत यमुनानगर से जुड़ती है।"
+  }
+ ]
+}

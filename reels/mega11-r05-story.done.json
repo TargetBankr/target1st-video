@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "title": "Haryana Group D Practice Set 2 (Haryana GK, Indian GK, Science) · भाग 5",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 11",
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "इस प्रश्न का जवाब आता है? आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "इस प्रश्न का जवाब आता है?",
+  "intro_small": "जवाब सोचिए, फिर मिलाइए",
+  "promo": true,
+  "reel_of": "5/10",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "भारत में 'राष्ट्रीय युवा दिवस' किसकी जयंती पर मनाया जाता है?",
+   "options": [
+    "स्वामी विवेकानंद",
+    "सुभाष चंद्र बोस",
+    "भगत सिंह",
+    "सरदार पटेल"
+   ],
+   "answer": "A",
+   "points": [
+    "12 जनवरी को स्वामी विवेकानंद की जयंती पर राष्ट्रीय युवा दिवस होता है।",
+    "उन्होंने 1893 के शिकागो विश्व धर्म संसद में भारत का प्रतिनिधित्व किया।",
+    "युवाओं को आत्मविश्वास और सेवा के लिए प्रेरित करना उद्देश्य है।"
+   ],
+   "trick": "12 जनवरी विवेकानंद जयंती युवा दिवस है।"
+  }
+ ]
+}

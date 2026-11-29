@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "title": "Haryana Group D Practice Set 2 (Haryana GK, Indian GK, Science) · भाग 2",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 11",
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए! आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए!",
+  "intro_small": "परीक्षा जैसा प्रश्न",
+  "promo": true,
+  "reel_of": "2/10",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "हरियाणा में 'मोरनी' क्षेत्र किस प्रकार की जलवायु और भूगोल रखता है?",
+   "options": [
+    "पहाड़ी और वन्य",
+    "रेगिस्तानी टीले",
+    "तटीय मैदानी",
+    "द्वीपीय क्षेत्र"
+   ],
+   "answer": "A",
+   "points": [
+    "मोरनी पंचकूला के पास शिवालिक पहाड़ियों में स्थित है।",
+    "यहाँ घने वन, पहाड़ी ढलान और शांत वातावरण मिलता है।",
+    "यह हरियाणा का एकमात्र हिल स्टेशन क्षेत्र माना जाता है।"
+   ],
+   "trick": "मोरनी पहाड़ी व वन क्षेत्र है।"
+  }
+ ]
+}
