@@ -30,6 +30,15 @@ Repo variables (Settings > Secrets and variables > Actions > Variables):
 - `SCHEDULED_POSTING = true` turns timed posting on.
 - `IG_PAUSED = true` stops all posting.
 
+## 3B · Post to Facebook
+
+**3B · Post to Facebook** posts the same reels and stories to the Target1st Facebook Page, in the same slots. It's separate from Instagram (own list `fb/posted.json`, own switches), so if one breaks the other keeps going. It starts from the oldest reel.
+
+Secrets: `FB_PAGE_TOKEN` (Page token) and `FB_PAGE_ID`. Variables:
+- `FB_SCHEDULED_POSTING = true` turns timed posting on.
+- `FB_PAUSED = true` stops Facebook posting only.
+- `FB_CAPTION_LINE` (optional) adds one extra last line to every Facebook caption, for example the notes/mocks links.
+
 YouTube upload is always done by hand.
 
 ## Folders
@@ -43,6 +52,7 @@ YouTube upload is always done by hand.
 | `build.py`, `fx.py` | the video builder |
 | `tools/` | the reel maker, the Instagram poster and the Gemini makers |
 | `assets/` | QR images, music |
-| `ig/posted.json` | what has already been posted (the workflow updates it) |
+| `ig/posted.json` | what has already been posted to Instagram (the workflow updates it) |
+| `fb/posted.json` | what has already been posted to Facebook |
 
 Other workflows: **Tool · Delete files** (bulk delete, for example `jsons/*.done.json`) and **Tool · Refresh Instagram token** (runs by itself every 2 weeks).

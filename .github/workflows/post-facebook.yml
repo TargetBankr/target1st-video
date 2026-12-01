@@ -1,0 +1,106 @@
+name: "3B · Post to Facebook"
+
+# Posts the SAME finished reels and stories (made by "2 · Build video + reels + stories") to the Target1st Facebook Page.
+# Fully separate from "3 · Post to Instagram": own list (fb/posted.json), own switches. One breaking never stops the other.
+# Facebook starts from the OLDEST reel, so every reel already on Instagram also reaches Facebook, one by one.
+#
+# Run it yourself: Actions > 3B · Post to Facebook > Run workflow
+#   tag     = empty (oldest reel not on Facebook yet) or a release tag
+#   dry_run = true  -> checks the token and the Page and shows the caption, posts NOTHING (default)
+#             false -> really posts
+#
+# Repository VARIABLES (Settings > Secrets and variables > Actions > Variables):
+#   FB_SCHEDULED_POSTING = true   timed posting: reels 8:00, 13:00, 19:30 and stories 9:30, 14:30, 21:00 (India time),
+#                                 same slots and same "make up a late tick" logic as Instagram (tools/due_kinds.py --platform fb)
+#   FB_PAUSED            = true   emergency stop for Facebook only (manual runs too)
+#   FB_CAPTION_LINE      = text   optional extra last line on every Facebook reel caption (links are allowed on Facebook)
+#
+# Needs the repository SECRETS  FB_PAGE_TOKEN  (Page access token, or a user token that manages the Page)  and  FB_PAGE_ID.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to post. Empty = oldest reel not on Facebook yet"
+        required: false
+        default: ""
+      dry_run:
+        description: "true = only check, post nothing. false = really post"
+        required: false
+        default: "true"
+      kind:
+        description: "With an empty tag: post the oldest reel or the oldest story not on Facebook yet"
+        type: choice
+        default: "reel"
+        options: [reel, story]
+
+  schedule:
+    - cron: "37 * * * *"     # every hour at :37 (Instagram runs at :07); tools/due_kinds.py decides what is due
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post-facebook
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    if: ${{ vars.FB_PAUSED != 'true' && (github.event_name != 'schedule' || vars.FB_SCHEDULED_POSTING == 'true') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 300      # due_kinds.py reads the git history of fb/posted.json
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Post what is due
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_CAPTION_LINE: ${{ vars.FB_CAPTION_LINE }}
+          TAG: ${{ inputs.tag }}
+          INPUT_KIND: ${{ inputs.kind }}
+          DRY: ${{ github.event_name == 'schedule' && 'false' || inputs.dry_run }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "schedule" ]; then
+            kinds=$(python tools/due_kinds.py --platform fb)
+            if [ -z "$kinds" ]; then echo "Nothing is due right now."; exit 0; fi
+          else
+            kinds="${INPUT_KIND:-reel}"
+          fi
+          rc=0
+          for kind in $kinds; do
+            echo "=== $kind ==="
+            args=(--kind "$kind")
+            if [ -n "$TAG" ]; then args+=(--tag "$TAG"); fi
+            if [ "$DRY" != "false" ]; then args+=(--dry-run); fi
+            if [ "$EVENT" = "schedule" ]; then args+=(--if-empty-ok); fi
+            python -u tools/fb_publish.py "${args[@]}" || { echo "::error::posting a $kind to Facebook failed (see above)"; rc=1; }
+          done
+          exit $rc
+
+      - name: Remember what was posted
+        if: ${{ always() && (github.event_name == 'schedule' || inputs.dry_run == 'false') }}
+        run: |
+          if [ -n "$(git status --porcelain fb/posted.json)" ]; then
+            git config user.name "target1st-bot"
+            git config user.email "bot@users.noreply.github.com"
+            git add fb/posted.json
+            # tools/due_kinds.py --platform fb reads these lines ("mark fb reel as posted" / "mark fb story as posted")
+            added=$(git diff --cached -U0 fb/posted.json | grep '^+ ' || true)
+            msg="Facebook: marked as posted"
+            if echo "$added" | grep -q -- '-story'; then msg="$msg"$'\n\n'"mark fb story as posted"; fi
+            if echo "$added" | grep -v -- '-story' | grep -q '[a-z0-9]'; then msg="$msg"$'\n\n'"mark fb reel as posted"; fi
+            git commit -m "$msg"
+            for i in 1 2 3 4 5; do
+              git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break
+              sleep $((i * 5))
+            done
+          fi
