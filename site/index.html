@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Target1st Reels</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#f6f4f1;--card:#fff;--ink:#1d1b19;--mute:#6f6a64;--line:#e6e1da;--brand:#f25c05;--brand-ink:#fff;--ok:#1f8a4c;--chip:#efeae4}
+@media (prefers-color-scheme:dark){:root{--bg:#141210;--card:#1f1c19;--ink:#f1ece6;--mute:#a39b92;--line:#332e29;--chip:#2a2622}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px 10px}
+h1{margin:0 0 8px;font-size:18px;display:flex;align-items:center;gap:8px}
+h1 b{color:var(--brand)}
+h1 small{font-weight:400;color:var(--mute);font-size:13px;margin-left:auto}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+select,input[type=search]{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0}
+select{flex:1 1 160px}input[type=search]{flex:2 1 160px}
+.seg{display:flex;background:var(--chip);border-radius:10px;padding:3px}
+.seg button{font:inherit;border:0;background:none;color:var(--mute);padding:5px 12px;border-radius:8px;cursor:pointer}
+.seg button.on{background:var(--card);color:var(--ink);font-weight:600;box-shadow:0 1px 2px #0002}
+label.tg{display:flex;gap:6px;align-items:center;color:var(--mute);font-size:14px;cursor:pointer}
+main{max-width:760px;margin:0 auto;padding:12px 16px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
+.card.done{opacity:.55}
+.top{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.ttl{font-weight:650}
+.kind{font-size:12px;padding:2px 8px;border-radius:99px;background:var(--chip);color:var(--mute)}
+.kind.story{background:#fde7d9;color:#a33f00}
+@media (prefers-color-scheme:dark){.kind.story{background:#3b2414;color:#ffb27f}}
+.badges{margin-left:auto;display:flex;gap:6px;font-size:12px;color:var(--mute)}
+.badges span.y{color:var(--ok);font-weight:600}
+.cap{white-space:pre-wrap;margin:10px 0;padding:10px;background:var(--bg);border-radius:10px;font-size:14px;max-height:7.5em;overflow:hidden;position:relative;cursor:pointer}
+.cap.open{max-height:none}
+.cap:not(.open)::after{content:"";position:absolute;inset:auto 0 0 0;height:2.2em;background:linear-gradient(transparent,var(--bg))}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px;border-radius:10px;cursor:pointer;text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+.btn.main{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.btn.ok{color:var(--ok);border-color:var(--ok)}
+video{width:100%;max-height:420px;border-radius:10px;background:#000;margin-top:10px}
+.meta{color:var(--mute);font-size:12px;margin-top:4px}
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:99px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <h1><b>Target1st</b> Reels <small id="count"></small></h1>
+  <div class="row">
+    <select id="group"></select>
+    <input id="q" type="search" placeholder="Search caption…">
+  </div>
+  <div class="row" style="margin-top:8px">
+    <div class="seg" id="kind"><button data-k="reel" class="on">Reels</button><button data-k="story">Stories</button><button data-k="all">All</button></div>
+    <label class="tg"><input type="checkbox" id="hide"> Hide done</label>
+    <label class="tg" id="extraWrap" hidden><input type="checkbox" id="extra" checked> Add links line</label>
+  </div>
+</header>
+<main id="list"><p class="empty">Loading…</p></main>
+<div id="toast"></div>
+<script>
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+let data = {items: [], extra: ""}, kind = store.get("kind", "reel"), done = new Set(store.get("done", []));
+
+function toast(t){ const e = $("#toast"); e.textContent = t; e.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove("on"), 1400); }
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function captionFor(it){ return it.caption + (data.extra && $("#extra").checked && it.kind === "reel" ? "\n\n" + data.extra : ""); }
+
+async function copy(text){
+  try{ await navigator.clipboard.writeText(text); }
+  catch(e){ const t = document.createElement("textarea"); t.value = text; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); }
+  toast("Caption copied");
+}
+
+function render(){
+  const g = $("#group").value, q = $("#q").value.trim().toLowerCase(), hide = $("#hide").checked;
+  const rows = data.items.filter(it =>
+    (g === "*" || it.group === g) && (kind === "all" || it.kind === kind) &&
+    (!hide || !done.has(it.tag)) && (!q || it.caption.toLowerCase().includes(q) || it.tag.includes(q)));
+  $("#count").textContent = rows.length + " shown";
+  if (!rows.length){ $("#list").innerHTML = '<p class="empty">Nothing here.</p>'; return; }
+  $("#list").innerHTML = rows.map((it, i) => `
+    <div class="card ${done.has(it.tag) ? "done" : ""}" data-i="${data.items.indexOf(it)}">
+      <div class="top">
+        <span class="ttl">${esc(it.group)} · भाग ${it.part}</span>
+        <span class="kind ${it.kind}">${it.kind}</span>
+        <span class="badges"><span class="${it.ig ? "y" : ""}">IG ${it.ig ? "✓" : "–"}</span><span class="${it.fb ? "y" : ""}">FB ${it.fb ? "✓" : "–"}</span></span>
+      </div>
+      <div class="meta">${new Date(it.created).toLocaleDateString("en-IN", {day:"numeric", month:"short"})} · ${it.mb} MB</div>
+      ${it.kind === "reel" ? `<div class="cap">${esc(captionFor(it))}</div>` : ""}
+      <div class="btns">
+        <a class="btn main" href="${esc(it.video)}" download>⬇ Download</a>
+        ${it.kind === "reel" ? `<button class="btn" data-a="copy">⧉ Copy caption</button>` : ""}
+        <button class="btn" data-a="play">▶ Play</button>
+        <button class="btn ${done.has(it.tag) ? "ok" : ""}" data-a="done">${done.has(it.tag) ? "✓ Done" : "Mark done"}</button>
+      </div>
+    </div>`).join("");
+}
+
+$("#list").addEventListener("click", e => {
+  const card = e.target.closest(".card"); if (!card) return;
+  const it = data.items[+card.dataset.i];
+  if (e.target.closest(".cap")) return e.target.closest(".cap").classList.toggle("open");
+  const a = e.target.closest("[data-a]"); if (!a) return;
+  if (a.dataset.a === "copy") copy(captionFor(it));
+  if (a.dataset.a === "play"){
+    if (!card.querySelector("video")){ const v = document.createElement("video"); v.controls = true; v.playsInline = true; v.src = it.video; card.appendChild(v); v.play().catch(()=>{}); }
+  }
+  if (a.dataset.a === "done"){
+    done.has(it.tag) ? done.delete(it.tag) : done.add(it.tag);
+    store.set("done", [...done]); render();
+  }
+});
+$("#kind").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  kind = b.dataset.k; store.set("kind", kind);
+  document.querySelectorAll("#kind button").forEach(x => x.classList.toggle("on", x === b)); render();
+});
+["group","hide","extra"].forEach(id => $("#" + id).addEventListener("change", () => { if (id === "group") store.set("group", $("#group").value); if (id === "hide") store.set("hide", $("#hide").checked); render(); }));
+$("#q").addEventListener("input", render);
+
+fetch("reels.json?" + Date.now()).then(r => r.json()).then(d => {
+  data = d;
+  const groups = {};
+  d.items.forEach(it => { groups[it.group] = (groups[it.group] || 0) + 1; });
+  const order = [...new Set(d.items.map(it => it.group))];   // newest first
+  $("#group").innerHTML = `<option value="*">All videos (${d.items.length})</option>` +
+    order.map(g => `<option value="${esc(g)}">${esc(g)} (${groups[g]})</option>`).join("");
+  const sg = store.get("group", "*"); if (groups[sg] || sg === "*") $("#group").value = sg;
+  $("#hide").checked = store.get("hide", false);
+  if (d.extra) $("#extraWrap").hidden = false;
+  document.querySelectorAll("#kind button").forEach(x => x.classList.toggle("on", x.dataset.k === kind));
+  render();
+}).catch(() => { $("#list").innerHTML = '<p class="empty">Could not load the list. Run “Tool · Update reel list page” in Actions.</p>'; });
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+name: "Tool · Update reel list page"
+
+# The manual-posting page: https://targetbankr.github.io/target1st-video/
+# Every reel and story with Download, Copy caption and a "done" tick, grouped by video.
+# Updates itself after every build and every 2 hours (also shows what the IG / FB workflows already posted).
+# Optional repository VARIABLE FB_CAPTION_LINE adds an "Add links line" switch to the page.
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["2 · Build video + reels + stories", "Extra · Make reels from an old JSON"]
+    types: [completed]
+  schedule:
+    - cron: "23 */2 * * *"
+  push:
+    branches: [main]
+    paths: ["site/index.html", "tools/make_reel_list.py", ".github/workflows/reel-list.yml"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: reel-list
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make reels.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FB_CAPTION_LINE: ${{ vars.FB_CAPTION_LINE }}
+        run: |
+          owner="${GITHUB_REPOSITORY%%/*}"; repo="${GITHUB_REPOSITORY#*/}"
+          python3 -u tools/make_reel_list.py --old "https://${owner,,}.github.io/${repo}/reels.json"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
