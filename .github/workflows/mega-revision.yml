@@ -1,0 +1,100 @@
+name: "1C · Mega Revision (auto, Haryana Group D 100 Qs)"
+
+# Makes MEGA REVISION HARYANA GROUP D sets (100 questions: 35 Haryana GK + 35 India GK + 30 Science) with Gemini,
+# saves them in series/mega/ready/megaNN.json and queues the video build (2 · Build video + reels + stories).
+#
+# AUTO: runs twice a day by itself (about 1:50 pm and 7:00 pm India time, after the Gemini quota reset), 1 set each run.
+#       Pause it: repo variable MEGA_PAUSED = true  (Settings > Secrets and variables > Actions > Variables).
+# MANUAL: Actions > 1C · Mega Revision > Run workflow
+#       sets    how many sets to make now (1-3)
+#       mode    make + build / make only
+#       number  start from this mega number (empty = next one, kept in series/mega/state.json)
+#
+# Settings (meta copied from mega11, title, 35/35/30 split, 3 topics per subject): series/mega/config.json
+# Topics (110+ per subject, each set takes the least-used ones): series/mega/topics.json
+# No repeats: every question made is saved in series/mega/bank.jsonl and new questions too close to any of them
+# (or to any JSON in the repo) are dropped. Every question is fact-checked with Google Search.
+# Keys: GEMINI_API_KEY and GEMINI_API_KEY_2 ... _5.
+
+on:
+  schedule:
+    - cron: "20 8 * * *"    # 1:50 pm IST
+    - cron: "30 13 * * *"   # 7:00 pm IST
+  workflow_dispatch:
+    inputs:
+      sets:
+        description: "How many sets to make now"
+        type: choice
+        default: "1"
+        options: ["1", "2", "3"]
+      mode:
+        description: "make + build = make the JSON then build the video; make only = only the JSON"
+        type: choice
+        default: "make + build"
+        options: ["make + build", "make only"]
+      number:
+        description: "Start from this mega number (empty = the next one)"
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: mega-revision
+  cancel-in-progress: false
+
+jobs:
+  make:
+    if: github.event_name != 'schedule' || vars.MEGA_PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Make the JSON
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          SETS: ${{ inputs.sets || '1' }}
+          NUMBER: ${{ inputs.number }}
+        run: |
+          args=(--sets "$SETS" --made-list "$RUNNER_TEMP/made.txt")
+          if [ -n "$NUMBER" ]; then args+=(--number "$NUMBER"); fi
+          python -u tools/make_mega.py "${args[@]}"
+
+      - name: Save the files
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add series/mega/
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+          else
+            git commit -m "Mega revision: $(tr '\n' ' ' < "$RUNNER_TEMP/made.txt" 2>/dev/null)"
+            for i in 1 2 3; do
+              git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && break
+              sleep 10
+            done
+          fi
+
+      - name: Queue the video build
+        if: (inputs.mode || 'make + build') == 'make + build'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s "$RUNNER_TEMP/made.txt" ]; then echo "Nothing to build."; exit 0; fi
+          while read -r f; do
+            [ -z "$f" ] && continue
+            echo "Queue: $f"
+            gh workflow run video.yml --ref "$GITHUB_REF_NAME" -f "file=$f" -f "delay=after" < /dev/null
+            sleep 5
+          done < "$RUNNER_TEMP/made.txt"
