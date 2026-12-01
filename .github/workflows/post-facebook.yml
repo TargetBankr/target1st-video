@@ -33,6 +33,10 @@ on:
         type: choice
         default: "reel"
         options: [reel, story]
+      auto:
+        description: "true = timed mode (post what is due now). Used by '3 · Post clock'; leave false"
+        required: false
+        default: "false"
 
   schedule:
     - cron: "37 * * * *"     # every hour at :37 (Instagram runs at :07); tools/due_kinds.py decides what is due
@@ -48,10 +52,11 @@ jobs:
   post:
     runs-on: ubuntu-latest
     timeout-minutes: 40
-    if: ${{ vars.FB_PAUSED != 'true' && (github.event_name != 'schedule' || vars.FB_SCHEDULED_POSTING == 'true') }}
+    if: ${{ vars.FB_PAUSED != 'true' && ((github.event_name != 'schedule' && inputs.auto != 'true') || vars.FB_SCHEDULED_POSTING == 'true') }}
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref_name }}   # newest main, so a queued run sees what the run before it posted
           fetch-depth: 300      # due_kinds.py reads the git history of fb/posted.json
 
       - uses: actions/setup-python@v5
@@ -66,8 +71,8 @@ jobs:
           FB_CAPTION_LINE: ${{ vars.FB_CAPTION_LINE }}
           TAG: ${{ inputs.tag }}
           INPUT_KIND: ${{ inputs.kind }}
-          DRY: ${{ github.event_name == 'schedule' && 'false' || inputs.dry_run }}
-          EVENT: ${{ github.event_name }}
+          DRY: ${{ (github.event_name == 'schedule' || inputs.auto == 'true') && 'false' || inputs.dry_run }}
+          EVENT: ${{ (github.event_name == 'schedule' || inputs.auto == 'true') && 'schedule' || github.event_name }}
         run: |
           if [ "$EVENT" = "schedule" ]; then
             kinds=$(python tools/due_kinds.py --platform fb)
@@ -87,7 +92,7 @@ jobs:
           exit $rc
 
       - name: Remember what was posted
-        if: ${{ always() && (github.event_name == 'schedule' || inputs.dry_run == 'false') }}
+        if: ${{ always() && (github.event_name == 'schedule' || inputs.auto == 'true' || inputs.dry_run == 'false') }}
         run: |
           if [ -n "$(git status --porcelain fb/posted.json)" ]; then
             git config user.name "target1st-bot"
