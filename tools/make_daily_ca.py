@@ -50,7 +50,7 @@ FEEDS = [
 MAX_AGE_HOURS = 60
 MAX_HEADLINES = 90
 
-MODELS = ["gemini-3.5-flash"]   # tried in order; gemini-2.5-flash / -flash-lite now answer HTTP 404 (retired), so they only wasted calls
+MODELS = ["gemini-3.5-flash", "gemini-2.5-flash"]   # tried in order; 2.5-flash answers 404 on some keys but works on others (keep it)
 
 # Same look as your other videos. Voice: Gemini (speed 1.15, set by gemini_speed; "rate" is Edge only). Voice name defaults to Kore (meta "gemini_voice").
 META = {

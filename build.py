@@ -982,9 +982,9 @@ def _tag(name):
 # with "show || spoken" are never touched. Any failure falls back to the built-in rules.
 SPEECH_PREP_MSG = ("hi this is the video text which will be converted to speech so give texts for those number, "
                    "symbol or line which may sound odd")
-# gemini-2.5-flash / -flash-lite now answer HTTP 404 (retired), so they were only wasted calls. If every listed model
+# gemini-2.5-flash answers HTTP 404 on some keys but works on others, so keep it as the fallback. If every listed model
 # fails, speech_prep asks the API which text models exist (_discover_text_models) and tries those.
-SPEECH_PREP_MODELS = ["gemini-3.5-flash"]
+SPEECH_PREP_MODELS = ["gemini-3.5-flash", "gemini-2.5-flash"]
 _ODD = re.compile(r"[0-9=+×÷/<>_%@#&*^~|\\]|\b[A-Z]{2,}\b|\.[A-Za-z]{2,4}\b")
 _PH = re.compile(r"\[\[(\d+)\]\]")
 
