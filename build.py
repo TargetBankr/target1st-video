@@ -982,7 +982,9 @@ def _tag(name):
 # with "show || spoken" are never touched. Any failure falls back to the built-in rules.
 SPEECH_PREP_MSG = ("hi this is the video text which will be converted to speech so give texts for those number, "
                    "symbol or line which may sound odd")
-SPEECH_PREP_MODELS = ["gemini-3.5-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite"]
+# gemini-2.5-flash / -flash-lite now answer HTTP 404 (retired), so they were only wasted calls. If every listed model
+# fails, speech_prep asks the API which text models exist (_discover_text_models) and tries those.
+SPEECH_PREP_MODELS = ["gemini-3.5-flash"]
 _ODD = re.compile(r"[0-9=+×÷/<>_%@#&*^~|\\]|\b[A-Z]{2,}\b|\.[A-Za-z]{2,4}\b")
 _PH = re.compile(r"\[\[(\d+)\]\]")
 
@@ -1000,6 +1002,26 @@ def gemini_text_once(prompt, model, api_key):
     txt = "".join(pt.get("text", "") for c in j.get("candidates", []) for pt in c.get("content", {}).get("parts", []))
     txt = re.sub(r"^```(?:json)?|```$", "", txt.strip(), flags=re.M).strip()
     return json.loads(txt)
+
+
+def _discover_text_models(api_key, skip=()):
+    """Names of Gemini text models this key can really call (generateContent), newest flash models first. [] on any failure."""
+    try:
+        req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                                     headers={"x-goog-api-key": api_key})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            items = json.load(r).get("models", [])
+    except Exception as e:
+        print(f"Speech prep: could not list models ({str(e)[:80]})", flush=True)
+        return []
+    out = []
+    for m in items:
+        name = str(m.get("name", "")).split("/")[-1]
+        if ("flash" not in name or name in skip or "generateContent" not in m.get("supportedGenerationMethods", [])
+                or re.search(r"tts|image|live|audio|embed|thinking|exp\b|preview", name)):
+            continue
+        out.append(name)
+    return sorted(out, reverse=True)[:4]
 
 
 def _prep_ok(src, out, holes):
@@ -1041,6 +1063,7 @@ def speech_prep(steps, meta, work, api_key, call=None):
     if not jobs:
         return
     todo = [j for j in jobs if ck(j[1]) not in cache]
+    dead_models, discovered = set(), {"done": False, "list": []}
     for a in range(0, len(todo), 30):
         chunk = todo[a:a + 30]
         prompt = (msg + "\n\nBelow is a JSON object: id -> one line of the video text (Hindi/English quiz, read by a "
@@ -1051,14 +1074,54 @@ def speech_prep(steps, meta, work, api_key, call=None):
                   "no explanations, no markdown. If a line already sounds fine, return it unchanged.\n\n"
                   + json.dumps({str(i): j[1] for i, j in enumerate(chunk)}, ensure_ascii=False))
         res, last = None, None
-        for model in models:
-            try:
-                res = call(prompt, model, api_key)
-                print(f"Speech prep: {len(chunk)} line(s) sent to {model}", flush=True)
+        keys = [api_key] + [v for v in (os.environ.get(f"GEMINI_API_KEY_{n}", "") for n in range(1, 6)) if v and v != api_key]
+
+        def attempt_model(model, key, tries):
+            """res (dict) or None. 404 marks the model dead for this run; 429/5xx/timeouts are retried with a wait."""
+            nonlocal last
+            for t in range(tries):
+                try:
+                    r = call(prompt, model, key)
+                    print(f"Speech prep: {len(chunk)} line(s) sent to {model}", flush=True)
+                    return r
+                except urllib.error.HTTPError as e:
+                    last = e
+                    print(f"Speech prep: {model} failed ({str(e)[:120]})", flush=True)
+                    if e.code == 404:
+                        dead_models.add(model)
+                        return None
+                    if e.code == 429 and len(keys) > 1:
+                        return None          # this key is out: let the caller try the next key
+                    if e.code not in (429, 500, 502, 503, 504):
+                        return None
+                except Exception as e:       # timeout / network
+                    last = e
+                    print(f"Speech prep: {model} failed ({str(e)[:120]})", flush=True)
+                if t < tries - 1:
+                    time.sleep(8 * (t + 1))
+            return None
+
+        for key in keys:
+            for model in models:
+                if model in dead_models:
+                    continue
+                res = attempt_model(model, key, 3)
+                if isinstance(res, dict):
+                    break
+            if isinstance(res, dict):
                 break
-            except Exception as e:
-                last = e
-                print(f"Speech prep: {model} failed ({str(e)[:120]})", flush=True)
+        if not isinstance(res, dict) and not discovered["done"]:
+            discovered["done"] = True
+            discovered["list"] = [m for m in _discover_text_models(api_key, skip=set(models)) if m not in dead_models]
+            if discovered["list"]:
+                print(f"Speech prep: trying models found on the API: {', '.join(discovered['list'])}", flush=True)
+        if not isinstance(res, dict):
+            for model in discovered["list"]:
+                if model in dead_models:
+                    continue
+                res = attempt_model(model, api_key, 2)
+                if isinstance(res, dict):
+                    break
         if not isinstance(res, dict):
             print(f"Speech prep: no model answered, built-in rules are used for {len(chunk)} line(s) ({last})", flush=True)
             continue

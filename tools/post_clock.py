@@ -89,10 +89,17 @@ def main():
     start = time.time()
 
     fire(a.dry)                                   # make up anything missed
+    deadline = start + LIFETIME
     while True:
         now = dt.datetime.now(IST)
         nxt = next_slot(now)
-        if nxt.timestamp() - start > LIFETIME:
+        if nxt.timestamp() > deadline:
+            # The next slot is further away than this clock may live (overnight gap 21:00 -> 08:00 is 11 h).
+            # Sleep until the deadline, THEN hand over. Breaking out at once made every clock hand over to a new one
+            # within seconds: ~100 clock + ~100 "Post to Instagram" runs in 20 minutes on 1 Dec.
+            log(f"next slot {nxt:%a %H:%M} IST is beyond this clock's lifetime; sleeping until the hand-over")
+            while time.time() < deadline:
+                time.sleep(min(300, max(1, deadline - time.time())))
             break
         log(f"sleeping until {nxt:%a %H:%M} IST")
         while time.time() < nxt.timestamp():
@@ -101,6 +108,10 @@ def main():
 
     if a.dry:
         log("(dry) would start the next clock")
+        return
+    if time.time() - start < 600:
+        # safety net: a clock that lived under 10 minutes must never start another one (no runaway chains)
+        log("this clock ran for under 10 minutes; NOT handing over (the backup schedule restarts the clock)")
         return
     r = gh("workflow", "run", "post-clock.yml", "--ref", REF, "-f", f"parent={a.run_id}")
     log("handed over to a fresh clock" if r.returncode == 0 else "could NOT start the next clock (the backup schedule restarts it)")
