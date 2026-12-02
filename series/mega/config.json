@@ -10,7 +10,11 @@
   "india": 35,
   "science": 30
  },
- "topics_per_subject": 3,
+ "pool": {
+  "batch": 30,
+  "refill_batches": 6,
+  "target_sets": 5
+ },
  "voice_key_slots": [
   3,
   4

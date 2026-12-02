@@ -11,7 +11,9 @@ name: "1C · Mega Revision (auto, Haryana Group D 100 Qs)"
 #       mode    make + build / make only
 #       number  start from this mega number (empty = next one, kept in series/mega/state.json)
 #
-# Settings (meta copied from mega11, title, 35/35/30 split, 3 topics per subject): series/mega/config.json
+# Question bank: series/mega/pool.jsonl. One topic = 1 writing call + 1 searched check. A set takes 100 unused questions;
+# after the video is queued the bank is topped up.
+# Settings (meta copied from mega11, title, 35/35/30 split, bank sizes): series/mega/config.json
 # Topics (110+ per subject, each set takes the least-used ones): series/mega/topics.json
 # No repeats: every question made is saved in series/mega/bank.jsonl and new questions too close to any of them
 # (or to any JSON in the repo) are dropped. Every question is fact-checked with Google Search.
@@ -100,3 +102,29 @@ jobs:
             gh workflow run video.yml --ref "$GITHUB_REF_NAME" -f "file=$f" -f "delay=after" < /dev/null
             sleep 5
           done < "$RUNNER_TEMP/made.txt"
+
+      - name: Fill the question bank
+        if: ${{ !cancelled() }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+        run: python -u tools/make_mega.py --refill
+
+      - name: Save the question bank
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add series/mega/
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+          else
+            git commit -m "Mega revision: question bank"
+            for i in 1 2 3; do
+              git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && break
+              sleep 10
+            done
+          fi
