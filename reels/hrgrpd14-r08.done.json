@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "title": "HSSC MOCK TEST · भाग 8",
+  "subtitle": "MEGA REVISION HARYANA GROUP D 14",
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_models": [
+   "gemini-3.8-flash-lite",
+   "gemini-3.8-flash"
+  ],
+  "speech_prep_key_slot": 4,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "8/20"
+ },
+ "questions": [
+  {
+   "q": "धातु ऑक्साइड प्रकृति में कैसे होते हैं?",
+   "options": [
+    "अम्लीय",
+    "क्षारीय",
+    "उदासीन",
+    "इनमें से कोई नहीं"
+   ],
+   "answer": "B",
+   "points": [
+    "अधिकांश धातु ऑक्साइड प्रकृति में क्षारीय होते हैं।",
+    "ये अम्लों से अभिक्रिया कर लवण व जल बनाते हैं।",
+    "कुछ धातु ऑक्साइड उभयधर्मी भी होते हैं।"
+   ]
+  },
+  {
+   "q": "प्रथम पंचवर्षीय योजना किस मॉडल पर आधारित थी?",
+   "options": [
+    "हेरोड-डोमर मॉडल",
+    "महालानोबिस मॉडल",
+    "बॉम्बे प्लान",
+    "गांधीवादी मॉडल"
+   ],
+   "answer": "A",
+   "points": [
+    "पहली पंचवर्षीय योजना हेरोड-डोमर मॉडल पर थी।",
+    "यह योजना वर्ष 1951 से 1956 तक चली।",
+    "इसमें कृषि और सिंचाई को प्राथमिकता मिली।"
+   ]
+  },
+  {
+   "q": "'शेर' का स्त्रीलिंग रूप क्या है?",
+   "options": [
+    "शेरनी",
+    "शेरणी",
+    "शेरी",
+    "शेरन"
+   ],
+   "answer": "A",
+   "points": [
+    "'शेर' का सही स्त्रीलिंग रूप 'शेरनी' है।",
+    "लिंग परिवर्तन व्याकरण का सामान्य नियम है।",
+    "विकल्प में सही वर्तनी 'शेरनी' दी गई है।"
+   ]
+  },
+  {
+   "q": "86वां संविधान संशोधन अधिनियम कब पारित किया गया था?",
+   "options": [
+    "2000",
+    "2001",
+    "2002",
+    "2003"
+   ],
+   "answer": "C",
+   "points": [
+    "यह संशोधन अधिनियम वर्ष 2002 में पारित हुआ।",
+    "इससे अनुच्छेद 21क जोड़ा गया।",
+    "6 से 14 वर्ष के बच्चों को शिक्षा का अधिकार मिला।"
+   ]
+  },
+  {
+   "q": "हरियाणा में सब्जी उत्कृष्टता केंद्र (Centre of Excellence for Vegetables) कहाँ स्थित है?",
+   "options": [
+    "घरौंडा (करनाल)",
+    "मांगेआना (सिरसा)",
+    "लोहारू (भिवानी)",
+    "मुरथल (सोनीपत)"
+   ],
+   "answer": "A",
+   "points": [
+    "सब्जी उत्कृष्टता केंद्र घरौंडा (करनाल) में है।",
+    "यह आधुनिक सब्जी उत्पादन तकनीक सिखाता है।",
+    "इससे किसानों को उन्नत पौध मिलती है।"
+   ]
+  }
+ ]
+}
