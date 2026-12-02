@@ -3,7 +3,8 @@ name: "1C · Mega Revision (auto, Haryana Group D 100 Qs)"
 # Makes MEGA REVISION HARYANA GROUP D sets (100 questions: 35 Haryana GK + 35 India GK + 30 Science) with Gemini,
 # saves them in series/mega/ready/megaNN.json and queues the video build (2 · Build video + reels + stories).
 #
-# AUTO: runs twice a day by itself (about 1:50 pm and 7:00 pm India time, after the Gemini quota reset), 1 set each run.
+# AUTO: once a day, started by the Google Apps Script timer after the Gemini quota reset (about 1:30 pm India time),
+#       1 set. The timer sends auto=true. No GitHub schedule here (it was unreliable).
 #       Pause it: repo variable MEGA_PAUSED = true  (Settings > Secrets and variables > Actions > Variables).
 # MANUAL: Actions > 1C · Mega Revision > Run workflow
 #       sets    how many sets to make now (1-3)
@@ -17,9 +18,6 @@ name: "1C · Mega Revision (auto, Haryana Group D 100 Qs)"
 # Keys: GEMINI_API_KEY and GEMINI_API_KEY_2 ... _5.
 
 on:
-  schedule:
-    - cron: "20 8 * * *"    # 1:50 pm IST
-    - cron: "30 13 * * *"   # 7:00 pm IST
   workflow_dispatch:
     inputs:
       sets:
@@ -35,6 +33,10 @@ on:
       number:
         description: "Start from this mega number (empty = the next one)"
         default: ""
+      auto:
+        description: "Used by the daily timer (obeys MEGA_PAUSED); leave false"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -46,7 +48,7 @@ concurrency:
 
 jobs:
   make:
-    if: github.event_name != 'schedule' || vars.MEGA_PAUSED != 'true'
+    if: inputs.auto != 'true' || vars.MEGA_PAUSED != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:

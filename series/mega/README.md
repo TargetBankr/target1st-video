@@ -1,6 +1,6 @@
 # Mega Revision (auto): Haryana Group D, 100 questions
 
-Workflow: Actions > **1C · Mega Revision (auto)**. It runs by itself 2 times a day (about 1:50 pm and 7:00 pm IST), makes 1 set each time, and queues the video build.
+Workflow: Actions > **1C · Mega Revision (auto)**. The Google Apps Script timer starts it once a day (about 1:30 pm IST), it makes 1 set, and queues the video build.
 To pause it, set the repo variable `MEGA_PAUSED = true`.
 
 | File | What |
