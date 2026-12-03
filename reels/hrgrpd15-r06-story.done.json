@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "title": "HSSC MOCK TEST SET 15 · भाग 6",
+  "subtitle": "MEGA REVISION HARYANA GROUP D 15",
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए! आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_models": [
+   "gemini-3.8-flash-lite",
+   "gemini-3.8-flash"
+  ],
+  "speech_prep_key_slot": 4,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए!",
+  "intro_small": "परीक्षा जैसा प्रश्न",
+  "promo": true,
+  "reel_of": "6/10",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "हरियाणा में 'कुरुक्षेत्र युद्ध' कितने दिनों तक चला था?",
+   "options": [
+    "10 दिन",
+    "14 दिन",
+    "18 दिन",
+    "21 दिन"
+   ],
+   "answer": "C",
+   "points": [
+    "महाभारत का कुरुक्षेत्र युद्ध 18 दिन चला था।",
+    "यह कुरुक्षेत्र की ऐतिहासिक भूमि पर लड़ा गया।",
+    "गीता का उपदेश इसी युद्ध से जुड़ा है।"
+   ]
+  }
+ ]
+}
