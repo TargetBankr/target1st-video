@@ -50,7 +50,7 @@ FEEDS = [
 MAX_AGE_HOURS = 60
 MAX_HEADLINES = 90
 
-MODELS = ["gemini-3.5-flash", "gemini-2.5-flash"]   # tried in order; 2.5-flash answers 404 on some keys but works on others (keep it)
+MODELS = ["gemini-3.8-flash", "gemini-3.8-flash-lite", "gemini-3.5-flash"]   # tried in order. Shared by make_series.py (JSON maker + checking pass) and make_mega.py (topic bank). Same 3.8 pair as speech prep
 
 # Same look as your other videos. Voice: Gemini (speed 1.15, set by gemini_speed; "rate" is Edge only). Voice name defaults to Kore (meta "gemini_voice").
 META = {

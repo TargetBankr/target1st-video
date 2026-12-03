@@ -984,7 +984,7 @@ SPEECH_PREP_MSG = ("hi this is the video text which will be converted to speech 
                    "symbol or line which may sound odd")
 # gemini-2.5-flash answers HTTP 404 on some keys but works on others, so keep it as the fallback. If every listed model
 # fails, speech_prep asks the API which text models exist (_discover_text_models) and tries those.
-SPEECH_PREP_MODELS = ["gemini-3.5-flash", "gemini-2.5-flash"]
+SPEECH_PREP_MODELS = ["gemini-3.8-flash-lite", "gemini-3.8-flash", "gemini-3.5-flash"]   # 3.8 pair answers without errors; 3.5 is only a spare
 _ODD = re.compile(r"[0-9=+×÷/<>_%@#&*^~|\\]|\b[A-Z]{2,}\b|\.[A-Za-z]{2,4}\b")
 _PH = re.compile(r"\[\[(\d+)\]\]")
 
