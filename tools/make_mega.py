@@ -118,9 +118,13 @@ def known_pairs(pool):
 
 def add_batch(skey, cfg, state, topics, pool, keys, args):
     """One topic: 1 writing call + 1 checking call. Returns how many questions went into the pool."""
+    pend = os.path.join(DIR, "pending.json")    # written but not yet checked (an earlier run stopped at the check)
+    saved = None if args.dry_run or args.fake else jload(pend, {})
+    if saved:
+        skey = saved["s"]
     subject, rule = SUBJECTS[skey]
     used = state.setdefault("used", {})
-    topic = pick_topics(topics[skey], used, 1, set())[0]
+    topic = saved["topic"] if saved else pick_topics(topics[skey], used, 1, set())[0]
     n = int(cfg.get("pool", {}).get("batch", 30))
     old = [r["q"] for r in read_bank(os.path.join(DIR, "bank.jsonl")) + pool if r.get("topic") == topic]
     avoid = ("\nये प्रश्न पहले ही बन चुके हैं; इन्हें और इनसे मिलते-जुलते तथ्य दोबारा मत पूछो:\n"
@@ -131,16 +135,24 @@ def add_batch(skey, cfg, state, topics, pool, keys, args):
         return 0
     slot = (len(used) + sum(map(len, used.values()))) % 5 + 1     # rotate the keys from batch to batch
     log(f"  [{skey}] {topic}")
-    data = fake_questions(n, f"{skey}-{topic}-{len(pool)}") if args.fake else ask_gemini(prompt, keys, slot)
-    good, problems = clean(data)
-    pairs, fresh = known_pairs(pool), []
-    for q in good:
-        if is_duplicate(q, pairs):
-            continue
-        fresh.append(q)
-        pairs.append((toks(q["q"]), norm_title(q["options"]["ABCD".index(q["answer"])])))
-    for p in problems[:4]:
-        log("   dropped:", p)
+    if saved:
+        log(f"   checking {len(saved['questions'])} question(s) written earlier")
+        good = saved["questions"]
+        pairs = known_pairs(pool)
+        fresh = [q for q in good if not is_duplicate(q, pairs)]
+    else:
+        data = fake_questions(n, f"{skey}-{topic}-{len(pool)}") if args.fake else ask_gemini(prompt, keys, slot)
+        good, problems = clean(data)
+        pairs, fresh = known_pairs(pool), []
+        for q in good:
+            if is_duplicate(q, pairs):
+                continue
+            fresh.append(q)
+            pairs.append((toks(q["q"]), norm_title(q["options"]["ABCD".index(q["answer"])])))
+        for p in problems[:4]:
+            log("   dropped:", p)
+        if fresh and not args.fake:
+            jsave(pend, {"s": skey, "topic": topic, "questions": fresh})
     kept = []
     if fresh:
         if not args.fake:
@@ -153,6 +165,8 @@ def add_batch(skey, cfg, state, topics, pool, keys, args):
     used.setdefault(topic, []).append("pool")
     save_pool(pool)
     jsave(os.path.join(DIR, "state.json"), state)
+    if os.path.exists(pend) and not (args.dry_run or args.fake):
+        os.remove(pend)
     log(f"   written {len(good)}, new {len(fresh)}, passed the check {len(kept)}; unused {skey}: {len(stock(pool, skey))}")
     if not args.fake:
         time.sleep(6)

@@ -77,6 +77,17 @@ class QuotaOut(RuntimeError):
     """Every key/model answered with its DAILY limit: waiting minutes will not help, only the next quota day."""
 
 
+def error_reason(body):
+    """Google's own words for an HTTP error (message + which quota), as one short line for the log."""
+    try:
+        err = json.loads(body)["error"]
+        quotas = [v.get("quotaId") or v.get("quotaMetric") for d in err.get("details", []) for v in d.get("violations", [])]
+        text = " ".join(str(err.get("message", "")).split())[:220]
+        return text + (f" [quota: {', '.join(q for q in quotas if q)}]" if any(quotas) else "")
+    except Exception:
+        return " ".join(body.split())[:220]
+
+
 def ask_gemini(prompt, keys, first_slot, grounded=False):
     """Try every key (starting at first_slot) with every model. Returns the parsed dict.
     grounded=True lets the model search Google (used by the checking pass; the API does not allow JSON mode together with search,
@@ -122,6 +133,8 @@ def ask_gemini(prompt, keys, first_slot, grounded=False):
                         if e.code == 404:
                             dead.add(model)
                             tries -= 1
+                    kind = "searched check" if grounded else "writing"
+                    last += f" ({kind}) {error_reason(msg)}"
                 except Exception as e:
                     last = f"key {slot} {model}: {type(e).__name__}: {e}"
                 log(f"  failed: {last}")
@@ -301,26 +314,46 @@ def make_set(plan, row, keys, args, base_meta):
     have = []
     first_slot = ((day - 1) % 4) + 1 if row["exam"] == "gd" else ((day + 1) % 4) + 1
     dropped_total = 0
+    pend = os.path.join(args.out_dir, "pending", f"{row['id']}.json")   # sub-folder: never read as a finished set
+    carry = []
+    if os.path.exists(pend) and not (args.force or args.dry_run or args.fake):
+        with open(pend, encoding="utf-8") as f:
+            saved = json.load(f)
+        have, carry, dropped_total = saved["have"], saved["unchecked"], saved["dropped"]
+        log(f"  resuming: {len(have)} already checked, {len(carry)} written earlier still to check")
+
+    def keep_progress(unchecked):
+        if args.dry_run or args.fake:
+            return
+        os.makedirs(os.path.dirname(pend), exist_ok=True)
+        with open(pend, "w", encoding="utf-8") as f:
+            json.dump({"have": have, "unchecked": unchecked, "dropped": dropped_total}, f, ensure_ascii=False, indent=1)
+
     for rnd in range(1, 13):
+        if len(have) >= want:
+            break
         n = min(25, int((want - len(have)) * 1.5) + 6)
         prompt = build_prompt(plan, row, n, have)
         if args.dry_run:
             print(prompt)
             return None
-        log(f"  round {rnd}: asking for {n} (have {len(have)}/{want})")
-        data = fake_questions(n, f"{row['id']}-{rnd}") if args.fake else ask_gemini(prompt, keys, first_slot)
-        good, problems = clean(data)
-        fresh, dropped_dup = [], 0
-        for q in good:
-            if len(have) + len(fresh) >= want + 10:
-                break
-            if is_duplicate(q, bank) or is_duplicate(q, [(toks(h["q"]), norm_title(h["options"]["ABCD".index(h["answer"])])) for h in have + fresh]):
-                dropped_dup += 1
-                continue
-            fresh.append(q)
-        for p in problems[:6]:
-            log("   dropped:", p)
-        log(f"  +{len(good)} valid, {dropped_dup} duplicates dropped, {len(fresh)} go to the fact check")
+        if carry:
+            fresh, carry = carry, []
+        else:
+            log(f"  round {rnd}: asking for {n} (have {len(have)}/{want})")
+            data = fake_questions(n, f"{row['id']}-{rnd}") if args.fake else ask_gemini(prompt, keys, first_slot)
+            good, problems = clean(data)
+            fresh, dropped_dup = [], 0
+            for q in good:
+                if len(have) + len(fresh) >= want + 10:
+                    break
+                if is_duplicate(q, bank) or is_duplicate(q, [(toks(h["q"]), norm_title(h["options"]["ABCD".index(h["answer"])])) for h in have + fresh]):
+                    dropped_dup += 1
+                    continue
+                fresh.append(q)
+            for p in problems[:6]:
+                log("   dropped:", p)
+            log(f"  +{len(good)} valid, {dropped_dup} duplicates dropped, {len(fresh)} go to the fact check")
         step = max(1, -(-len(fresh) // max(1, -(-len(fresh) // 13))))   # even chunks of at most 13: 25 -> 13 + 12, never a lone question
         for i in range(0, len(fresh), step):
             if len(have) >= want:
@@ -331,12 +364,14 @@ def make_set(plan, row, keys, args, base_meta):
                     q["_src"] = ""
                 kept, bad = chunk, 0
             else:
+                keep_progress(fresh[i:])
                 kept, bad = verify_batch(chunk, keys, first_slot, fake=args.fake)
                 if not args.fake:
                     time.sleep(6)
             have.extend(kept[:want - len(have)])
             dropped_total += bad
             log(f"   fact check: {len(kept)} confirmed, {bad} dropped (total {len(have)}/{want})")
+        keep_progress([])
         if len(have) >= want:
             break
         if not args.fake:
@@ -380,6 +415,8 @@ def make_set(plan, row, keys, args, base_meta):
         for i, q in enumerate(have, 1):
             f.write(f"Q{i}  {q['q']}\n     उत्तर ({q['answer']}): {q['options']['ABCD'.index(q['answer'])]}   [{q.get('_src', '')}]\n\n")
     med = []
+    if os.path.exists(pend):
+        os.remove(pend)
     log(f"  wrote {path}  ({len(questions)} questions, fact-checked)")
     return path
 
