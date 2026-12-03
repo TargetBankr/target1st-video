@@ -86,10 +86,13 @@ def ask_gemini(prompt, keys, first_slot, grounded=False):
     order = sorted(keys, key=lambda k: (k[0] - first_slot) % 6)
     last = "no key"
     waits = [60, 120, 240]
+    dead = set()      # model names that answered 404: skipped, and not counted in the daily-limit test
     for rnd in range(len(waits) + 1):
         tries = day_out = 0
         for slot, key in order:
             for model in MODELS:
+                if model in dead:
+                    continue
                 cfg = {"temperature": 0.1 if grounded else 0.5, "maxOutputTokens": 32768}
                 if not grounded:
                     cfg["responseMimeType"] = "application/json"
@@ -116,6 +119,9 @@ def ask_gemini(prompt, keys, first_slot, grounded=False):
                         last = f"key {slot} {model}: HTTP 429 daily limit"
                     else:
                         last = f"key {slot} {model}: HTTP {e.code}"
+                        if e.code == 404:
+                            dead.add(model)
+                            tries -= 1
                 except Exception as e:
                     last = f"key {slot} {model}: {type(e).__name__}: {e}"
                 log(f"  failed: {last}")

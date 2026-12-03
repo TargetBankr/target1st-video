@@ -982,9 +982,10 @@ def _tag(name):
 # with "show || spoken" are never touched. Any failure falls back to the built-in rules.
 SPEECH_PREP_MSG = ("hi this is the video text which will be converted to speech so give texts for those number, "
                    "symbol or line which may sound odd")
-# gemini-2.5-flash answers HTTP 404 on some keys but works on others, so keep it as the fallback. If every listed model
-# fails, speech_prep asks the API which text models exist (_discover_text_models) and tries those.
-SPEECH_PREP_MODELS = ["gemini-3.8-flash-lite", "gemini-3.8-flash", "gemini-3.5-flash"]   # 3.8 pair answers without errors; 3.5 is only a spare
+# Lite models first (small, simple job). A 404 name is skipped, a busy (503) model is passed over at once for the next one.
+# Names in meta "speech_prep_models" are tried first, then these are still used as spares. If all fail, speech_prep asks
+# the API which text models exist (_discover_text_models) and tries those.
+SPEECH_PREP_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash", "gemini-3.8-flash"]
 _ODD = re.compile(r"[0-9=+×÷/<>_%@#&*^~|\\]|\b[A-Z]{2,}\b|\.[A-Za-z]{2,4}\b")
 _PH = re.compile(r"\[\[(\d+)\]\]")
 
@@ -1018,7 +1019,7 @@ def _discover_text_models(api_key, skip=()):
     for m in items:
         name = str(m.get("name", "")).split("/")[-1]
         if ("flash" not in name or name in skip or "generateContent" not in m.get("supportedGenerationMethods", [])
-                or re.search(r"tts|image|live|audio|embed|thinking|exp\b|preview", name)):
+                or not name.startswith("gemini-") or re.search(r"omni|transcribe|tts|image|live|audio|embed|thinking|exp\b|preview", name)):
             continue
         out.append(name)
     return sorted(out, reverse=True)[:4]
@@ -1040,7 +1041,7 @@ def speech_prep(steps, meta, work, api_key, call=None):
     if not msg:
         return
     msg = msg if isinstance(msg, str) and len(msg) > 8 else SPEECH_PREP_MSG
-    models = meta.get("speech_prep_models") or SPEECH_PREP_MODELS
+    models = list(dict.fromkeys(list(meta.get("speech_prep_models") or []) + SPEECH_PREP_MODELS))
     call = call or gemini_text_once
     cache_f = work / "audio" / "_prep_cache.json"
     try:
@@ -1076,10 +1077,10 @@ def speech_prep(steps, meta, work, api_key, call=None):
         res, last = None, None
         keys = [api_key] + [v for v in (os.environ.get(f"GEMINI_API_KEY_{n}", "") for n in range(1, 6)) if v and v != api_key]
 
-        def attempt_model(model, key, tries):
-            """res (dict) or None. 404 marks the model dead for this run; 429/5xx/timeouts are retried with a wait."""
+        def attempt_model(model):
+            """res (dict) or None, one try. Next key only for a key problem (429/401/403); busy = next model."""
             nonlocal last
-            for t in range(tries):
+            for key in keys:
                 try:
                     r = call(prompt, model, key)
                     print(f"Speech prep: {len(chunk)} line(s) sent to {model}", flush=True)
@@ -1089,26 +1090,27 @@ def speech_prep(steps, meta, work, api_key, call=None):
                     print(f"Speech prep: {model} failed ({str(e)[:120]})", flush=True)
                     if e.code == 404:
                         dead_models.add(model)
+                    if e.code not in (401, 403, 429):
                         return None
-                    if e.code == 429 and len(keys) > 1:
-                        return None          # this key is out: let the caller try the next key
-                    if e.code not in (429, 500, 502, 503, 504):
-                        return None
-                except Exception as e:       # timeout / network
+                except Exception as e:       # timeout / network / bad answer
                     last = e
                     print(f"Speech prep: {model} failed ({str(e)[:120]})", flush=True)
-                if t < tries - 1:
-                    time.sleep(8 * (t + 1))
+                    return None
             return None
 
-        for key in keys:
-            for model in models:
-                if model in dead_models:
-                    continue
-                res = attempt_model(model, key, 3)
-                if isinstance(res, dict):
-                    break
-            if isinstance(res, dict):
+        def attempt_all(names):
+            for model in names:
+                if model not in dead_models:
+                    r = attempt_model(model)
+                    if isinstance(r, dict):
+                        return r
+            return None
+
+        for wait in (0, 15, 45):             # three rounds over the whole list
+            if wait:
+                time.sleep(wait)
+            res = attempt_all(models)
+            if res is not None:
                 break
         if not isinstance(res, dict) and not discovered["done"]:
             discovered["done"] = True
@@ -1116,12 +1118,7 @@ def speech_prep(steps, meta, work, api_key, call=None):
             if discovered["list"]:
                 print(f"Speech prep: trying models found on the API: {', '.join(discovered['list'])}", flush=True)
         if not isinstance(res, dict):
-            for model in discovered["list"]:
-                if model in dead_models:
-                    continue
-                res = attempt_model(model, api_key, 2)
-                if isinstance(res, dict):
-                    break
+            res = attempt_all(discovered["list"])
         if not isinstance(res, dict):
             print(f"Speech prep: no model answered, built-in rules are used for {len(chunk)} line(s) ({last})", flush=True)
             continue
@@ -1383,6 +1380,8 @@ async def tts_all(steps, meta, work, fake, provider):
     g_delay = float(meta.get("gemini_delay", 21))  # free tier: 3 calls per minute per model
     g_batch = max(1, int(meta.get("gemini_batch", 1)))  # questions per Gemini call
     g_dead = set()  # models that hit their daily limit (or do not exist) in this run
+    g_busy = set()  # models that keep answering 5xx / network errors: rested, then tried again
+    busy_rounds = {"n": 0}
     # key_slot picks WHICH key of the same engine this video uses: 1 (or empty) = GEMINI_API_KEY / SARVAM_API_KEY,
     # 2 = GEMINI_API_KEY_2 / SARVAM_API_KEY_2, and so on. The voice engine and settings stay the same, so the voice
     # cache is shared between keys (lines already voiced are never paid for again).
@@ -1561,7 +1560,18 @@ async def tts_all(steps, meta, work, fake, provider):
         """One TTS call. Tries the models in order; a per-day 429 moves on to the next model."""
         while True:
             cur = kst["slot"]
-            live = [m for m in g_models if m not in g_dead and (cur, m) not in q_dead]
+            usable = [m for m in g_models if m not in g_dead and (cur, m) not in q_dead]
+            live = [m for m in usable if m not in g_busy]
+            if usable and not live:
+                busy_rounds["n"] += 1
+                if busy_rounds["n"] > 6:
+                    sys.exit("Gemini voice servers stayed busy (this is NOT your daily limit). "
+                             "Finished lines are cached. Re-run later.")
+                wait = 120 * busy_rounds["n"]
+                print(f"  every voice model is busy, waiting {wait}s and trying again ({busy_rounds['n']}/6)", flush=True)
+                await asyncio.sleep(wait)
+                g_busy.difference_update(usable)
+                continue
             if not live:
                 if k_auto and switch_key(cur):
                     continue
@@ -1576,6 +1586,7 @@ async def tts_all(steps, meta, work, fake, provider):
                 try:
                     lang = "" if lang_off["v"] else gemini_lang_code(prompt, meta)
                     await asyncio.to_thread(gemini_tts_once, prompt, g_voice, model, out, kst["key"], lang)
+                    busy_rounds["n"] = 0
                     await asyncio.sleep(g_delay)
                     return
                 except urllib.error.HTTPError as e:
@@ -1613,7 +1624,7 @@ async def tts_all(steps, meta, work, fake, provider):
                 if fails > 5:
                     print(f"  {model}: keeps failing ({body[:120]}), switching to the next model", flush=True)
                     if kst["slot"] == cur:
-                        g_dead.add(model)
+                        (g_busy if code == 0 or code >= 500 else g_dead).add(model)
                     break
                 print(f"  Gemini retry {fails}/5 in {5 * fails}s ({body[:120]})", flush=True)
                 await asyncio.sleep(5 * fails)

@@ -50,7 +50,7 @@ FEEDS = [
 MAX_AGE_HOURS = 60
 MAX_HEADLINES = 90
 
-MODELS = ["gemini-3.8-flash", "gemini-3.8-flash-lite", "gemini-3.5-flash"]   # tried in order. Shared by make_series.py (JSON maker + checking pass) and make_mega.py (topic bank). Same 3.8 pair as speech prep
+MODELS = ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]   # tried in order. Shared by make_series.py (JSON maker + checking pass) and make_mega.py (topic bank). Full Flash first for question quality, Lite as spare
 
 # Same look as your other videos. Voice: Gemini (speed 1.15, set by gemini_speed; "rate" is Edge only). Voice name defaults to Kore (meta "gemini_voice").
 META = {
@@ -167,32 +167,33 @@ def collect_headlines():
 
 def gemini_json(prompt, key, models):
     """Ask Gemini for JSON. Tries each model in order; returns the parsed dict or raises."""
-    last = None
-    for model in models:
-        body = json.dumps({
-            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
-        }).encode("utf-8")
-        req = urllib.request.Request(
-            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-            data=body, headers={"Content-Type": "application/json", "x-goog-api-key": key})
-        for attempt in range(2):
+    last, dead = None, set()
+    for wait in (0, 20, 60):             # three rounds: a busy model is passed over at once for the next one
+        if wait:
+            time.sleep(wait)
+        for model in models:
+            if model in dead:
+                continue
+            body = json.dumps({
+                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
+            }).encode("utf-8")
+            req = urllib.request.Request(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                data=body, headers={"Content-Type": "application/json", "x-goog-api-key": key})
             try:
                 with urllib.request.urlopen(req, timeout=120) as r:
                     resp = json.loads(r.read().decode("utf-8"))
-                text = resp["candidates"][0]["content"]["parts"][0]["text"]
+                text = "".join(p.get("text", "") for p in resp["candidates"][0]["content"]["parts"])
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
                 return json.loads(text)
             except urllib.error.HTTPError as e:
                 last = f"{model}: HTTP {e.code}"
-                if e.code in (429, 500, 503) and attempt == 0:
-                    time.sleep(20)
-                    continue
-                break           # 404 (no such model), 400, 403...: next model
+                if e.code == 404:
+                    dead.add(model)
             except Exception as e:
                 last = f"{model}: {type(e).__name__}: {e}"
-                break
-        log(f"  model failed: {last}")
+            log(f"  model failed: {last}")
     raise RuntimeError(f"no Gemini model answered ({last})")
 
 
