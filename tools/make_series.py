@@ -93,6 +93,26 @@ def error_reason(body):
 SEARCH_MODELS = ["gemini-2.5-flash", "gemini-2.5-flash-lite"]
 
 
+def search_results(text):
+    """Verdicts from a searched reply. It has no JSON mode, so there can be words or several JSON blocks around them:
+    every block is read. A question that got two different verdicts keeps the one that is not "ok"."""
+    dec, pos, found = json.JSONDecoder(), 0, {}
+    while (pos := text.find("{", pos)) >= 0:
+        try:
+            obj, pos = dec.raw_decode(text, pos)
+        except ValueError:
+            pos += 1
+            continue
+        for r in obj.get("results", [obj]) if isinstance(obj, dict) else []:
+            if isinstance(r, dict) and "n" in r and "verdict" in r:
+                n = str(r["n"])
+                if n not in found or str(found[n]["verdict"]).lower() == "ok":
+                    found[n] = r
+    if not found:
+        raise ValueError("the reply had no verdicts")
+    return {"results": list(found.values())}
+
+
 def ask_gemini(prompt, keys, first_slot, grounded=False):
     """Try every key (starting at first_slot) with every model. Returns the parsed dict.
     grounded=True lets the model search Google (used by the checking pass; the API does not allow JSON mode together with search,
@@ -124,11 +144,13 @@ def ask_gemini(prompt, keys, first_slot, grounded=False):
                 try:
                     with urllib.request.urlopen(req, timeout=300) as r:
                         resp = json.loads(r.read().decode("utf-8"))
-                    text = "".join(p.get("text", "") for p in resp["candidates"][0]["content"]["parts"])
+                    cand = resp["candidates"][0]
+                    parts = cand.get("content", {}).get("parts")
+                    if not parts:
+                        raise ValueError(f"empty reply (finishReason {cand.get('finishReason')})")
+                    text = "".join(p.get("text", "") for p in parts)
                     text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
-                    if grounded:
-                        text = text[text.index("{"):text.rindex("}") + 1]
-                    return json.loads(text)
+                    return search_results(text) if grounded else json.loads(text)
                 except urllib.error.HTTPError as e:
                     msg = e.read().decode("utf-8", "ignore")
                     if e.code == 429 and re.search(r"per\s*day", msg, re.I):
