@@ -88,6 +88,11 @@ def error_reason(body):
         return " ".join(body.split())[:220]
 
 
+# Google Search on the FREE tier works only with the 2.5 models (3.x answers 429). They answer 404 on some keys
+# and work on others, so keep them even if one key refuses.
+SEARCH_MODELS = ["gemini-2.5-flash", "gemini-2.5-flash-lite"]
+
+
 def ask_gemini(prompt, keys, first_slot, grounded=False):
     """Try every key (starting at first_slot) with every model. Returns the parsed dict.
     grounded=True lets the model search Google (used by the checking pass; the API does not allow JSON mode together with search,
@@ -97,12 +102,13 @@ def ask_gemini(prompt, keys, first_slot, grounded=False):
     order = sorted(keys, key=lambda k: (k[0] - first_slot) % 6)
     last = "no key"
     waits = [60, 120, 240]
-    dead = set()      # model names that answered 404: skipped, and not counted in the daily-limit test
+    dead = set()      # (key slot, model) that answered 404: skipped, and not counted in the daily-limit test
+    models = SEARCH_MODELS if grounded else MODELS
     for rnd in range(len(waits) + 1):
         tries = day_out = 0
         for slot, key in order:
-            for model in MODELS:
-                if model in dead:
+            for model in models:
+                if (slot, model) in dead:
                     continue
                 cfg = {"temperature": 0.1 if grounded else 0.5, "maxOutputTokens": 32768}
                 if not grounded:
@@ -131,13 +137,15 @@ def ask_gemini(prompt, keys, first_slot, grounded=False):
                     else:
                         last = f"key {slot} {model}: HTTP {e.code}"
                         if e.code == 404:
-                            dead.add(model)
+                            dead.add((slot, model))
                             tries -= 1
                     kind = "searched check" if grounded else "writing"
                     last += f" ({kind}) {error_reason(msg)}"
                 except Exception as e:
                     last = f"key {slot} {model}: {type(e).__name__}: {e}"
                 log(f"  failed: {last}")
+        if order and len(dead) == len(order) * len(models):
+            raise RuntimeError(f"none of your keys can use {', '.join(models)} (HTTP 404)")
         if tries and day_out == tries:
             raise QuotaOut(f"every Gemini key/model is out of its daily limit ({last})")
         if rnd < len(waits):
