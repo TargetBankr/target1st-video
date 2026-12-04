@@ -6,6 +6,8 @@
 4. Workflow **1D** adds the questions to the bank and empties the file. Wait for it to finish before the next paste.
    (You can also paste several replies one below the other and commit once.)
 
+Broken or cut-off questions are dropped one by one; the rest are added. The file is kept only if nothing could be used.
+
 `subject` is `haryana`, `india` or `science`. The end of each 1D run summary lists the next topics to use.
 
 ## The prompt

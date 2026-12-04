@@ -19,17 +19,28 @@ CITE = re.compile(r"\s*\[(?:cite(?:_start|_end)?[^\]]*|\d+(?:\s*,\s*\d+)*)\]")
 
 
 def blocks(text):
-    """Every {"subject", "topic", "questions"} block in a pasted reply (words and code fences around them are ignored)."""
+    """One entry per pasted reply. Questions are read one by one, so a broken or cut-off question loses only itself."""
     text = CITE.sub("", text)
-    dec, pos, out = json.JSONDecoder(), 0, []
-    while (pos := text.find("{", pos)) >= 0:
-        try:
-            obj, pos = dec.raw_decode(text, pos)
-        except ValueError:
-            pos += 1
-            continue
-        if isinstance(obj, dict) and isinstance(obj.get("questions"), list):
-            out.append(obj)
+    dec = json.JSONDecoder(strict=False)             # a line break inside a sentence is fine
+    starts = [m.start() for m in re.finditer(r'"subject"\s*:', text)]
+    out = []
+    for a, b in zip(starts, starts[1:] + [len(text)]):
+        part = text[a:b]
+        head = {k: re.search(rf'"{k}"\s*:\s*"([^"\n]*)"', part) for k in ("subject", "topic")}
+        found, pos = [], 0
+        while (pos := part.find("{", pos)) >= 0:
+            try:
+                obj, end = dec.raw_decode(part, pos)
+            except ValueError:
+                pos += 1
+                continue
+            if isinstance(obj, dict) and "q" in obj:
+                found.append(obj)
+                pos = end
+            else:
+                pos += 1
+        out.append({**{k: m.group(1) if m else "" for k, m in head.items()}, "questions": found,
+                    "broken": max(0, len(re.findall(r'"q"\s*:', part)) - len(found))})
     return out
 
 
@@ -67,18 +78,21 @@ def main():
     report, bad = [], 0
     if not text:
         report.append("The paste file is empty. Nothing to add.")
-    elif not found:
+    elif not any(b["questions"] for b in found):
+        found = []
         report.append(f"No readable JSON in {PASTE}. Nothing added; your text stays in the file so you can fix it.")
         bad = 1
     for b in found:
+        usable = b["subject"].strip().lower() in SUBJECTS and b["topic"].strip() and b["questions"]
         added, notes = add(b, pool, state)
-        report.append(f"**{b.get('subject')} · {b.get('topic')}**: added {added} of {len(b['questions'])}")
+        report.append(f"**{b['subject']} · {b['topic']}**: added {added} of {len(b['questions']) + b['broken']}")
+        if b["broken"]:
+            report.append(f"- {b['broken']} broken or cut-off question(s) dropped")
         report += [f"- {n}" for n in notes]
-    # a reply cut off in the middle has no closing bracket and would be lost silently: keep the file then
-    if found and text.count('"questions"') > len(found):
-        report.append("::warning::A part of the paste could not be read (cut off or broken). The file was NOT emptied.")
-        bad = 1
-    elif found:
+        if not usable:                      # a whole reply was unreadable: do not throw it away
+            report.append("::warning::This reply could not be used. The file was NOT emptied.")
+            bad = 1
+    if found and not bad:
         open(PASTE, "w").close()
     save_pool(pool)
     jsave(os.path.join(DIR, "state.json"), state)
