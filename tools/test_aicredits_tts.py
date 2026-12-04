@@ -2,6 +2,7 @@
 """Small test: can the AICredits key voice one Hindi line with Gemini TTS? Not used by the video pipeline."""
 import json
 import os
+import subprocess
 import sys
 import urllib.error
 import urllib.request
@@ -11,6 +12,7 @@ URL = "https://api.aicredits.in/v1/audio/speech"
 MODELS = ["google/gemini-3.8-flash-tts", "google/gemini-3.8-flash-lite-tts"]
 TEXT = "नमस्ते दोस्तों! पहला प्रश्न: हरियाणा राज्य का गठन कब हुआ था? सही उत्तर है, एक नवंबर उन्नीस सौ छियासठ।"
 OUT = "tts_test"
+SPEED = 1.15                                # same as the Mega Revision videos
 
 
 def save(data, kind, name):
@@ -32,6 +34,16 @@ def save(data, kind, name):
     with open(path, "wb") as f:
         f.write(data)
     return path
+
+
+def speed_up(path):
+    """A second copy at video speed (ffmpeg atempo, as build.py does). The original is kept if this fails."""
+    fast = f"{os.path.splitext(path)[0]}-{SPEED}x.wav"
+    try:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-filter:a", f"atempo={SPEED:.3f}", fast], check=True)
+        print(f"   {SPEED}x copy -> {fast}")
+    except Exception as e:
+        print(f"   could not make the {SPEED}x copy: {e}")
 
 
 def main():
@@ -61,6 +73,7 @@ def main():
             if path:
                 print(f"OK {model} ({fmt}): {len(data)} bytes, type '{kind}' -> {path}")
                 worked += 1
+                speed_up(path)
             else:
                 print(f"{model} ({fmt}): reply is not audio, type '{kind}': {data[:600]!r}")
             break                           # a 200 reply is billed: never ask the same model twice

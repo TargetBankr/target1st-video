@@ -9,6 +9,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Install ffmpeg if missing
+        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - name: Voice one line with each model
         env:
           AICREDITS_API_KEY: ${{ secrets.AICREDITS_API_KEY }}
