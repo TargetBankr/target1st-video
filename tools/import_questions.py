@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""Add questions written in the Gemini app to the mega revision bank. No API calls.
+
+Reads series/PASTE_HERE.txt (one or more pasted Gemini replies), checks each question with the same rules as the
+automatic maker, drops repeats, adds the rest to series/mega/pool.jsonl and empties the file for the next paste.
+"""
+import json
+import os
+import re
+import sys
+import time
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from make_mega import DIR, SUBJECTS, jload, jsave, known_pairs, pick_topics, read_bank, save_pool, stock  # noqa: E402
+from make_series import clean, is_duplicate, norm_title, toks  # noqa: E402
+
+PASTE = "series/PASTE_HERE.txt"
+CITE = re.compile(r"\s*\[(?:cite(?:_start|_end)?[^\]]*|\d+(?:\s*,\s*\d+)*)\]")
+
+
+def blocks(text):
+    """Every {"subject", "topic", "questions"} block in a pasted reply (words and code fences around them are ignored)."""
+    text = CITE.sub("", text)
+    dec, pos, out = json.JSONDecoder(), 0, []
+    while (pos := text.find("{", pos)) >= 0:
+        try:
+            obj, pos = dec.raw_decode(text, pos)
+        except ValueError:
+            pos += 1
+            continue
+        if isinstance(obj, dict) and isinstance(obj.get("questions"), list):
+            out.append(obj)
+    return out
+
+
+def add(block, pool, state):
+    """(added, notes) for one block."""
+    s, topic = str(block.get("subject", "")).strip().lower(), str(block.get("topic", "")).strip()
+    if s not in SUBJECTS or not topic:
+        return 0, [f"block skipped: subject must be one of {', '.join(SUBJECTS)} and topic must be filled"]
+    good, notes = clean(block)
+    pairs, added, unsure = known_pairs(pool), 0, 0
+    for q in good:
+        if q.pop("_conf") != "high":
+            unsure += 1
+        elif is_duplicate(q, pairs):
+            notes.append(f"repeat: {q['q'][:60]}")
+        else:
+            pool.append({"s": s, "topic": topic, **q, "src": "Gemini app",
+                         "added": time.strftime("%Y-%m-%d"), "used": 0})
+            pairs.append((toks(q["q"]), norm_title(q["options"]["ABCD".index(q["answer"])])))
+            added += 1
+    if unsure:
+        notes.append(f"{unsure} left out because they were not marked high confidence")
+    if added:
+        state.setdefault("used", {}).setdefault(topic, []).append("app")
+    return added, notes
+
+
+def main():
+    pool = read_bank(os.path.join(DIR, "pool.jsonl"))
+    cfg = jload(os.path.join(DIR, "config.json"))
+    state = jload(os.path.join(DIR, "state.json"), {"next": cfg["start_number"], "used": {}})
+    with open(PASTE, encoding="utf-8-sig") as f:
+        text = f.read().strip()
+    found = blocks(text) if text else []
+    report, bad = [], 0
+    if not text:
+        report.append("The paste file is empty. Nothing to add.")
+    elif not found:
+        report.append(f"No readable JSON in {PASTE}. Nothing added; your text stays in the file so you can fix it.")
+        bad = 1
+    for b in found:
+        added, notes = add(b, pool, state)
+        report.append(f"**{b.get('subject')} · {b.get('topic')}**: added {added} of {len(b['questions'])}")
+        report += [f"- {n}" for n in notes]
+    # a reply cut off in the middle has no closing bracket and would be lost silently: keep the file then
+    if found and text.count('"questions"') > len(found):
+        report.append("::warning::A part of the paste could not be read (cut off or broken). The file was NOT emptied.")
+        bad = 1
+    elif found:
+        open(PASTE, "w").close()
+    save_pool(pool)
+    jsave(os.path.join(DIR, "state.json"), state)
+
+    topics = jload(os.path.join(DIR, "topics.json"))
+    report += ["", "## Bank now (unused / needed for one set)"]
+    report += [f"- {s}: {len(stock(pool, s))} / {cfg['split'][s]}" for s in SUBJECTS]
+    report += ["", "## Next topics to paste into the prompt"]
+    for s in SUBJECTS:
+        report += [f"- {s}: {t}" for t in pick_topics(topics[s], state.get("used", {}), 3, set())]
+    text = "\n".join(report) + "\n"
+    print(text)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write(text)
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

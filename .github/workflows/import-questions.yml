@@ -1,0 +1,43 @@
+name: "1D · Import questions from the Gemini app"
+# Paste the Gemini reply into series/PASTE_HERE.txt and commit: this runs by itself. See series/GEMINI_APP.md
+on:
+  push:
+    branches: [main]
+    paths: ["series/PASTE_HERE.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mega-revision
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Add the questions to the bank
+        run: python -u tools/import_questions.py
+      - name: Save the files
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A series/
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+          else
+            git commit -m "Import questions from the Gemini app"
+            for i in 1 2 3; do
+              git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+              git rebase --abort || true
+              sleep 10
+            done
+            echo "::error::could not save (the paste file changed while this ran?). Run 1D again."
+            exit 1
+          fi
