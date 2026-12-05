@@ -134,6 +134,8 @@ import json
 import os
 import random
 import re
+
+import pen
 import subprocess
 import sys
 import time
@@ -169,6 +171,10 @@ THEMES = {
               "ansfg": "#ffffff", "pt": "#2b1b0e", "wm": "rgba(122,31,43,.08)", "badgebg": "#7a1f2b",
               "badgefg": "#fdf6e3", "cd": "#7a1f2b", "trickbg": "#f3e2b3", "trickfg": "#4a2c0a",
               "num": "#7a1f2b", "font": SERIF},
+    "sapphire": {"bg": "#f1f5fd", "fg": "#101a33", "q": "#17336b", "rule": "#17336b", "ans": "#1f6d3f",
+                 "ansfg": "#ffffff", "pt": "#101a33", "wm": "rgba(23,51,107,.08)", "badgebg": "#17336b",
+                 "badgefg": "#f1f5fd", "cd": "#17336b", "trickbg": "#dbe6fb", "trickfg": "#14264d",
+                 "num": "#17336b", "font": SERIF},
 }
 
 CSS = """
@@ -432,16 +438,31 @@ def _hand(t):
     return SAY0 + t + SAY1
 
 
+def _plain_mark(q, st, k, fx):
+    """Without the effects engine (plain fallback video) the struck and the right option are still shown."""
+    if fx:
+        return ""
+    if st.get("pick") and k == "ABCD".index(q["answer"].strip().upper()):
+        return ' style="background:var(--ans);color:var(--ansfg)"'
+    if (st.get("cut") or st.get("pick")) and k in pen.cut_options(q):
+        return ' style="opacity:.4;text-decoration:line-through"'
+    return ""
+
+
 def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
     reel = aspect == "reel"
     fxm = ("reel" if reel else "long") if fx else None   # long = YouTube effects: calm, no per-question zoom or highlight
     fx = fxm is not None
     if reel:
         layout = "list"
-    th = THEMES[theme]
+    penned = fxm == "long" and bool(meta.get("pen", True))
+    theme = st.get("theme") or theme
+    th = dict(THEMES[theme], pen="#1d4ed8" if theme in ("classic", "royal") else "#d80000")
     vars_css = ":root{" + "".join(f"--{k}:{v};" for k, v in th.items()) + "}"
     sub = f' — {esc(meta["subtitle"])}' if meta.get("subtitle") else ""
     head = f'<div class="head">{esc(meta["title"])}{sub}</div>'
+    if not reel and meta.get("pen", True) and pen.head_line(meta):
+        head = f'<div class="head">{esc(pen.head_line(meta))}</div>'
     body = ""
     mode = st["mode"]
     if mode == "intro":
@@ -506,13 +527,14 @@ def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
                     f'<br>{st["i"]}. {kw(q["q"], "q")}</div>')
         elif fxm == "long":
             body = (f'<div class="qn">प्रश्न {st["i"]} / {len(qs)}</div>'
-                    f'<div class="q" style="margin-top:14px">{st["i"]}. {esc(q["q"])}</div>')
+                    f'<div class="q" style="margin-top:14px">{st["i"]}. {kw(q["q"], "q") if penned else esc(q["q"])}</div>')
         else:
             body = f'<div class="q">{st["i"]}. {esc(q["q"])}</div>'
         if st.get("opts"):
             cls = "opts grid" if layout == "grid" else "opts"
             body += f'<div class="{cls}">' + "".join(
-                f'<div class="opt" data-o="{k}">{l}) {esc(t)}</div>' for k, (l, t) in enumerate(zip("ABCD", q["options"]))
+                f'<div class="opt" data-o="{k}"{_plain_mark(q, st, k, fx)}>{l}) {esc(t)}</div>'
+                for k, (l, t) in enumerate(zip("ABCD", q["options"]))
             ) + "</div>"
         if fx and st.get("rb"):
             body += ring_html(st["rb"] == "show", st.get("cd", ""), "lg" if fxm == "long" else "")
@@ -530,7 +552,7 @@ def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
             if fxm == "reel" and k == st["pts"]:   # the point being spoken now lights up word by word
                 body += f'<div class="pt kw" style="--hl:var(--num)"><b>{k}.</b>{kw(txt, f"p{k}")}</div>'
             else:
-                body += f'<div class="pt"><b>{k}.</b>{esc(txt)}</div>'
+                body += f'<div class="pt"><b>{k}.</b>{kw(txt, f"p{k}") if penned else esc(txt)}</div>'
         body += "</div>"
     elif mode == "trick":
         q = qs[st["i"] - 1]
@@ -545,7 +567,7 @@ def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
         # "fit" is shrunk (CSS zoom) by render_images only when a slide would run into the bottom safe zone
         return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS_REEL}{CSS_REEL_FX if fx else ""}</style></head>'
                 f'<body><div class="wm">Target1st</div><div class="wrap"><div id="fit">{head}{body}</div></div></body></html>')
-    return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS}{CSS_CHECK}{CSS_QRCTA}{CSS_REEL_FX + CSS_LONG_FX if fx else ""}</style></head>'
+    return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS}{CSS_CHECK}{CSS_QRCTA}{CSS_REEL_FX + CSS_LONG_FX if fx else ""}{pen.CSS_PEN if penned else ""}</style></head>'
             f'<body><div class="wm">Target1st</div><div class="wrap">{head}{body}</div></body></html>')
 
 
@@ -740,7 +762,13 @@ def make_steps(data, limit, fmt, aspect="wide", long_fx=False):
         if fmt == "quiz":
             for n in range(cd, 0, -1):
                 steps.append({"state": {"mode": "q", "i": i, "opts": True, "cd": n}, "silence": 1.0})
-        steps.append({"state": {"mode": "answer", "i": i, "pts": 0},
+        if long_fx and meta.get("pen", True):
+            # strike two wrong options in silence, then circle the right one on the same slide while it is named
+            steps.append({"state": {"mode": "q", "i": i, "opts": True, "cut": True}, "silence": pen.CUT_SECS})
+            ans_state = {"mode": "q", "i": i, "opts": True, "pick": True}
+        else:
+            ans_state = {"mode": "answer", "i": i, "pts": 0}
+        steps.append({"state": ans_state,
                       "say": (f"सही उत्तर {LET_SAY[ans]}, {osay[idx]}।" if lean
                               else f"सही उत्तर है, ऑप्शन {LET_SAY[ans]}, {osay[idx]}।")})
         for k, p in enumerate(q["points"][:max_pts] if max_pts else q["points"], 1):
@@ -2022,6 +2050,8 @@ def main():
     meta = data["meta"]
     theme = pick(a.theme, meta.get("theme"), "classic", list(THEMES))
     layout = pick(a.layout, meta.get("layout"), "list", ["list", "grid"])
+    if a.theme and a.theme != "auto":   # a theme chosen by hand for this run stays for the whole video
+        meta["theme_rotate"] = False
     fmt = pick(a.format, meta.get("format"), "quiz", ["quiz", "revision"])
     aspect_names = {"9:16": "reel", "vertical": "reel", "reels": "reel", "16:9": "wide", "landscape": "wide"}
     aspect = str(a.aspect if a.aspect and a.aspect != "auto" else (meta.get("aspect") or "wide")).strip().lower()

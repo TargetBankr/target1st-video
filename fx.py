@@ -39,6 +39,8 @@ import subprocess
 import wave
 from pathlib import Path
 
+import pen
+
 FPS = 30
 SR = 48000
 SCALE = 1.5          # screenshots are made 1.5x bigger so the zoom stays sharp
@@ -116,8 +118,41 @@ def plan(bld, meta, qs, steps, fmt, kind="reel"):
         dur = s["dur"]
         sp = dur if "silence" in s else max(0.3, dur - s["pause"])
         ev, final = [(0.0, {})], {}
+        penned = not reel and bool(meta.get("pen", True))
         if s.get("filler"):
             ev, final = [(0.0, last_final)], last_final
+        elif penned and mode == "q" and not st.get("opts"):
+            q = qs[st["i"] - 1]
+            words = str(q["q"]).split()
+            marks = pen.question_marks(q["q"], q.get("mark"))
+            at = word_starts(words, sp)
+            ev = pen.events(pen.strokes(marks, "q", [at[b] + pen.LAG for _, _, b in marks]), dur)
+            final = ev[-1][1]
+        elif penned and mode == "q" and (st.get("cut") or st.get("pick")):
+            q = qs[st["i"] - 1]
+            st["rb"] = "hide"
+            marks = pen.question_marks(q["q"], q.get("mark"))
+            done = [m for _, m in pen.strokes(marks, "q", [0] * len(marks))]
+            cuts = [{"t": "strike", "o": k} for k in pen.cut_options(q)]
+            if st.get("cut"):
+                ev = pen.events([(0.05, cuts[0]), (0.55, cuts[1])], dur, done)
+            else:
+                right = {"t": "circle", "o": "ABCD".index(q["answer"].strip().upper())}
+                ev = pen.events([(min(0.5, sp * 0.3), right)], dur, done + cuts)
+            final = ev[-1][1]
+        elif penned and mode == "answer" and st["pts"]:
+            q = qs[st["i"] - 1]
+            done, timed = [], []
+            for k in range(1, st["pts"] + 1):
+                txt = bld.norm_point(q["points"][k - 1])["show"]
+                marks = pen.middle_mark(txt)
+                if k < st["pts"]:
+                    done += [m for _, m in pen.strokes(marks, f"p{k}", [0] * len(marks))]
+                else:
+                    at = word_starts(txt.split(), sp)
+                    timed = pen.strokes(marks, f"p{k}", [at[b] + pen.LAG for _, _, b in marks])
+            ev = pen.events(timed, dur, done)
+            final = ev[-1][1]
         elif mode == "q" and not st.get("opts"):
             if reel:
                 ev, final = words_events(qs[st["i"] - 1]["q"], "q", sp)
@@ -165,6 +200,12 @@ def plan(bld, meta, qs, steps, fmt, kind="reel"):
         elif mode == "trick":
             txt = bld.norm_point(qs[st["i"] - 1]["trick"])["show"]
             ev, final = words_events(txt, "t", sp)
+        if penned and mode == "q" and st.get("opts") and not (st.get("cut") or st.get("pick") or s.get("filler")):
+            q = qs[st["i"] - 1]
+            marks = pen.question_marks(q["q"], q.get("mark"))
+            done = [dict(m, p=1) for _, m in pen.strokes(marks, "q", [0] * len(marks))]
+            ev = [(t, dict(f, pen=done)) for t, f in ev]
+            final = ev[-1][1]
         plans.append({"state": st, "events": ev, "final": final})
         last_final = final
     return plans
@@ -202,6 +243,8 @@ def render_frames(bld, meta, qs, steps, plans, work, theme, fmt, kind="reel", la
                                                "reel" if reel else "wide", fx=True))
                 page.evaluate("document.fonts.ready")
                 z, height = page.evaluate(bld.FIT_JS, h - bld.REEL_TOP - bld.REEL_BOTTOM) if reel else (1, 0)
+                if not reel and meta.get("pen", True):
+                    page.evaluate(pen.FIT_JS)
                 if z < 1:
                     bad = height > h - bld.REEL_TOP - bld.REEL_BOTTOM
                     print(f"{'WARNING' if bad else 'NOTE'} Q{st.get('i', 0)} {st['mode']} slide shrunk to {z * 100:.0f}% "
@@ -211,6 +254,8 @@ def render_frames(bld, meta, qs, steps, plans, work, theme, fmt, kind="reel", la
                         continue
                     if frames[k]:
                         page.evaluate(APPLY_JS, frames[k])
+                    if "pen" in frames[k]:
+                        page.evaluate(pen.DRAW_JS, frames[k]["pen"])
                     path = imgdir / f"{len(cache):05d}.png"
                     page.screenshot(path=str(path))
                     cache[key] = path
@@ -386,7 +431,7 @@ def sfx_events(meta, steps, kind="reel"):
                 ev.append((t, "whoosh", 0.35))
             elif m in ("check", "qrcta"):
                 ev.append((t, "pop", 0.35))
-            elif m == "answer" and st["pts"] == 0:
+            elif (m == "answer" and st["pts"] == 0) or st.get("pick"):
                 ev.append((t, "ding", 0.35))
             elif m == "trick":
                 ev.append((t, "pop", 0.28))
@@ -478,6 +523,10 @@ def build_reel(bld, meta, qs, steps, work, theme, fmt, out_mp4, voice_wav, total
         f_prev = f_end
     total_frames = f_prev
     plans = plan(bld, meta, qs, steps, fmt, kind)
+    if kind == "long" and meta.get("pen", True) and meta.get("theme_rotate", True):
+        for pl, name in zip(plans, pen.themes_for(meta, steps, len(qs))):
+            pl["state"]["theme"] = name
+        theme = plans[0]["state"]["theme"]   # progress bar colour
     render_frames(bld, meta, qs, steps, plans, work, theme, fmt, kind, layout)
     mix = mix_audio(meta, steps, work, voice_wav, total, kind)
     if kind == "long":
