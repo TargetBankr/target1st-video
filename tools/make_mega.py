@@ -28,6 +28,7 @@ from make_series import (QuotaOut, ask_gemini, balance_answers, clean, fake_ques
 DIR = "series/mega"
 POOL = os.path.join(DIR, "pool.jsonl")
 NAMES = {"haryana": "हरियाणा GK", "india": "भारत GK", "science": "विज्ञान", "hindi": "सामान्य हिंदी", "english": "English"}
+TITLE_NAMES = {"haryana": "Haryana GK", "india": "Indian GK", "science": "Science", "hindi": "Hindi", "english": "English"}
 LANGUAGE = ("hindi", "english")     # repeat check is stricter about "same", see is_duplicate
 LAST = ("english",)                 # always at the end of a set (keeps the voice from slipping into a foreign accent)
 ALIASES = {"haryana gk": "haryana", "हरियाणा": "haryana", "india gk": "india", "indian gk": "india", "भारत": "india",
@@ -205,13 +206,45 @@ def add_batch(skey, cfg, state, topics, pool, keys, args):
 
 def fill(goal, max_batches, cfg, state, topics, pool, keys, args):
     """Add batches, emptiest subject first, until every subject has goal[s] unused questions or max_batches ran."""
+    skip, empty = set(), {}
+    if not (keys or args.fake or args.dry_run):
+        skip.update(LANGUAGE)       # no key: do not sit through the retry waits for an optional subject
     for _ in range(max_batches):
-        low = [s for s in goal if len(stock(pool, s)) < goal[s]]
+        low = [s for s in goal if s not in skip and len(stock(pool, s)) < goal[s]]
         if not low:
             return
-        add_batch(min(low, key=lambda s: len(stock(pool, s)) / goal[s]), cfg, state, topics, pool, keys, args)
+        s = min(low, key=lambda s: len(stock(pool, s)) / goal[s])
+        try:
+            got = add_batch(s, cfg, state, topics, pool, keys, args)
+        except Exception as e:      # Hindi / English can be replaced by other subjects, so they never stop a set
+            if s not in LANGUAGE:
+                raise
+            log(f"::warning::no new {s} questions: {type(e).__name__}: {e}")
+            skip.add(s)
+            continue
         if args.dry_run:
             return
+        if s in LANGUAGE and not got:
+            empty[s] = empty.get(s, 0) + 1
+            if empty[s] >= 2:
+                skip.add(s)
+
+
+def replace_missing(split, pool):
+    """Hindi / English short of questions -> their places go to the other subjects, one each in turn."""
+    want = dict(split)
+    others = [s for s in split if s not in LANGUAGE and split[s]]
+    k = 0
+    for s in LANGUAGE:
+        short = max(0, want.get(s, 0) - len(stock(pool, s)))
+        if not short or not others:
+            continue
+        want[s] -= short
+        log(f"::warning::{s}: {short} question(s) short, replaced with {', '.join(others)}")
+        for _ in range(short):
+            want[others[k % len(others)]] += 1
+            k += 1
+    return want
 
 
 def make_one(cfg, state, topics, pool, keys, args):
@@ -219,6 +252,10 @@ def make_one(cfg, state, topics, pool, keys, args):
     fill(split, 18, cfg, state, topics, pool, keys, args)
     if args.dry_run:
         return None
+    wanted = replace_missing(split, pool)
+    if wanted != split:
+        split = wanted
+        fill(split, 18, cfg, state, topics, pool, keys, args)     # only if the others are now short too
     if any(len(stock(pool, s)) < split[s] for s in split):
         log("::error::not enough checked questions for a set yet ("
             + ", ".join(f"{s} {len(stock(pool, s))}/{split[s]}" for s in split) + "). They stay saved for the next run.")
@@ -238,7 +275,9 @@ def make_one(cfg, state, topics, pool, keys, args):
 
     meta = dict(cfg["meta"])
     slots = cfg.get("voice_key_slots") or [meta.get("key_slot", 1)]
-    fmt = {"num": num, "set": num - int(cfg.get("set_offset", 0)), "n": len(allq)}
+    present = {q["s"] for q in allq}
+    fmt = {"num": num, "set": num - int(cfg.get("set_offset", 0)), "n": len(allq),
+           "subjects": ", ".join(TITLE_NAMES[s] for s in SUBJECTS if s in present)}
     meta.update({"title": cfg["title"].format(**fmt), "subtitle": cfg["subtitle"].format(**fmt),
                  "key_slot": int(slots[num % len(slots)])})
     questions = []

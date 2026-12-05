@@ -47,7 +47,7 @@ def blocks(text):
 
 def add(block, pool, state):
     """(added, notes) for one block."""
-    s, topic = subject_key(block.get("subject", "")), str(block.get("topic", "")).strip()
+    s, topic = subject_key(block.get("subject", "")), re.sub(r"^\d+[.)]\s*", "", str(block.get("topic", "")).strip())
     if s not in SUBJECTS or not topic:
         return 0, [f"block skipped: subject must be one of {', '.join(SUBJECTS)} and topic must be filled"]
     listed = jload(os.path.join(DIR, "topics.json")).get(s, [])

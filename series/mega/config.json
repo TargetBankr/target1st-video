@@ -1,16 +1,16 @@
 {
  "_help": "Settings for 1C · Mega Revision (auto). Edit here, not in the workflow. meta = copied from mega11.done.json; title/subtitle/key_slot are filled in per set.",
  "start_number": 13,
- "title": "Haryana Group D Practice Set {set} (Haryana GK, Indian GK, Science)",
+ "title": "Haryana Group D Practice Set {set} ({subjects})",
  "subtitle": "MEGA REVISION HARYANA GROUP D - {num}",
  "set_offset": 9,
  "questions": 100,
  "split": {
-  "haryana": 35,
-  "india": 35,
-  "science": 30,
-  "hindi": 0,
-  "english": 0
+  "haryana": 28,
+  "india": 28,
+  "science": 24,
+  "hindi": 10,
+  "english": 10
  },
  "pool": {
   "batch": 30,

@@ -10,7 +10,9 @@ Broken or cut-off questions are dropped one by one; the rest are added. The file
 
 `subject` is `haryana`, `india`, `science`, `hindi` or `english`. Capitals and spaces don't matter (`Hindi` = `hindi`); any other name is rejected, it never makes a new subject.
 
-In a set the subjects are mixed at random, with all English questions at the end. How many of each: `"split"` in `series/mega/config.json` (`hindi` and `english` are 0 until you raise them). The end of each 1D run summary lists the next topics to use.
+If Hindi or English questions are short, workflow 1C first tries to write them with your API keys; if that fails, other subjects take their places in that set.
+
+In a set the subjects are mixed at random, with all English questions at the end. How many of each: `"split"` in `series/mega/config.json` (now 28 / 28 / 24 / 10 / 10 = 100). The end of each 1D run summary lists the next topics to use.
 
 ## The prompt
 
