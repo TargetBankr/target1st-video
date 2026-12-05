@@ -1,0 +1,144 @@
+name: "Voice test"
+
+# Listen to a voice before using it in a video. Actions > Voice test > Run workflow > pick a voice.
+# The mp3 is under "Artifacts" on the finished run page. Nothing in the repo or your videos changes.
+# NEW VOICE LATER: type its ID in "custom_voice" and pick the engine, or add one line to the voice list below.
+# To use a voice in a video, put it in the JSON meta: sarvam_speaker (+ sarvam_model), gemini_voice, or voice (Edge).
+
+on:
+  workflow_dispatch:
+    inputs:
+      voice:
+        description: "Voice (engine | name | gender)"
+        type: choice
+        default: "compare | sarvam | 4 best female"
+        options:
+          - "compare | sarvam | 4 best female"
+          - "sarvam | ritu_hi_edtech | female"
+          - "sarvam | sanchita_hi_edtech | female"
+          - "sarvam | shruti_hi_edtech | female"
+          - "sarvam | ishita_hi_edtech | female"
+          - "sarvam | roopa_hi_narration | female"
+          - "sarvam | simran_hi_narration | female"
+          - "sarvam | tanya_hi_narration | female"
+          - "sarvam | shilpa_hi_narration | female"
+          - "sarvam | roopa_hi_conversational | female"
+          - "sarvam | kavya_hi_conversational | female"
+          - "sarvam | shreya_hi_conversational | female"
+          - "sarvam | ritu_hi_conversation | female"
+          - "sarvam | simran_hi_conversation | female"
+          - "sarvam | sarika_hi_conversation | female"
+          - "sarvam | aparna_hi_customer | female"
+          - "sarvam | priya_hi_recovery | female"
+          - "sarvam | suhani_hi_social | female"
+          - "sarvam | ishita_enhi_customer | female"
+          - "sarvam | priya | female (v3)"
+          - "sarvam | ishita | female (v3)"
+          - "sarvam | ritu | female (v3)"
+          - "sarvam | neha | female (v3)"
+          - "sarvam | pooja | female (v3)"
+          - "sarvam | simran | female (v3)"
+          - "sarvam | kavya | female (v3)"
+          - "sarvam | shreya | female (v3)"
+          - "sarvam | roopa | female (v3)"
+          - "sarvam | tanya | female (v3)"
+          - "sarvam | shruti | female (v3)"
+          - "sarvam | suhani | female (v3)"
+          - "sarvam | kavitha | female (v3)"
+          - "sarvam | rupali | female (v3)"
+          - "sarvam | aayan_hi_conversational | male"
+          - "sarvam | shubh | male (v3)"
+          - "sarvam | aayan | male (v3)"
+          - "gemini | Kore | female"
+          - "gemini | Achernar | female"
+          - "gemini | Aoede | female"
+          - "gemini | Autonoe | female"
+          - "gemini | Callirrhoe | female"
+          - "gemini | Despina | female"
+          - "gemini | Erinome | female"
+          - "gemini | Gacrux | female"
+          - "gemini | Laomedeia | female"
+          - "gemini | Leda | female"
+          - "gemini | Pulcherrima | female"
+          - "gemini | Sulafat | female"
+          - "gemini | Vindemiatrix | female"
+          - "gemini | Zephyr | female"
+          - "gemini | Achird | male"
+          - "gemini | Algenib | male"
+          - "gemini | Algieba | male"
+          - "gemini | Alnilam | male"
+          - "gemini | Charon | male"
+          - "gemini | Enceladus | male"
+          - "gemini | Fenrir | male"
+          - "gemini | Iapetus | male"
+          - "gemini | Orus | male"
+          - "gemini | Puck | male"
+          - "gemini | Rasalgethi | male"
+          - "gemini | Sadachbia | male"
+          - "gemini | Sadaltager | male"
+          - "gemini | Schedar | male"
+          - "gemini | Umbriel | male"
+          - "gemini | Zubenelgenubi | male"
+          - "edge | hi-IN-SwaraNeural | female"
+          - "edge | en-IN-NeerjaNeural | female"
+          - "edge | hi-IN-MadhurNeural | male"
+          - "edge | en-IN-PrabhatNeural | male"
+      custom_voice:
+        description: "A voice that is not in the list (empty = use the list)"
+        default: ""
+      engine:
+        description: "Engine of the custom voice"
+        type: choice
+        default: "same as list"
+        options: ["same as list", sarvam, gemini, edge]
+      text:
+        description: "Sample text (empty = a Hindi quiz line)"
+        default: ""
+      speed:
+        description: "Speed (empty = same as videos: sarvam 1.2, gemini 1.3, edge 1.75)"
+        default: ""
+      key_slot:
+        description: "Which API key"
+        type: choice
+        default: "1"
+        options: ["1", "2", "3", "4", "5"]
+
+permissions:
+  contents: read
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install edge-tts
+      - name: Make the sample
+        env:
+          CHOICE: ${{ inputs.voice }}
+          CUSTOM_VOICE: ${{ inputs.custom_voice }}
+          ENGINE: ${{ inputs.engine }}
+          TEXT: ${{ inputs.text }}
+          SPEED: ${{ inputs.speed }}
+          KEY_SLOT: ${{ inputs.key_slot }}
+          OUT_DIR: samples
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          SARVAM_API_KEY_2: ${{ secrets.SARVAM_API_KEY_2 }}
+          SARVAM_API_KEY_3: ${{ secrets.SARVAM_API_KEY_3 }}
+          SARVAM_API_KEY_4: ${{ secrets.SARVAM_API_KEY_4 }}
+          SARVAM_API_KEY_5: ${{ secrets.SARVAM_API_KEY_5 }}
+        run: python tools/voice_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-sample
+          path: samples/*.mp3
+          if-no-files-found: ignore
