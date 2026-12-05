@@ -33,7 +33,7 @@ from make_daily_ca import MODELS, norm_title  # noqa: E402  (same text-model lis
 
 HI = re.compile(r"[ऀ-ॿ]")
 # options that point at other options ("A और B दोनों", "उपरोक्त सभी"): never move these around
-LOCK = re.compile(r"दोनों|उपरोक्त|सभी|इनमें से|कोई नहीं|\b[ABCD]\s*(?:और|तथा|,)|केवल\s*[ABCD]")
+LOCK = re.compile(r"दोनों|उपरोक्त|सभी|इनमें से|कोई नहीं|(?i:\bboth\b|\ball of|\bnone of|\bno error|\bno improvement)|\b[ABCD]\s*(?:और|तथा|,)|केवल\s*[ABCD]")
 
 PROMPT = """तुम Target1st यूट्यूब चैनल के लिए {exam_line} के मौलिक (ORIGINAL) बहुविकल्पीय प्रश्न बनाने वाले विशेषज्ञ हो।
 
@@ -226,8 +226,13 @@ def verify_batch(batch, keys, first_slot, fake=False):
 
 # ----------------------------------------------------------------------------------------------- checks
 
+def shown(s):
+    """The on-screen part of "show || say"."""
+    return str(s).split("||", 1)[0].strip()
+
+
 def toks(s):
-    return set(norm_title(s).split())
+    return set(norm_title(shown(s)).split())
 
 
 def jaccard(a, b):
@@ -251,16 +256,25 @@ def load_bank(skip_id=""):
     return bank
 
 
-def is_duplicate(q, bank):
-    t, right = toks(q["q"]), norm_title(q["options"]["ABCD".index(q["answer"])])
+def answer_key(q):
+    return norm_title(shown(q["options"]["ABCD".index(q["answer"])]))
+
+
+def is_duplicate(q, bank, language=False):
+    """language=True (Hindi / English): stems like "synonym of 'X'" look alike, so only the same stem AND answer repeat."""
+    t, right = toks(q["q"]), answer_key(q)
     for bt, bright in bank:
         j = jaccard(t, bt)
+        if language:
+            if j == 1 and right == bright:
+                return True
+            continue
         if j >= 0.7 or (j >= 0.45 and right and right == bright):
             return True
     return False
 
 
-def clean(data):
+def clean(data, english=False):
     """(good, problems). Anything not fully valid is dropped, never repaired by guessing."""
     good, problems = [], []
     for i, q in enumerate(data.get("questions", []) if isinstance(data, dict) else [], 1):
@@ -274,20 +288,20 @@ def clean(data):
         except Exception:
             problems.append(f"Q{i}: wrong structure")
             continue
-        pts = [p for p in pts if len(p) <= 110][:4]
-        if len(text) < 12 or len(text) > 170:
+        pts = [p for p in pts if len(shown(p)) <= 110][:4]
+        if len(shown(text)) < 12 or len(shown(text)) > 170:
             problems.append(f"Q{i}: question length {len(text)}")
-        elif len(opts) != 4 or len({o.lower() for o in opts}) != 4 or any(not o or len(o) > 80 for o in opts):
+        elif len(opts) != 4 or len({shown(o).lower() for o in opts}) != 4 or any(not shown(o) or len(shown(o)) > 80 for o in opts):
             problems.append(f"Q{i}: options must be 4 different short texts")
         elif not ans or ans not in "ABCD":
             problems.append(f"Q{i}: answer {ans!r}")
-        elif not HI.search(text):
+        elif not english and not HI.search(text):
             problems.append(f"Q{i}: no Hindi in the question")
         elif len(pts) < 2:
             problems.append(f"Q{i}: fewer than 2 usable points")
         else:
             good.append({"q": text, "options": opts, "answer": ans, "points": pts,
-                         "trick": trick if 0 < len(trick) <= 110 else "", "_conf": "medium" if conf.startswith("med") else "high"})
+                         "trick": trick if 0 < len(shown(trick)) <= 110 else "", "_conf": "medium" if conf.startswith("med") else "high"})
     return good, problems
 
 

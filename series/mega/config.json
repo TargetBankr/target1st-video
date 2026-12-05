@@ -8,7 +8,9 @@
  "split": {
   "haryana": 35,
   "india": 35,
-  "science": 30
+  "science": 30,
+  "hindi": 0,
+  "english": 0
  },
  "pool": {
   "batch": 30,

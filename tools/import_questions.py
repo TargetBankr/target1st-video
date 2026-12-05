@@ -11,8 +11,9 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from make_mega import DIR, SUBJECTS, jload, jsave, known_pairs, pick_topics, read_bank, save_pool, stock  # noqa: E402
-from make_series import clean, is_duplicate, norm_title, toks  # noqa: E402
+from make_mega import (DIR, LANGUAGE, SUBJECTS, jload, jsave, known_pairs, pick_topics, read_bank, save_pool,  # noqa: E402
+                       split_of, stock, subject_key)
+from make_series import answer_key, clean, is_duplicate, toks  # noqa: E402
 
 PASTE = "series/PASTE_HERE.txt"
 CITE = re.compile(r"\s*\[(?:cite(?:_start|_end)?[^\]]*|\d+(?:\s*,\s*\d+)*)\]")
@@ -46,20 +47,22 @@ def blocks(text):
 
 def add(block, pool, state):
     """(added, notes) for one block."""
-    s, topic = str(block.get("subject", "")).strip().lower(), str(block.get("topic", "")).strip()
+    s, topic = subject_key(block.get("subject", "")), str(block.get("topic", "")).strip()
     if s not in SUBJECTS or not topic:
         return 0, [f"block skipped: subject must be one of {', '.join(SUBJECTS)} and topic must be filled"]
-    good, notes = clean(block)
+    listed = jload(os.path.join(DIR, "topics.json")).get(s, [])
+    topic = next((t for t in listed if t.casefold() == topic.casefold()), topic)    # capitals do not make a new topic
+    good, notes = clean(block, english=s == "english")
     pairs, added, unsure = known_pairs(pool), 0, 0
     for q in good:
         if q.pop("_conf") != "high":
             unsure += 1
-        elif is_duplicate(q, pairs):
+        elif is_duplicate(q, pairs, s in LANGUAGE):
             notes.append(f"repeat: {q['q'][:60]}")
         else:
             pool.append({"s": s, "topic": topic, **q, "src": "Gemini app",
                          "added": time.strftime("%Y-%m-%d"), "used": 0})
-            pairs.append((toks(q["q"]), norm_title(q["options"]["ABCD".index(q["answer"])])))
+            pairs.append((toks(q["q"]), answer_key(q)))
             added += 1
     if unsure:
         notes.append(f"{unsure} left out because they were not marked high confidence")
@@ -83,7 +86,7 @@ def main():
         report.append(f"No readable JSON in {PASTE}. Nothing added; your text stays in the file so you can fix it.")
         bad = 1
     for b in found:
-        usable = b["subject"].strip().lower() in SUBJECTS and b["topic"].strip() and b["questions"]
+        usable = subject_key(b["subject"]) in SUBJECTS and b["topic"].strip() and b["questions"]
         added, notes = add(b, pool, state)
         report.append(f"**{b['subject']} · {b['topic']}**: added {added} of {len(b['questions']) + b['broken']}")
         if b["broken"]:
@@ -99,7 +102,7 @@ def main():
 
     topics = jload(os.path.join(DIR, "topics.json"))
     report += ["", "## Bank now (unused / needed for one set)"]
-    report += [f"- {s}: {len(stock(pool, s))} / {cfg['split'][s]}" for s in SUBJECTS]
+    report += [f"- {s}: {len(stock(pool, s))} / {split_of(cfg)[s]}" for s in SUBJECTS]
     report += ["", "## Next topics to paste into the prompt"]
     for s in SUBJECTS:
         report += [f"- {s}: {t}" for t in pick_topics(topics[s], state.get("used", {}), 3, set())]

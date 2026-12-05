@@ -23,16 +23,45 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from make_series import (QuotaOut, ask_gemini, balance_answers, clean, fake_questions, get_keys,  # noqa: E402
-                         is_duplicate, load_bank, log, norm_title, toks, verify_batch)
+                         answer_key, is_duplicate, load_bank, log, norm_title, toks, verify_batch)
 
 DIR = "series/mega"
 POOL = os.path.join(DIR, "pool.jsonl")
-NAMES = {"haryana": "हरियाणा GK", "india": "भारत GK", "science": "विज्ञान"}
+NAMES = {"haryana": "हरियाणा GK", "india": "भारत GK", "science": "विज्ञान", "hindi": "सामान्य हिंदी", "english": "English"}
+LANGUAGE = ("hindi", "english")     # repeat check is stricter about "same", see is_duplicate
+LAST = ("english",)                 # always at the end of a set (keeps the voice from slipping into a foreign accent)
+ALIASES = {"haryana gk": "haryana", "हरियाणा": "haryana", "india gk": "india", "indian gk": "india", "भारत": "india",
+           "विज्ञान": "science", "general science": "science", "हिंदी": "hindi", "हिन्दी": "hindi", "general hindi": "hindi",
+           "eng": "english", "general english": "english", "अंग्रेज़ी": "english"}
 SUBJECTS = {
     "haryana": ("हरियाणा GK", "सभी प्रश्न सीधे हरियाणा से जुड़े हों।"),
     "india": ("भारत GK (इतिहास, राजव्यवस्था, भूगोल, अर्थव्यवस्था, कला-संस्कृति, स्थैतिक GK)", "प्रश्न भारत/विश्व के स्थैतिक GK के हों, हरियाणा के नहीं।"),
     "science": ("सामान्य विज्ञान (भौतिकी, रसायन, जीव विज्ञान, कंप्यूटर की मूल बातें)", "NCERT कक्षा 6-10 स्तर के तथ्य और अवधारणाएँ।"),
+    "hindi": ("सामान्य हिंदी (व्याकरण और शब्द-भंडार)", "प्रश्न हिंदी व्याकरण के हों; जिस शब्द पर प्रश्न है उसे एकल उद्धरण में लिखो।"),
+    "english": ("General English (grammar and vocabulary)", "प्रश्न, विकल्प, points और trick का स्क्रीन वाला भाग अंग्रेज़ी में हो।"),
 }
+HINDI_RULE = "भाषा सरल हिंदी (देवनागरी)। RBI, DNA, SI जैसे संक्षेप अंग्रेज़ी में रहने दो।"
+ENGLISH_RULE = ('प्रश्न, हर विकल्प, हर point और trick "English text || वही अंग्रेज़ी शब्द देवनागरी में (बोलने के लिए)" रूप में लिखो। '
+                'स्क्रीन पर अंग्रेज़ी दिखेगी, आवाज़ देवनागरी वाला भाग पढ़ेगी। अक्षर-सीमा सिर्फ़ अंग्रेज़ी भाग पर है।')
+
+
+def subject_key(name):
+    """'Haryana', ' HINDI ', 'Indian GK' -> the one fixed key. Unknown names stay unknown (never a new subject)."""
+    s = " ".join(str(name).split()).lower()
+    return ALIASES.get(s, s)
+
+
+def split_of(cfg):
+    return {s: int(cfg["split"].get(s, 0)) for s in SUBJECTS}
+
+
+def arrange(picked, rng):
+    """Subjects mixed at random; the LAST subjects (English) mixed among themselves at the end."""
+    head = [r for r in picked if r["s"] not in LAST]
+    tail = [r for r in picked if r["s"] in LAST]
+    rng.shuffle(head)
+    rng.shuffle(tail)
+    return head + tail
 
 PROMPT = """तुम Target1st यूट्यूब चैनल के लिए HSSC CET / हरियाणा ग्रुप D परीक्षा के मौलिक (ORIGINAL) बहुविकल्पीय प्रश्न बनाने वाले विशेषज्ञ हो।
 यह "मेगा रिवीजन" वीडियो है: सिर्फ़ वही महत्वपूर्ण तथ्य जो इस परीक्षा में बार-बार पूछे जाते हैं।
@@ -45,7 +74,7 @@ PROMPT = """तुम Target1st यूट्यूब चैनल के लि
 1. परीक्षा पैटर्न: HSSC ग्रुप D जैसे सीधे, एक-लाइन, तथ्य-आधारित प्रश्न ("किस जिले में", "किसने", "कब", "क्या कहलाता है", "किसका मात्रक")। कोई लंबा कथन-आधारित या उलझा प्रश्न नहीं।
 2. करंट अफेयर्स बिल्कुल नहीं: पिछले 3 साल की घटनाएँ, नई योजनाएँ, ताज़ा नियुक्तियाँ, हाल के पुरस्कार/खेल परिणाम/रैंकिंग, "हाल ही में", "वर्तमान में", अभी के मंत्री/अधिकारी — कुछ भी नहीं। सिर्फ़ स्थैतिक, स्थापित, न बदलने वाले तथ्य।
 3. {subject_rule}
-4. भाषा सरल हिंदी (देवनागरी)। RBI, DNA, SI जैसे संक्षेप अंग्रेज़ी में रहने दो।
+4. {lang_rule}
 5. जिस तथ्य पर 100% भरोसा न हो, उस पर प्रश्न मत बनाओ। जहाँ स्रोतों में मतभेद हो, वह तथ्य मत पूछो।
 6. प्रश्न 150 अक्षर से कम। चार अलग-अलग छोटे विकल्प (हर एक 50 अक्षर से कम), गलत विकल्प असली और भ्रमित करने वाले। "उपरोक्त सभी", "इनमें से कोई नहीं", "A और B दोनों" मत रखो।
 7. "answer" सिर्फ़ A, B, C या D।
@@ -107,12 +136,12 @@ def stock(pool, s):
 def known_pairs(pool):
     """(tokens, right answer) of every question already made anywhere: no repeats."""
     pairs = load_bank()
-    pairs += [(toks(r["q"]), norm_title(r.get("a", ""))) for r in read_bank(os.path.join(DIR, "bank.jsonl"))]
+    pairs += [(toks(r["q"]), norm_title(r.get("a", "").split("||")[0])) for r in read_bank(os.path.join(DIR, "bank.jsonl"))]
     ready = os.path.join(DIR, "ready")
     for name in os.listdir(ready) if os.path.isdir(ready) else []:
         if name.endswith(".json"):
             pool = pool + jload(os.path.join(ready, name)).get("questions", [])
-    pairs += [(toks(q["q"]), norm_title(q["options"]["ABCD".index(q["answer"])])) for q in pool]
+    pairs += [(toks(q["q"]), answer_key(q)) for q in pool]
     return pairs
 
 
@@ -129,7 +158,8 @@ def add_batch(skey, cfg, state, topics, pool, keys, args):
     old = [r["q"] for r in read_bank(os.path.join(DIR, "bank.jsonl")) + pool if r.get("topic") == topic]
     avoid = ("\nये प्रश्न पहले ही बन चुके हैं; इन्हें और इनसे मिलते-जुलते तथ्य दोबारा मत पूछो:\n"
              + "\n".join("- " + q[:60] for q in old[-90:]) + "\n") if old else ""
-    prompt = PROMPT.format(subject=subject, subject_rule=rule, n=n, avoid=avoid, topic=topic)
+    prompt = PROMPT.format(subject=subject, subject_rule=rule, n=n, avoid=avoid, topic=topic,
+                           lang_rule=ENGLISH_RULE if skey == "english" else HINDI_RULE)
     if args.dry_run:
         print(prompt)
         return 0
@@ -139,16 +169,16 @@ def add_batch(skey, cfg, state, topics, pool, keys, args):
         log(f"   checking {len(saved['questions'])} question(s) written earlier")
         good = saved["questions"]
         pairs = known_pairs(pool)
-        fresh = [q for q in good if not is_duplicate(q, pairs)]
+        fresh = [q for q in good if not is_duplicate(q, pairs, skey in LANGUAGE)]
     else:
         data = fake_questions(n, f"{skey}-{topic}-{len(pool)}") if args.fake else ask_gemini(prompt, keys, slot)
-        good, problems = clean(data)
+        good, problems = clean(data, english=skey == "english")
         pairs, fresh = known_pairs(pool), []
         for q in good:
-            if is_duplicate(q, pairs):
+            if is_duplicate(q, pairs, skey in LANGUAGE):
                 continue
             fresh.append(q)
-            pairs.append((toks(q["q"]), norm_title(q["options"]["ABCD".index(q["answer"])])))
+            pairs.append((toks(q["q"]), answer_key(q)))
         for p in problems[:4]:
             log("   dropped:", p)
         if fresh and not args.fake:
@@ -185,7 +215,7 @@ def fill(goal, max_batches, cfg, state, topics, pool, keys, args):
 
 
 def make_one(cfg, state, topics, pool, keys, args):
-    split = {s: int(cfg["split"][s]) for s in SUBJECTS}
+    split = split_of(cfg)
     fill(split, 18, cfg, state, topics, pool, keys, args)
     if args.dry_run:
         return None
@@ -202,6 +232,7 @@ def make_one(cfg, state, topics, pool, keys, args):
     sid = f"mega{num:02d}"
     path = os.path.join(args.out_dir, f"{sid}.json")
     picked = [r for s in SUBJECTS for r in stock(pool, s)[:split[s]]]    # oldest first
+    picked = arrange(picked, random.Random(f"order-{sid}"))
     # copies: balance_answers moves options around
     allq = balance_answers([dict(r, options=list(r["options"])) for r in picked], random.Random(sid))
 
@@ -224,6 +255,8 @@ def make_one(cfg, state, topics, pool, keys, args):
         f.write(f"{meta['subtitle']} | हरियाणा ग्रुप D के {len(questions)} सबसे महत्वपूर्ण प्रश्न\n\n")
         for s in SUBJECTS:
             ts = dict.fromkeys(q["topic"] for q in allq if q["s"] == s)
+            if not ts:
+                continue
             f.write(f"{NAMES[s]}:\n" + "\n".join("• " + t for t in ts) + "\n\n")
         f.write("हर प्रश्न का उत्तर, जरूरी तथ्य और याद रखने की ट्रिक। वीडियो सेव करें और परीक्षा से पहले दोबारा देखें।\n")
     with open(os.path.join(args.out_dir, f"{sid}.check.txt"), "w", encoding="utf-8") as f:
@@ -271,7 +304,7 @@ def main():
     try:
         if args.refill:
             pc = cfg.get("pool", {})
-            goal = {s: int(cfg["split"][s]) * int(pc.get("target_sets", 5)) for s in SUBJECTS}
+            goal = {s: n * int(pc.get("target_sets", 5)) for s, n in split_of(cfg).items()}
             if keys or args.fake or args.dry_run:
                 fill(goal, int(pc.get("refill_batches", 6)), cfg, state, topics, pool, keys, args)
         else:
