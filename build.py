@@ -1493,8 +1493,6 @@ async def tts_all(steps, meta, work, fake, provider):
     s_pace = float(meta.get("sarvam_pace", 1.2))
     s_delay = float(meta.get("sarvam_delay", 1))
     s_key = os.environ.get(s_env, "")
-    if provider == "sarvam" and not fake and not s_key:
-        sys.exit(f"{s_env} is not set. Add it as a repository secret (name exactly {s_env}) and pass it in video.yml (env).")
     s_sem = asyncio.Semaphore(2)
     # AUTO KEY SWITCH (Sarvam voice), same idea as Gemini: when the current key's credits are used up (HTTP 402
     # insufficient_quota_error), the key is wrong (403), or its seat budget is spent (429 seat_budget_exhausted_error),
@@ -1521,6 +1519,11 @@ async def tts_all(steps, meta, work, fake, provider):
                       f"(SARVAM_API_KEY{'_' + str(n) if n > 1 else ''})", flush=True)
                 return True
         return False
+
+    # the key_slot secret does not exist: move on to the next slot that has one, and stop only if none has
+    if provider == "sarvam" and not fake and not s_key and not s_switch(slot, f"{s_env} is not set"):
+        sys.exit(f"{s_env} is not set" + (" and no other SARVAM_API_KEY slot (1 to 5) has a key either" if s_auto else "")
+                 + ". Add it as a repository secret and pass it in video.yml (env).")
 
     if provider in ("sarvam", "edge") and meta.get("speech_prep") and not fake:
         # the AI fixer is a Gemini TEXT model, so it needs a Gemini key even when the voice is Sarvam / Edge
