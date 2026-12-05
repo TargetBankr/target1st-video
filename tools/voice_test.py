@@ -4,6 +4,7 @@ Choice text looks like "sarvam | ritu_hi_edtech | female"; "compare | sarvam" ma
 import asyncio
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -57,6 +58,8 @@ def make(engine, voice, text, speed, key, out):
 
 def main():
     env = os.environ
+    if not shutil.which("ffmpeg"):  # check first, so no voice credits are spent for nothing
+        sys.exit("ffmpeg is not installed on this runner.")
     voices = pick(env.get("CHOICE", ""), env.get("CUSTOM_VOICE", "").strip(), env.get("ENGINE", "same as list"))
     text = env.get("TEXT", "").strip() or SAMPLE
     if len(text) > 500:

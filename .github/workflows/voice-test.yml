@@ -115,6 +115,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install ffmpeg and fonts (cached, same as the video build)
+        uses: awalsh128/cache-apt-pkgs-action@v1
+        with:
+          packages: ffmpeg fonts-noto-core fonts-freefont-ttf
+          version: 1.0
       - run: pip install edge-tts
       - name: Make the sample
         env:
