@@ -13,6 +13,8 @@
     "layout": "list",
     "format": "revision",
     "tts": "gemini",
+    "sarvam_model": "bulbul:v4-flash",
+    "sarvam_speaker": "roopa_hi_narration",
     "checkpoint_every": 10,
     "pronounce": {
       "RBI": "आर बी आई",

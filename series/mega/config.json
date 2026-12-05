@@ -33,6 +33,8 @@
   "layout": "grid",
   "format": "revision",
   "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
   "checkpoint_every": 10,
   "checkpoint_secs": 5,
   "auto_reels": true,

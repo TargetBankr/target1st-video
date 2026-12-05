@@ -103,8 +103,8 @@ SARVAM VOICE (Bulbul, built for Indian languages, Hindi = hi-IN)
     Set meta "tts": "sarvam" (or --tts sarvam) and provide the SARVAM_API_KEY environment variable
     (GitHub: repository secret SARVAM_API_KEY, wired in video.yml). New accounts get Rs 100 free credits.
     Optional meta keys:
-      sarvam_model    default "bulbul:v3" (also "bulbul:v4-flash", cheaper; its speaker names differ, e.g. "ishita_hi_devotional")
-      sarvam_speaker  default "shubh" (lowercase, must match the model; v3 also has aditya, ritu, priya, neha, rahul, pooja, ...)
+      sarvam_model    default follows the speaker: "bulbul:v4-flash" for ids like "ishita_hi_devotional", else "bulbul:v3"
+      sarvam_speaker  default "roopa_hi_narration" (lowercase, must match the model; v3 uses plain names: roopa, priya, shubh, ...)
       sarvam_pace     default 1.2, range 0.5-2.0 (Sarvam has its own speed control, "rate" is Edge only)
       sarvam_delay    seconds between calls, default 1 (limit is 60 requests/minute)
       sarvam_price_per_1000  Rs per 1,000 characters, only used for the cost line in the log (default 2)
@@ -1329,8 +1329,15 @@ def split_by_silence(full, lines, spread_max=SPREAD_MAX):
     return True
 
 
-SARVAM_MODEL = "bulbul:v3"
-SARVAM_SPEAKER = "shubh"
+SARVAM_SPEAKER = "roopa_hi_narration"  # female (chosen 5 Dec 2026)
+
+
+def sarvam_voice(meta):
+    """(model, speaker) from meta, filling in what is missing so the two always match.
+    v4 Flash ids look like name_lang_style; v3 names are plain words."""
+    model = meta.get("sarvam_model") or ""
+    speaker = meta.get("sarvam_speaker") or ("roopa" if model == "bulbul:v3" else SARVAM_SPEAKER)
+    return model or ("bulbul:v4-flash" if "_" in speaker else "bulbul:v3"), speaker
 
 
 def sarvam_tts_once(text, model, speaker, pace, out_wav, api_key):
@@ -1454,8 +1461,7 @@ async def tts_all(steps, meta, work, fake, provider):
                       f"(GEMINI_API_KEY{'_' + str(n) if n > 1 else ''})", flush=True)
                 return True
         return False
-    s_model = meta.get("sarvam_model", SARVAM_MODEL)
-    s_speaker = meta.get("sarvam_speaker", SARVAM_SPEAKER)
+    s_model, s_speaker = sarvam_voice(meta)
     s_pace = float(meta.get("sarvam_pace", 1.2))
     s_delay = float(meta.get("sarvam_delay", 1))
     s_key = os.environ.get(s_env, "")
