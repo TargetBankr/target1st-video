@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "इस प्रश्न का जवाब आता है? आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 11 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 5",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 20",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "इस प्रश्न का जवाब आता है?",
+  "intro_small": "जवाब सोचिए, फिर मिलाइए",
+  "promo": true,
+  "reel_of": "5/10",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "राष्ट्रपति को उच्चतम न्यायालय से परामर्श मांगने की शक्ति किस अनुच्छेद में है?",
+   "options": [
+    "अनुच्छेद 143",
+    "अनुच्छेद 136",
+    "अनुच्छेद 129",
+    "अनुच्छेद 148"
+   ],
+   "answer": "A",
+   "points": [
+    "अनुच्छेद 143 के तहत राष्ट्रपति सुप्रीम कोर्ट से परामर्श ले सकते हैं।",
+    "उच्चतम न्यायालय द्वारा दिया गया परामर्श राष्ट्रपति पर बाध्यकारी नहीं होता।",
+    "राष्ट्रपति परामर्श को मानने या न मानने के लिए स्वतंत्र हैं।"
+   ],
+   "trick": "143 = उच्चतम न्यायालय से सलाह लेने की शक्ति।"
+  }
+ ]
+}
