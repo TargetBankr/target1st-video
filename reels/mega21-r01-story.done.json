@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "इस प्रश्न का जवाब आता है? आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 12 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 21",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "इस प्रश्न का जवाब आता है?",
+  "intro_small": "जवाब सोचिए, फिर मिलाइए",
+  "promo": true,
+  "reel_of": "1/10",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "बिना किसी द्रव का उपयोग किए वायुमंडलीय दाब मापने वाला यंत्र कौन-सा है?",
+   "options": [
+    "पारा बैरोमीटर",
+    "डिजिटल मैनोमीटर",
+    "जल बैरोमीटर",
+    "अनेरॉयड बैरोमीटर"
+   ],
+   "answer": "D",
+   "points": [
+    "अनेरॉयड (Aneroid) बैरोमीटर में पारे या जल जैसे द्रव का उपयोग नहीं होता।",
+    "यह हल्का होता है और इसे आसानी से ले जाया जा सकता है।",
+    "इसका उपयोग अल्टीमीटर (ऊंचाई मापी) के रूप में भी होता है।"
+   ],
+   "trick": "अनेरॉयड = नो लिक्विड (बिना द्रव)।"
+  }
+ ]
+}
