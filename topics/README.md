@@ -41,3 +41,12 @@ Rules: 15 picture scenes, numbered 01-15 in order, about 9 minutes in total. 3 p
 `music: false`, `music_volume` (default 0.35), `sfx: false`, `sfx_volume`, `countdown` (quiz seconds, default 3),
 `images` (another picture folder), `outro`, `outro_points`, `tts` (gemini / sarvam / edge; Sarvam also needs `sarvam_model` and `sarvam_speaker` like your quiz JSONs), `key_slot`, `pronounce`.
 Own music: put an mp3 in `assets/music/` (it is also used by quiz videos and reels).
+
+
+## Newer settings (meta)
+
+- `captions`: closed captions under the picture (navy band, amber line, key words in yellow). On by default; `"captions": false` turns them off.
+- `facts_per_page`: facts on screen at once (default 4). A scene with more facts shows them in equal pages: the cards fade out together, the next page starts, the heading and picture stay.
+- `countdown`: seconds of the quiz timer ring (default 5).
+- `show || say` works in points, trick, quiz question and quiz options (shown text || spoken text).
+- Aim for about 9 minutes: 16 picture scenes + 8 quizzes (see `topics/ready/haryana-rivers.json`).

@@ -65,7 +65,7 @@ def find_images(data, json_file, scenes):
 class Drawing:
     """A picture split into pencil lines (revealed stroke by stroke) and the full colour version."""
 
-    def __init__(self, path, seed):
+    def __init__(self, path, seed, bh=940, top=100):
         import cv2
         self.cv2 = cv2
         im = cv2.imread(str(path), cv2.IMREAD_UNCHANGED)
@@ -80,10 +80,10 @@ class Drawing:
         ys, xs = np.where(g < 235)
         if len(ys):
             im = im[max(ys.min() - 8, 0):ys.max() + 8, max(xs.min() - 8, 0):xs.max() + 8]
-        s = min(1250 / im.shape[1], 940 / im.shape[0])
+        s = min(1250 / im.shape[1], bh / im.shape[0])
         im = cv2.resize(im, None, fx=s, fy=s, interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
         h, w = im.shape[:2]
-        x0, y0 = 30 + (1250 - w) // 2, 100 + (940 - h) // 2
+        x0, y0 = 30 + (1250 - w) // 2, top + (bh - h) // 2
         self.full = np.full((H, W, 3), 255, np.uint8)
         self.full[y0:y0 + h, x0:x0 + w] = im
         g = cv2.cvtColor(self.full, cv2.COLOR_BGR2GRAY)
@@ -137,10 +137,15 @@ b{font-weight:800;color:#a3161b}
 .mid{position:absolute;left:160px;right:160px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:30px;text-align:center}
 .big{font-size:84px;font-weight:800;color:#a3161b;line-height:1.35}
 .sub{font-size:44px;font-weight:500;color:#333;line-height:1.5}
-.qz{position:absolute;left:180px;right:180px;top:100px;bottom:60px;display:flex;flex-direction:column;justify-content:center;gap:26px}
+.qz{position:absolute;left:180px;right:180px;top:170px;bottom:50px;display:flex;flex-direction:column;justify-content:center;gap:26px}
 .q{font-size:54px;font-weight:800;color:#1c1c1c;line-height:1.4;margin-bottom:12px}
 .o{font-size:44px;font-weight:500;border:4px solid #e4d5cf;border-radius:18px;padding:18px 30px;color:#222;line-height:1.4}
 .o.ok{border-color:#1e8e3e;background:#e6f6ea;font-weight:800}
+.cap-on .qz{top:110px;bottom:215px}
+.cap-on .mid{bottom:210px}
+.cap{position:absolute;left:0;top:0;display:inline-block;max-width:1700px;text-align:center;background:rgba(20,33,61,.94);
+ border-top:6px solid #fca311;border-radius:22px;padding:16px 44px 20px;font-size:46px;font-weight:600;line-height:1.4;color:#fff}
+.cap b{color:#ffd166;font-weight:800}
 """
 
 
@@ -149,7 +154,7 @@ def rich(text):
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", html.escape(str(text)))
 
 
-def render_layers(bld, scenes, work):
+def render_layers(bld, scenes, work, caps=True):
     from playwright.sync_api import sync_playwright
     out = work / "img" / "topic"
     out.mkdir(parents=True, exist_ok=True)
@@ -161,45 +166,113 @@ def render_layers(bld, scenes, work):
         page = browser.new_page(viewport={"width": W, "height": H})
 
         def load(body):
-            page.set_content(f"<meta charset=utf-8><style>{CSS}</style><div class=brand>Target1st · HSSC Group D</div>{body}")
+            page.set_content(f"<meta charset=utf-8><style>{CSS}</style><body class='{'cap-on' if caps else ''}'><div class=brand>Target1st · HSSC Group D</div>{body}")
             page.evaluate("document.fonts.ready")
 
         for n, sc in enumerate(scenes):
-            layers = []
+            layers = []   # {"file", "card" (which spoken line shows it), "end_card" (the line at which it is replaced)}
             if sc["kind"] == "picture":
-                cards = [f"<div class=h>{rich(sc['title'])}</div>"]
-                cards += [f"<div class=c>{rich(x)}</div>" for x in sc["points"]]
-                if sc.get("trick"):
-                    cards.append(f"<div class=t>ट्रिक: {rich(sc['trick'])}</div>")
-                load("<div class=panel>" + "".join(cards) + "</div>")
-                page.evaluate("""() => { const p = document.querySelector('.panel'); let z = 1;
-                    while (p.getBoundingClientRect().bottom > 1050 && z > 0.55) { z -= 0.03; p.style.zoom = z; } }""")
-                for k in range(len(cards)):   # one transparent layer per card, each in its final place
-                    page.evaluate("""k => { document.querySelector('.brand').style.visibility = k ? 'hidden' : 'visible';
-                        [...document.querySelector('.panel').children].forEach((c, i) => c.style.visibility = i === k ? 'visible' : 'hidden'); }""", k)
-                    f = out / f"{n:03d}_{k}.png"
-                    page.screenshot(path=str(f), omit_background=True)
-                    layers.append(f)
+                # facts come in pages: when a page is full, its cards fade out together and the next page starts,
+                # while the heading and the picture stay. Card numbers: 0 = heading, 1.. = facts, last = trick.
+                head = f"<div class=h>{rich(sc['title'])}</div>"
+                pages = sc["pages"]
+                for pg, idx in enumerate(pages):
+                    cards = [head] + [f"<div class=c>{rich(sc['points'][i])}</div>" for i in idx]
+                    if pg == len(pages) - 1 and sc.get("trick"):
+                        cards.append(f"<div class=t>ट्रिक: {rich(sc['trick'])}</div>")
+                    load("<div class=panel>" + "".join(cards) + "</div>")
+                    page.evaluate("""LIM => { const p = document.querySelector('.panel'); let z = 1;
+                        while (p.getBoundingClientRect().bottom > LIM && z > 0.55) { z -= 0.03; p.style.zoom = z; } }""", 880 if caps else 1050)
+                    nums = [0] + [i + 1 for i in idx] + ([len(sc["points"]) + 1] if pg == len(pages) - 1 and sc.get("trick") else [])
+                    for e, card in enumerate(nums):
+                        if e == 0 and pg > 0:
+                            continue   # the heading is drawn once
+                        page.evaluate("""k => { document.querySelector('.brand').style.visibility = k ? 'hidden' : 'visible';
+                            [...document.querySelector('.panel').children].forEach((c, i) => c.style.visibility = i === k ? 'visible' : 'hidden'); }""", e)
+                        f = out / f"{n:03d}_{card}.png"
+                        page.screenshot(path=str(f), omit_background=True)
+                        layers.append({"file": f, "card": card,
+                                       "end_card": (pages[pg + 1][0] + 1) if e and pg < len(pages) - 1 else None})
             elif sc["kind"] == "quiz":
                 q = sc["quiz"]
                 for ans in (False, True):
                     opts = "".join(f"<div class='o{' ok' if ans and L == q['answer'] else ''}'>{L}) {rich(o)}</div>"
                                    for L, o in zip("ABCD", q["options"]))
                     load(f"<div class=qz><div class=q>{rich(q['q'])}</div>{opts}</div>")
+                    page.evaluate("""() => { const e = document.querySelector('.qz'); let z = 1;
+                        while (e.scrollHeight > e.clientHeight + 1 && z > 0.6) { z -= 0.04; [...e.children].forEach(c => c.style.zoom = z); } }""")
                     f = out / f"{n:03d}_{int(ans)}.png"
                     page.screenshot(path=str(f))
-                    layers.append(f)
+                    layers.append({"file": f, "card": int(ans)})
             else:   # intro / outro card
                 lines = "".join(f"<div class=sub>{rich(x)}</div>" for x in sc["points"])
                 load(f"<div class=mid><div class=big>{rich(sc['title'])}</div>{lines}</div>")
                 f = out / f"{n:03d}_0.png"
                 page.screenshot(path=str(f))
-                layers.append(f)
+                layers.append({"file": f, "card": 0})
             sc["layers"] = layers
         browser.close()
 
 
 # ---------------------------------------------------------------- the script (what is said, and when)
+
+def chunks(text, limit=64):
+    """Split a spoken line into caption pieces of about `limit` characters, at word breaks."""
+    words, out, cur = text.split(), [], ""
+    for w in words:
+        if cur and len(cur) + 1 + len(w) > limit:
+            out.append(cur)
+            cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+    if cur:
+        if out and len(cur) < 12:
+            out[-1] += " " + cur
+        else:
+            out.append(cur)
+    return out
+
+
+def render_captions(steps, scenes, work):
+    """Closed captions: one transparent PNG per piece; each step gets step["caps"] = [(start, end, file)]."""
+    from playwright.sync_api import sync_playwright
+    out = work / "img" / "topic"
+    keys_of = {}
+    for n, sc in enumerate(scenes):
+        if sc["kind"] == "picture":
+            for i, p in enumerate(sc["points"]):
+                keys_of[(n, i + 1)] = re.findall(r"\*\*(.+?)\*\*", p)
+            if sc.get("trick"):
+                keys_of[(n, len(sc["points"]) + 1)] = re.findall(r"\*\*(.+?)\*\*", sc["trick"])
+    with sync_playwright() as p:
+        try:
+            browser = p.chromium.launch(channel="chrome")
+        except Exception:
+            browser = p.chromium.launch()
+        page = browser.new_page(viewport={"width": W, "height": H})
+        page.set_content(f"<meta charset=utf-8><style>{CSS}</style><div class=cap id=c></div>")
+        page.evaluate("document.fonts.ready")
+        for si, st in enumerate(steps):
+            st["caps"] = []
+            if "say" not in st:
+                continue
+            raw = st["cap"].replace("**", "")
+            parts = chunks(raw)
+            span = max(0.3, st["dur"] - st["pause"])
+            total_c = sum(len(x) for x in parts) or 1
+            t, keys = st["t"], keys_of.get((st["scene"], st["card"]), [])
+            for j, part in enumerate(parts):
+                body = html.escape(part)
+                for k in keys:
+                    body = body.replace(html.escape(k), f"<b>{html.escape(k)}</b>")
+                page.evaluate("b => { document.getElementById('c').innerHTML = b; }", body)
+                f = out / f"cap_{si:04d}_{j}.png"
+                page.locator("#c").screenshot(path=str(f), omit_background=True)
+                d = span * len(part) / total_c
+                st["caps"].append((t, t + d, f))
+                t += d
+        browser.close()
+
 
 def plan_scenes(data, limit):
     meta = data["meta"]
@@ -210,15 +283,24 @@ def plan_scenes(data, limit):
     for n, s in enumerate(items, 1):
         if "quiz" in s:
             q = s["quiz"]
-            if len(q.get("options", [])) != 4 or q.get("answer") not in list("ABCD"):
-                raise SystemExit(f"Scene {n}: a quiz needs 4 options and an answer A, B, C or D.")
-            scenes.append({"kind": "quiz", "quiz": q, "title": "Quick check"})
+            if len(q.get("options", [])) != 4 or q.get("answer") not in list("ABCD") or not q.get("q"):
+                raise SystemExit(f"Scene {n}: a quiz needs a question, 4 options and an answer A, B, C or D.")
+            qs, qsay = bld_point(q["q"])            # "shown || spoken" works here too
+            opts = [bld_point(o) for o in q["options"]]
+            scenes.append({"kind": "quiz", "title": "Quick check",
+                           "quiz": {"q": qs, "options": [o[0] for o in opts], "answer": q["answer"],
+                                    "say": q.get("say") or qsay, "say_opts": [o[1] for o in opts],
+                                    "own_say": bool(q.get("say"))}})
             continue
         pts = [bld_point(p) for p in s.get("points", [])]
-        if not s.get("title") or not 1 <= len(pts) <= 4:
-            raise SystemExit(f"Scene {n}: needs a title and 1 to 4 points.")
+        if not s.get("title") or not 1 <= len(pts) <= 12:
+            raise SystemExit(f"Scene {n}: needs a title and 1 to 12 points.")
         trick = bld_point(s["trick"]) if s.get("trick") else None
-        scenes.append({"kind": "picture", "title": s["title"], "_img": s.get("_img"),
+        per = max(2, int(meta.get("facts_per_page", 4)))     # at most this many fact cards on screen at once
+        npg = -(-len(pts) // per)
+        size = -(-len(pts) // npg)                           # pages of equal size: 6 facts = 3 + 3, not 4 + 2
+        pages = [list(range(i, min(i + size, len(pts)))) for i in range(0, len(pts), size)]
+        scenes.append({"kind": "picture", "title": s["title"], "_img": s.get("_img"), "pages": pages,
                        "points": [p[0] for p in pts], "trick": trick[0] if trick else None,
                        "say": [s.get("say") or s["title"]] + [p[1] for p in pts]
                               + ([f"ट्रिक। {trick[1]}"] if trick else [])})
@@ -242,22 +324,22 @@ def bld_point(p):
 
 def make_steps(bld, meta, scenes):
     steps = []
-    countdown = float(meta.get("countdown", 3))
+    countdown = float(meta.get("countdown", 5))
     for n, sc in enumerate(scenes):
         mode = "intro" if n == 0 else "outro" if n == len(scenes) - 1 else "topic"
         state = {"mode": mode} if mode != "topic" else {"mode": "topic", "i": n}
         mine = []
 
         def say(text, card, **more):
-            mine.append({"state": state, "say": str(text), "scene": n, "card": card, **more})
+            mine.append({"state": state, "say": str(text), "cap": str(text), "scene": n, "card": card, **more})
 
         if sc["kind"] == "quiz":
             q = sc["quiz"]
             letters = ["ए", "बी", "सी", "डी"]
-            say(q.get("say") or q["q"] + " " + " ".join(f"ऑप्शन {l}, {o}।" for l, o in zip(letters, q["options"])), 0)
+            say(q["say"] if q["own_say"] else q["say"] + " " + " ".join(f"ऑप्शन {l}, {o}।" for l, o in zip(letters, q["say_opts"])), 0)
             mine.append({"state": state, "silence": countdown, "scene": n, "card": 0, "count": True})
             k = "ABCD".index(q["answer"])
-            say(f"सही जवाब है ऑप्शन {letters[k]}, {q['options'][k]}।", 1, answer=True)
+            say(f"सही जवाब है ऑप्शन {letters[k]}, {q['say_opts'][k]}।", 1, answer=True)
         else:
             for k, text in enumerate(sc["say"]):
                 say(text, k)
@@ -401,6 +483,8 @@ def mix_audio(bld, meta, scenes, steps, work, total):
                     put(s["t"] + FILL_FROM + 0.4, "chime", 0.45)
             if sc["kind"] == "picture" and "say" in s and s["card"] > 0:
                 last_is_trick = sc["trick"] and s["card"] == len(sc["points"]) + 1
+                if any(pg[0] + 1 == s["card"] for pg in sc["pages"][1:]):
+                    put(max(0, s["t"] - 0.35), "whoosh", 0.22)   # the next page of facts comes in
                 put(s["t"], "ding" if last_is_trick else "pop", 0.28)
             if s.get("count"):
                 for k in range(int(s["dur"])):
@@ -459,7 +543,19 @@ def load_layer(path):
     return im[box[0]:box[1], box[2]:box[3]], box
 
 
-def write_video(scenes, steps, audio, total, mp4, work):
+def draw_timer(fr, remaining, whole):
+    """Quiz countdown: a red ring that empties, and the seconds left in the middle."""
+    import cv2
+    cx, cy, r = 1790, 100, 62
+    cv2.circle(fr, (cx, cy), r, (228, 228, 228), 12, cv2.LINE_AA)
+    cv2.ellipse(fr, (cx, cy), (r, r), -90, 0, 360 * max(0.0, remaining) / whole, (40, 40, 214), 12, cv2.LINE_AA)
+    txt = str(max(1, int(np.ceil(remaining - 1e-6))))
+    (tw, th), _ = cv2.getTextSize(txt, cv2.FONT_HERSHEY_SIMPLEX, 2.0, 6)
+    cv2.putText(fr, txt, (cx - tw // 2, cy + th // 2), cv2.FONT_HERSHEY_SIMPLEX, 2.0, (40, 40, 214), 6, cv2.LINE_AA)
+
+
+def write_video(scenes, steps, audio, total, mp4, work, caps=True):
+    import cv2
     log = open(work / "ffmpeg.log", "w")
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
@@ -470,8 +566,18 @@ def write_video(scenes, steps, audio, total, mp4, work):
     for n, sc in enumerate(scenes):
         mine = [s for s in steps if s["scene"] == n]
         t0, end = mine[0]["t"], mine[-1]["t"] + mine[-1]["dur"]
-        layers = [load_layer(f) for f in sc["layers"]]
-        drawing = Drawing(sc["_img"], n) if sc["kind"] == "picture" else None
+        layers = [load_layer(d["file"]) for d in sc["layers"]]
+        ends = [d.get("end_card") for d in sc["layers"]]
+        cards_of = [d["card"] for d in sc["layers"]]
+        timer = next(((s["t"] - t0, s["t"] - t0 + s["dur"]) for s in mine if s.get("count")), None)
+        drawing = (Drawing(sc["_img"], n, 770, 95) if caps else Drawing(sc["_img"], n)) if sc["kind"] == "picture" else None
+        cap_list = []
+        if caps:
+            for s in mine:
+                for a, b, f in s.get("caps", []):
+                    im = cv2.imread(str(f), cv2.IMREAD_UNCHANGED)
+                    h, w = im.shape[:2]
+                    cap_list.append((a - t0, b - t0, (im, (1050 - h, 1050, (W - w) // 2, (W - w) // 2 + w))))
         starts = {}
         for s in mine:
             starts.setdefault(s["card"], s["t"] - t0)
@@ -481,18 +587,31 @@ def write_video(scenes, steps, audio, total, mp4, work):
             t = frame / FPS - t0
             fade = round(max(0.0, min(1.0, t / FADE_IN, (end - t0 - t) / FADE_OUT)), 3)
             if drawing:
-                appear = tuple(round(max(0.0, min(1.0, (t - starts.get(k, 1e9)) / 0.4)), 3) for k in range(len(layers)))
+                def alpha(k):
+                    a = max(0.0, min(1.0, (t - starts.get(cards_of[k], 1e9)) / 0.4))
+                    if ends[k] is not None:      # a full page of facts fades out just before the next page starts
+                        a = min(a, 1 - max(0.0, min(1.0, (t - (starts[ends[k]] - 0.35)) / 0.3)))
+                    return round(a, 3)
+                appear = tuple(alpha(k) for k in range(len(layers)))
                 key = (min(t, FILL_FROM + FILL_FOR), appear, fade)
             else:
                 card = max((c for c, at in starts.items() if t >= at), default=0)
-                key = (card, fade)
+                left = round((timer[1] - t) * FPS) if timer and timer[0] <= t < timer[1] else None
+                key = (card, fade, left)
+            ci = next((i for i, c in enumerate(cap_list) if c[0] <= t < c[1]), None)
+            ca = round(min(1.0, (t - cap_list[ci][0]) / 0.12), 2) if ci is not None else 0
+            key = key + (ci, ca)
             if key != last_key:   # nothing moving -> send the same frame again (much faster)
                 if drawing:
                     fr = drawing.frame(max(0.0, t))
                     for k, a in enumerate(appear):
-                        over(fr, layers[k], a, int((1 - a) * 40) if k else 0)
+                        over(fr, layers[k], a, int((1 - a) * 40) if cards_of[k] else 0)
                 else:
                     fr = layers[card].copy()
+                    if left is not None:
+                        draw_timer(fr, left / FPS, timer[1] - timer[0])
+                if ci is not None:
+                    over(fr, cap_list[ci][2], ca)
                 if fade < 1:
                     fr = (255 - (255 - fr.astype(np.float32)) * fade).astype(np.uint8)
                 last_key, last_bytes = key, fr.tobytes()
@@ -518,11 +637,14 @@ def build(bld, data, args):
     scenes = plan_scenes(data, args.limit)
     steps = make_steps(bld, meta, scenes)
     print(f"Topic video: {len(scenes)} scenes, tts={provider}", flush=True)
-    render_layers(bld, scenes, work)   # before the voice: a layout problem then costs nothing
+    caps = meta.get("captions", True) not in (False, "false", "no", 0)
+    render_layers(bld, scenes, work, caps)   # before the voice: a layout problem then costs nothing
     total = make_voice(bld, meta, steps, work, args.fake_tts, provider)
+    if caps:
+        render_captions(steps, scenes, work)
     audio = mix_audio(bld, meta, scenes, steps, work, total)
     mp4 = out / "video.mp4"
-    write_video(scenes, steps, audio, total, mp4, work)
+    write_video(scenes, steps, audio, total, mp4, work, caps)
     timeline = [(s["t"], s["dur"] - s["pause"], s["say"], bld.line_weight(s["say"]), bool(s.get("edge_fb")))
                 for s in steps if "say" in s]
     bld.sync_report(mp4, total, timeline, meta)
