@@ -4,7 +4,7 @@
 1. In the Gemini app, paste the prompt below with your topic. You get two blocks: **FLOW** and **JSON**.
 2. Paste the FLOW block into the Flow agent.
 3. Download the pictures.
-4. Upload them to `topics/<name>/`: open `github.com/TargetBankr/target1st-video/upload/main/topics/<name>` (the folder is made for you).
+4. Open `topic-pictures.html` (in the repo root; save it to your phone), type the topic name, add the pictures, tap them in video order (1, 2, 3 ...) and press **Upload to GitHub**. It continues the numbering if the folder already has pictures. No token? Use **Download ZIP** and upload the files by hand into `topics/<name>/`.
 5. Add the JSON as `jsons/<name>.done.json` and commit. The video appears in **Releases**.
 
 Upload the pictures **before** the JSON. `<name>` must be the same in both places (for example `rivers`).
@@ -34,10 +34,10 @@ BLOCK 2, titled JSON, in this shape:
   {"quiz": {"q": "...", "options": ["..","..","..",".."], "answer": "B"}}
  ]
 }
-Rules: 15 picture scenes, numbered 01-15 in order. 3 points each, on screen text under 55 characters. A quiz after every 5 picture scenes. End with 3 more quizzes. Answers must not all be the same letter. trick is optional: only when it really helps.
+Rules: 15 picture scenes, numbered 01-15 in order, about 9 minutes in total. 3 points each, on screen text under 55 characters. A quiz after every 5 picture scenes (3 quizzes in all). Answers must not all be the same letter. trick is optional: only when it really helps.
 ```
 
 ## Settings (meta)
 `music: false`, `music_volume` (default 0.35), `sfx: false`, `sfx_volume`, `countdown` (quiz seconds, default 3),
-`images` (another picture folder), `outro`, `outro_points`, `tts` (gemini / sarvam / edge), `key_slot`, `pronounce`.
+`images` (another picture folder), `outro`, `outro_points`, `tts` (gemini / sarvam / edge; Sarvam also needs `sarvam_model` and `sarvam_speaker` like your quiz JSONs), `key_slot`, `pronounce`.
 Own music: put an mp3 in `assets/music/` (it is also used by quiz videos and reels).

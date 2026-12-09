@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Target1st Topic Pictures</title>
+<style>
+:root{--red:#d62828;--dark:#a3161b;--bg:#fff;--card:#fff7f2;--line:#e4d5cf;--ink:#222}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:14px 16px 90px;max-width:760px;margin:auto}
+h1{font-size:22px;color:var(--dark);margin:6px 0 2px}
+.sub{color:#777;font-size:14px;margin-bottom:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:12px}
+label{display:block;font-weight:600;font-size:14px;margin:8px 0 3px}
+input[type=text],input[type=password]{width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;background:#fff}
+button{font:600 16px system-ui;border:0;border-radius:12px;padding:12px 16px;background:var(--red);color:#fff}
+button.alt{background:#fff;color:var(--dark);border:1.5px solid var(--red)}
+button:disabled{opacity:.45}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.small{font-size:13px;color:#777}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.th{position:relative;border:3px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;aspect-ratio:16/10;padding:0}
+.th img{width:100%;height:100%;object-fit:contain;display:block}
+.th.on{border-color:var(--red)}
+.th .n[hidden]{display:none}
+.th .n{position:absolute;left:4px;top:4px;min-width:30px;height:30px;border-radius:15px;background:var(--red);color:#fff;font:800 16px/30px system-ui;text-align:center;padding:0 6px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:8px;justify-content:center}
+#log{white-space:pre-wrap;font:13px/1.5 ui-monospace,monospace}
+.ok{color:#1e8e3e}.bad{color:var(--dark)}
+</style>
+</head>
+<body>
+<h1>Topic pictures</h1>
+<div class="sub">Tap the pictures in the order of the video. They get the numbers 1, 2, 3 ... and go to the repo as 01, 02, 03 ...</div>
+
+<div class="box">
+  <label for="topic">Topic name (same name as the JSON file, e.g. <b>rivers</b>)</label>
+  <input id="topic" type="text" autocapitalize="off" autocomplete="off" placeholder="rivers">
+  <div class="row" style="margin-top:8px">
+    <button class="alt" id="check">Check the repo for this topic</button>
+    <span class="small" id="startInfo">Numbers start at 1.</span>
+  </div>
+</div>
+
+<div class="box">
+  <div class="row"><button id="add">Add pictures</button><span class="small" id="count">0 pictures, 0 numbered</span></div>
+  <input id="files" type="file" accept="image/*" multiple hidden>
+  <div class="row small" style="margin-top:8px">
+    <label style="display:flex;gap:6px;align-items:center;margin:0;font-weight:500"><input id="shrink" type="checkbox" checked> Make files smaller (JPG, 1920 px wide)</label>
+  </div>
+</div>
+
+<div id="grid"></div>
+
+<div class="box" style="margin-top:12px">
+  <details>
+    <summary><b>GitHub access</b> (only needed for "Upload")</summary>
+    <label for="repo">Repository</label>
+    <input id="repo" type="text" value="TargetBankr/target1st-video" autocapitalize="off">
+    <label for="tok">Token (fine-grained, this repo only, Contents: read and write)</label>
+    <input id="tok" type="password" autocomplete="off" placeholder="github_pat_...">
+    <div class="small">Saved only in this browser on this phone.</div>
+  </details>
+</div>
+
+<div id="log"></div>
+
+<div class="bar">
+  <button id="clear" class="alt">Clear numbers</button>
+  <button id="zip" class="alt">Download ZIP</button>
+  <button id="up">Upload to GitHub</button>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const store = {
+  get(k, d = "") { try { return localStorage.getItem(k) ?? d } catch { return d } },
+  set(k, v) { try { localStorage.setItem(k, v) } catch {} }
+};
+let pics = [];      // {file, url, num}
+let startAt = 1;
+
+$("tok").value = store.get("t1_tok");
+$("repo").value = store.get("t1_repo", $("repo").value);
+$("topic").value = store.get("t1_topic");
+$("tok").onchange = () => store.set("t1_tok", $("tok").value.trim());
+$("repo").onchange = () => store.set("t1_repo", $("repo").value.trim());
+$("topic").onchange = () => { $("topic").value = slug($("topic").value); store.set("t1_topic", $("topic").value); startAt = 1; $("startInfo").textContent = "Numbers start at 1."; renumber(); };
+
+const slug = s => s.toLowerCase().replace(/[^a-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "");
+const pad = n => String(n).padStart(2, "0");
+const log = (m, c = "") => { const d = document.createElement("div"); d.className = c; d.textContent = m; $("log").appendChild(d); d.scrollIntoView({ block: "end" }); };
+
+$("add").onclick = () => $("files").click();
+$("files").onchange = e => {
+  for (const f of e.target.files) pics.push({ file: f, url: URL.createObjectURL(f), num: 0 });
+  e.target.value = "";
+  draw();
+};
+
+function numbered() { return pics.filter(p => p.num).sort((a, b) => a.num - b.num); }
+function renumber() {      // closes gaps after a tap-off, and applies the start number
+  numbered().forEach((p, i) => p.num = i + 1);
+  draw();
+}
+function draw() {      // updates the buttons in place: a rebuilt grid would swallow the tap that caused the redraw
+  const g = $("grid");
+  pics.forEach(p => {
+    if (!p.el) {
+      p.el = document.createElement("button");
+      p.el.innerHTML = `<img src="${p.url}" alt=""><span class="n" hidden></span>`;
+      p.el.onclick = () => {
+        if (p.num) { p.num = 0; numbered().forEach((q, i) => q.num = i + 1); }
+        else p.num = numbered().length + 1;
+        draw();
+      };
+      g.appendChild(p.el);
+    }
+    p.el.className = "th" + (p.num ? " on" : "");
+    const n = p.el.querySelector(".n");
+    n.hidden = !p.num;
+    n.textContent = p.num ? pad(p.num + startAt - 1) : "";
+  });
+  $("count").textContent = `${pics.length} pictures, ${numbered().length} numbered`;
+}
+
+function topicOrWarn() {
+  const t = slug($("topic").value);
+  if (!t) { log("Type the topic name first.", "bad"); return ""; }
+  $("topic").value = t; store.set("t1_topic", t);
+  return t;
+}
+
+async function gh(path, opt = {}) {
+  const repo = $("repo").value.trim(), tok = $("tok").value.trim();
+  if (!tok) throw new Error("Open 'GitHub access' and paste the token first.");
+  store.set("t1_tok", tok); store.set("t1_repo", repo);
+  const r = await fetch(`https://api.github.com/repos/${repo}/contents/${path}`, {
+    ...opt, headers: { Authorization: "Bearer " + tok, Accept: "application/vnd.github+json", "Content-Type": "application/json" }
+  });
+  return r;
+}
+
+// finds the highest number already in topics/<name>/ so a second batch continues (never repeats a number)
+async function check() {
+  const t = topicOrWarn(); if (!t) return false;
+  try {
+    const r = await gh(`topics/${t}?ref=main`);
+    if (r.status === 404) { startAt = 1; $("startInfo").textContent = "New topic: numbers start at 1."; renumber(); return true; }
+    if (!r.ok) throw new Error(`GitHub said ${r.status}. Check the token and repository.`);
+    const list = await r.json();
+    const nums = list.map(f => parseInt(f.name, 10)).filter(n => !isNaN(n));
+    startAt = (nums.length ? Math.max(...nums) : 0) + 1;
+    $("startInfo").textContent = nums.length ? `${nums.length} pictures already there, new ones start at ${pad(startAt)}.` : "Folder is empty: numbers start at 1.";
+    renumber(); return true;
+  } catch (e) { log(e.message, "bad"); return false; }
+}
+$("check").onclick = check;
+
+$("clear").onclick = () => { pics.forEach(p => p.num = 0); draw(); };
+
+// -> {name, blob} for every numbered picture
+async function prepared() {
+  const out = [];
+  for (const p of numbered()) {
+    const n = pad(p.num + startAt - 1);
+    if ($("shrink").checked) {
+      const img = await new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(new Error("Cannot read " + p.file.name)); i.src = p.url; });
+      const s = Math.min(1, 1920 / img.naturalWidth);
+      const c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+      const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 0, 0, c.width, c.height);
+      out.push({ name: n + ".jpg", blob: await new Promise(ok => c.toBlob(ok, "image/jpeg", 0.92)) });
+    } else {
+      const ext = (p.file.name.split(".").pop() || "png").toLowerCase();
+      out.push({ name: n + "." + ext, blob: p.file });
+    }
+  }
+  return out;
+}
+
+const b64 = blob => new Promise(ok => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(",")[1]); r.readAsDataURL(blob); });
+
+$("up").onclick = async () => {
+  const t = topicOrWarn(); if (!t) return;
+  if (!numbered().length) return log("Tap the pictures to number them first.", "bad");
+  $("up").disabled = true;
+  try {
+    if (!await check()) return;
+    const files = await prepared();
+    log(`Uploading ${files.length} pictures to topics/${t}/ ...`);
+    for (const f of files) {
+      const path = `topics/${t}/${f.name}`;
+      const r = await gh(path, { method: "PUT", body: JSON.stringify({ message: `Topic pictures: ${t}/${f.name}`, content: await b64(f.blob), branch: "main" }) });
+      if (!r.ok) throw new Error(`${f.name}: GitHub said ${r.status} ${(await r.text()).slice(0, 120)}`);
+      log(`${f.name} done`, "ok");
+    }
+    log(`All ${files.length} uploaded. Now add jsons/${t}.done.json.`, "ok");
+    pics.filter(p => p.num).forEach(p => p.el.remove()); pics = pics.filter(p => !p.num); startAt += files.length; draw();
+    $("startInfo").textContent = `Next number: ${pad(startAt)}.`;
+  } catch (e) { log(e.message, "bad"); }
+  finally { $("up").disabled = false; }
+};
+
+// ZIP (stored, no compression) for when you prefer to upload the files by hand
+const CRC = (() => { const t = []; for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0 } return t })();
+const crc32 = u8 => { let c = 0xFFFFFFFF; for (const b of u8) c = CRC[(c ^ b) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0 };
+async function makeZip(files) {
+  const enc = new TextEncoder(), parts = [], central = []; let off = 0;
+  const w32 = (v, n) => { v.setUint32(n.o, n.x, true) };
+  for (const f of files) {
+    const data = new Uint8Array(await f.blob.arrayBuffer()), name = enc.encode(f.name), crc = crc32(data);
+    const h = new DataView(new ArrayBuffer(30));
+    h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(8, 0, true);
+    h.setUint32(14, crc, true); h.setUint32(18, data.length, true); h.setUint32(22, data.length, true); h.setUint16(26, name.length, true);
+    parts.push(new Uint8Array(h.buffer), name, data);
+    const c = new DataView(new ArrayBuffer(46));
+    c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true);
+    c.setUint32(16, crc, true); c.setUint32(20, data.length, true); c.setUint32(24, data.length, true); c.setUint16(28, name.length, true); c.setUint32(42, off, true);
+    central.push(new Uint8Array(c.buffer), name);
+    off += 30 + name.length + data.length;
+  }
+  const csize = central.reduce((a, b) => a + b.length, 0);
+  const e = new DataView(new ArrayBuffer(22));
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, csize, true); e.setUint32(16, off, true);
+  return new Blob([...parts, ...central, new Uint8Array(e.buffer)], { type: "application/zip" });
+}
+$("zip").onclick = async () => {
+  const t = topicOrWarn(); if (!t) return;
+  if (!numbered().length) return log("Tap the pictures to number them first.", "bad");
+  const files = await prepared();
+  const a = document.createElement("a"); a.href = URL.createObjectURL(await makeZip(files)); a.download = `${t}-pictures.zip`; a.click();
+  log(`ZIP made with ${files.length} pictures (${files[0].name} to ${files.at(-1).name}). Upload them to topics/${t}/.`, "ok");
+};
+draw();
+</script>
+</body>
+</html>

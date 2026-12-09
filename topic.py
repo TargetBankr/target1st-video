@@ -535,4 +535,6 @@ def build(bld, data, args):
             name = "Intro" if n == 0 else "Outro" if n == len(scenes) - 1 else scenes[n]["title"]
             desc.append(f"{bld.fmt_time(s['t'])} {name}")
     (out / "description.txt").write_text("\n".join(desc), encoding="utf-8")
+    if total < 490 and not args.limit:
+        print(f"::warning::This video is {bld.fmt_time(total)} long. YouTube adds mid-roll ads only from 8:00, so aim for 8:30 to 9:30: add a picture scene or a quiz.")
     print(f"Done: {mp4}  ({bld.fmt_time(total)} long)")
