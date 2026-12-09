@@ -2073,6 +2073,9 @@ def main():
 
     data = json.loads(Path(a.json_file).read_text(encoding="utf-8"))
     meta = data["meta"]
+    if "scenes" in data:   # topic video (drawing animation + side facts): see topic.py
+        import topic
+        return topic.build(sys.modules[__name__], data, a)
     theme = pick(a.theme, meta.get("theme"), "classic", list(THEMES))
     layout = pick(a.layout, meta.get("layout"), "list", ["list", "grid"])
     if a.theme and a.theme != "auto":   # a theme chosen by hand for this run stays for the whole video
