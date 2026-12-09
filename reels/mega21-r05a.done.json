@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 12 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 5.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 21",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "5.1"
+ },
+ "questions": [
+  {
+   "q": "किसी वस्तु का वेग 0 से 20 m/s होने में 4 सेकंड लगते हैं, त्वरण क्या है?",
+   "options": [
+    "80 m/s²",
+    "5 m/s²",
+    "16 m/s²",
+    "24 m/s²"
+   ],
+   "answer": "B",
+   "points": [
+    "a = (20 - 0) / 4 = 5 m/s² सही गणना है।",
+    "वेग में कुल परिवर्तन 20 m/s और समय 4 s है।",
+    "हर सेकंड वेग 5 m/s की दर से बढ़ रहा है।"
+   ],
+   "trick": "20 को 4 से काटो, सीधा 5 m/s² पाओ।"
+  },
+  {
+   "q": "'जो कभी न मरे' के लिए एक शब्द है:",
+   "options": [
+    "मर्त्य",
+    "अमर",
+    "नश्वर",
+    "अल्पजीवी"
+   ],
+   "answer": "B",
+   "points": [
+    "अमर का अर्थ है जिसकी मृत्यु न हो।",
+    "मर्त्य और नश्वर नष्ट होने वाले को कहते हैं।",
+    "अल्पजीवी कम समय जीने वाला होता है।"
+   ],
+   "trick": "अ- यानी नहीं, मर यानी मृत्यु।"
+  },
+  {
+   "q": "राष्ट्रीय आपातकाल (National Emergency) की घोषणा किस अनुच्छेद के तहत की जाती है?",
+   "options": [
+    "अनुच्छेद 360",
+    "अनुच्छेद 356",
+    "अनुच्छेद 352",
+    "अनुच्छेद 368"
+   ],
+   "answer": "C",
+   "points": [
+    "अनुच्छेद 352 के तहत युद्ध, बाह्य आक्रमण या सशस्त्र विद्रोह पर आपातकाल लगता है।",
+    "भारत में अब तक 3 बार (1962, 1971, 1975) राष्ट्रीय आपातकाल लगा है।",
+    "इसे मंत्रिमंडल की लिखित सिफारिश पर ही लागू किया जा सकता है।"
+   ],
+   "trick": "352, 356, 360: 352 = देश में आपातकाल।"
+  },
+  {
+   "q": "'स्वतंत्र' शब्द का सही विलोम क्या है?",
+   "options": [
+    "आज़ाद",
+    "स्वयं",
+    "परतंत्र",
+    "खुला"
+   ],
+   "answer": "C",
+   "points": [
+    "स्वतंत्र का अर्थ आज़ाद और परतंत्र पराधीन है।",
+    "आज़ाद स्वतंत्र का समानार्थी शब्द है।",
+    "पर- उपसर्ग दूसरे के अधीन होने का भाव देता है।"
+   ],
+   "trick": "स्व यानी अपना, पर यानी दूसरा।"
+  },
+  {
+   "q": "ऊपर फेंकी गई गेंद उच्चतम बिंदु पर पहुँचते समय क्या होता है?",
+   "options": [
+    "वेग क्षणभर को शून्य होता है",
+    "गुरुत्व शून्य होता है",
+    "द्रव्यमान शून्य होता है",
+    "वेग अनंत होता है"
+   ],
+   "answer": "A",
+   "points": [
+    "चढ़ाई के अंत में वेग शून्य होता है पर गुरुत्वीय त्वरण g बना रहता है।",
+    "गुरुत्व नीचे की ओर कार्य करता रहता है।",
+    "इसके बाद गेंद नीचे गिरना शुरू करती है।"
+   ],
+   "trick": "चोटी पर पल भर ठहराव, पर g नीचे खींचता रहे।"
+  }
+ ]
+}

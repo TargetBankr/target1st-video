@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 10 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 8.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 19",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "8.1"
+ },
+ "questions": [
+  {
+   "q": "क्रिया और प्रतिक्रिया बराबर व विपरीत होते हैं, यह कौन-सा नियम है?",
+   "options": [
+    "प्रथम नियम",
+    "द्वितीय नियम",
+    "हुक का नियम",
+    "तृतीय नियम"
+   ],
+   "answer": "D",
+   "points": [
+    "यह न्यूटन की गति का तृतीय नियम है।",
+    "क्रिया और प्रतिक्रिया अलग-अलग वस्तुओं पर लगते हैं।",
+    "रॉकेट का आगे बढ़ना इसी नियम पर आधारित है।"
+   ],
+   "trick": "तीन शब्दों में नियम: क्रिया = विपरीत प्रतिक्रिया।"
+  },
+  {
+   "q": "एकसमान वृत्तीय गति में क्या नियत रहता है?",
+   "options": [
+    "वेग",
+    "त्वरण",
+    "चाल",
+    "विस्थापन"
+   ],
+   "answer": "C",
+   "points": [
+    "एकसमान वृत्तीय गति में वस्तु की चाल स्थिर रहती है।",
+    "दिशा लगातार बदलने से वेग बदलता रहता है।",
+    "केंद्र की ओर अभिकेंद्रीय त्वरण कार्य करता है।"
+   ],
+   "trick": "वृत्त पर चलती कार की चाल एकसमान, दिशा बदलती।"
+  },
+  {
+   "q": "फारूखनगर के प्रसिद्ध शीश महल का निर्माण किस शासक ने करवाया था?",
+   "options": [
+    "नजीब-उद-दौला",
+    "शाह कुली खां",
+    "दलेल खान (फौजदार खान)",
+    "सैयद बंधु"
+   ],
+   "answer": "C",
+   "points": [
+    "फारूखनगर (गुरुग्राम) के शीश महल को फौजदार खान ने बनवाया था।",
+    "फौजदार खान (दलेल खान) को फारूखनगर का पहला नवाब माना जाता है।",
+    "यह महल दिल्ली के लाल किले के शीश महल की तर्ज पर बना है।"
+   ],
+   "trick": "शीश महल फारूखनगर = फौजदार खान।"
+  },
+  {
+   "q": "चाल और वेग का विमीय सूत्र क्या है?",
+   "options": [
+    "[L T^-1]",
+    "[M L T^-2]",
+    "[M L^2 T^-2]",
+    "[L T^-2]"
+   ],
+   "answer": "A",
+   "points": [
+    "लंबाई की विमा L और समय की विमा T है।",
+    "दूरी या विस्थापन बटे समय से [L T^-1] बनता है।",
+    "[L T^-2] त्वरण का विमीय सूत्र है।"
+   ],
+   "trick": "L बटे T यानी L T^-1।"
+  },
+  {
+   "q": "चाल कैसी भौतिक राशि है?",
+   "options": [
+    "सदिश राशि",
+    "अदिश राशि",
+    "ऋणात्मक राशि",
+    "कोणीय राशि"
+   ],
+   "answer": "B",
+   "points": [
+    "चाल में केवल परिमाण होता है, दिशा नहीं।",
+    "यह तय दूरी और लिए गए समय का अनुपात है।",
+    "चाल कभी ऋणात्मक नहीं हो सकती।"
+   ],
+   "trick": "चाल में दिशा नहीं, केवल गति का मान।"
+  }
+ ]
+}

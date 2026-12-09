@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "title": "HSSC MOCK TEST SET 15 · भाग 3.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D 15",
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_models": [
+   "gemini-3.8-flash-lite",
+   "gemini-3.8-flash"
+  ],
+  "speech_prep_key_slot": 4,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "3.1"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा में 'थानेसर' किस जिले में स्थित है?",
+   "options": [
+    "करनाल",
+    "कुरुक्षेत्र",
+    "कैथल",
+    "पानीपत"
+   ],
+   "answer": "B",
+   "points": [
+    "थानेसर कुरुक्षेत्र जिले में स्थित ऐतिहासिक नगर है।",
+    "यह वर्धन वंश की राजधानी रहा है।",
+    "राजा हर्षवर्धन का संबंध थानेसर से जुड़ा है।"
+   ]
+  },
+  {
+   "q": "भारत के किस राज्य में 'लोकतक झील' स्थित है?",
+   "options": [
+    "मणिपुर",
+    "मेघालय",
+    "त्रिपुरा",
+    "नागालैंड"
+   ],
+   "answer": "A",
+   "points": [
+    "लोकतक झील मणिपुर राज्य में स्थित है।",
+    "यह पूर्वोत्तर भारत की बड़ी मीठे पानी की झील है।",
+    "इसमें तैरता हुआ केबुल लामजाओ पार्क है।"
+   ]
+  },
+  {
+   "q": "राज्यसभा के सदस्यों का कार्यकाल कितने वर्ष का होता है?",
+   "options": [
+    "4 वर्ष",
+    "5 वर्ष",
+    "6 वर्ष",
+    "2 वर्ष"
+   ],
+   "answer": "C",
+   "points": [
+    "राज्यसभा सदस्य का कार्यकाल 6 वर्ष होता है।",
+    "प्रत्येक दो वर्ष में एक-तिहाई सदस्य निवृत्त होते हैं।",
+    "राज्यसभा एक स्थायी सदन है जो भंग नहीं होता।"
+   ]
+  },
+  {
+   "q": "मानव शरीर की सबसे बड़ी ग्रंथि कौन सी है?",
+   "options": [
+    "अग्न्याशय",
+    "यकृत",
+    "थायरॉयड",
+    "पीयूष"
+   ],
+   "answer": "B",
+   "points": [
+    "यकृत (लिवर) मानव शरीर की सबसे बड़ी ग्रंथि है।",
+    "यह पित्त रस का स्राव करता है।",
+    "यह वसा के पाचन और विषहरण में मदद करता है।"
+   ]
+  },
+  {
+   "q": "'अमृत' का विलोम शब्द क्या है?",
+   "options": [
+    "सुधा",
+    "विष",
+    "पीयूष",
+    "जीवन"
+   ],
+   "answer": "B",
+   "points": [
+    "'अमृत' का सही विलोम शब्द 'विष' है।",
+    "सुधा और पीयूष अमृत के पर्यायवाची हैं।",
+    "विलोम शब्दों का अभ्यास परीक्षा में लाभ देता है।"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "title": "HSSC MOCK TEST SET 15 · भाग 6.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D 15",
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_models": [
+   "gemini-3.8-flash-lite",
+   "gemini-3.8-flash"
+  ],
+  "speech_prep_key_slot": 4,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "6.1"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा में 'कुरुक्षेत्र युद्ध' कितने दिनों तक चला था?",
+   "options": [
+    "10 दिन",
+    "14 दिन",
+    "18 दिन",
+    "21 दिन"
+   ],
+   "answer": "C",
+   "points": [
+    "महाभारत का कुरुक्षेत्र युद्ध 18 दिन चला था।",
+    "यह कुरुक्षेत्र की ऐतिहासिक भूमि पर लड़ा गया।",
+    "गीता का उपदेश इसी युद्ध से जुड़ा है।"
+   ]
+  },
+  {
+   "q": "'थार मरुस्थल' मुख्य रूप से किस राज्य में फैला है?",
+   "options": [
+    "गुजरात",
+    "राजस्थान",
+    "पंजाब",
+    "हरियाणा"
+   ],
+   "answer": "B",
+   "points": [
+    "थार मरुस्थल का बड़ा भाग राजस्थान में है।",
+    "इसे ग्रेट इंडियन डेजर्ट भी कहा जाता है।",
+    "यह अरावली के पश्चिम में स्थित है।"
+   ]
+  },
+  {
+   "q": "भारत में नियंत्रक एवं महालेखा परीक्षक (CAG) की नियुक्ति कौन करता है?",
+   "options": [
+    "प्रधानमंत्री",
+    "राष्ट्रपति",
+    "वित्त मंत्री",
+    "संसद"
+   ],
+   "answer": "B",
+   "points": [
+    "कैग की नियुक्ति भारत के राष्ट्रपति करते हैं।",
+    "इसका प्रावधान अनुच्छेद 148 में दिया गया है।",
+    "कैग सार्वजनिक धन के लेखों की जांच करता है।"
+   ]
+  },
+  {
+   "q": "'गोबर गैस' का मुख्य घटक कौन सा है?",
+   "options": [
+    "एथेन",
+    "मीथेन",
+    "प्रोपेन",
+    "ब्यूटेन"
+   ],
+   "answer": "B",
+   "points": [
+    "बायोगैस या गोबर गैस का मुख्य घटक मीथेन है।",
+    "मीथेन का रासायनिक सूत्र CH4 होता है।",
+    "इसे मार्श गैस के रूप में भी जानते हैं।"
+   ]
+  },
+  {
+   "q": "'आदान' का विलोम शब्द क्या है?",
+   "options": [
+    "देना",
+    "प्रदान",
+    "लेना",
+    "दान"
+   ],
+   "answer": "B",
+   "points": [
+    "'आदान' का सही विलोम शब्द 'प्रदान' है।",
+    "आदान-प्रदान शब्द युग्म भी प्रचलित है।",
+    "यह व्याकरण का महत्वपूर्ण विलोम जोड़ा है।"
+   ]
+  }
+ ]
+}

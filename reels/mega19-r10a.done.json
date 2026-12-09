@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 10 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 10.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 19",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "10.1"
+ },
+ "questions": [
+  {
+   "q": "'Honest' का सही विलोम शब्द क्या है?",
+   "options": [
+    "बेईमान",
+    "ईमानदार",
+    "सच्चा",
+    "निष्पक्ष"
+   ],
+   "answer": "A",
+   "points": [
+    "Honest का अर्थ ईमानदार है, जिसका विलोम बेईमान है।",
+    "सच्चा और ईमानदार समान अर्थ वाले शब्द हैं।",
+    "विलोम शब्द में अर्थ उल्टा होना चाहिए।"
+   ],
+   "trick": "Honest का उल्टा हमेशा बेईमान होता है।"
+  },
+  {
+   "q": "'Ancient' शब्द का सही हिंदी अर्थ क्या है?",
+   "options": [
+    "प्राचीन या पुराना",
+    "नवीन या नया",
+    "आधुनिक",
+    "ताज़ा"
+   ],
+   "answer": "A",
+   "points": [
+    "Ancient का अर्थ बहुत पुराना या प्राचीन होता है।",
+    "इतिहास में पुराने समय के लिए यह शब्द आता है।",
+    "नवीन और आधुनिक इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Ancient यानी अंत से पहले का बहुत पुराना समय।"
+  },
+  {
+   "q": "'Abundant' का सही विलोम शब्द कौन-सा है?",
+   "options": [
+    "प्रचुर",
+    "अधिक",
+    "विशाल",
+    "दुर्लभ या कम"
+   ],
+   "answer": "D",
+   "points": [
+    "Abundant का अर्थ प्रचुर है, जिसका विलोम कम या दुर्लभ है।",
+    "प्रचुर और अधिक इसके समानार्थी शब्द हैं।",
+    "विशाल भी बड़े आकार या मात्रा का भाव देता है।"
+   ],
+   "trick": "Abundant यानी भरमार; उल्टा होगा कम या दुर्लभ।"
+  },
+  {
+   "q": "'Rapid' का पर्यायवाची शब्द कौन-सा है?",
+   "options": [
+    "धीमा",
+    "सुस्त",
+    "तीव्र या तेज़",
+    "मंद"
+   ],
+   "answer": "C",
+   "points": [
+    "Rapid का अर्थ तेज़ या तीव्र गति वाला होता है।",
+    "रैपिड फायर या रैपिड ट्रेन तेज़ गति दिखाते हैं।",
+    "धीमा और मंद इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Rapid ट्रेन बहुत तेज़ गति से चलती है।"
+  },
+  {
+   "q": "'Victory' शब्द का सही अर्थ क्या है?",
+   "options": [
+    "हार",
+    "जीत या विजय",
+    "पराजय",
+    "संदेह"
+   ],
+   "answer": "B",
+   "points": [
+    "Victory का अर्थ जीत या विजय होता है।",
+    "युद्ध या खेल में सफलता को विक्ट्री कहते हैं।",
+    "हार और पराजय इसके विलोम शब्द हैं।"
+   ],
+   "trick": "Victory का 'V' जीत का चिह्न दिखाता है।"
+  }
+ ]
+}

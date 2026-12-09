@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 10 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 2.2",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 19",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "2.2"
+ },
+ "questions": [
+  {
+   "q": "प्रसिद्ध ऐतिहासिक इमारत गुजरी महल हरियाणा के किस जिले में स्थित है?",
+   "options": [
+    "फतेहाबाद",
+    "भिवानी",
+    "जींद",
+    "हिसार"
+   ],
+   "answer": "D",
+   "points": [
+    "गुजरी महल हिसार जिले में स्थित है।",
+    "इसका निर्माण फिरोज़ शाह तुग़लक़ ने अपनी गुजरी रानी के लिए करवाया।",
+    "यह हिसार के पुराने किले परिसर के अंदर स्थित है।"
+   ],
+   "trick": "गुजरी महल = हिसार (फिरोज़ शाह)।"
+  },
+  {
+   "q": "महावीर स्वामी को किस स्थान पर निर्वाण प्राप्त हुआ था?",
+   "options": [
+    "लुंबिनी",
+    "सारनाथ",
+    "पावापुरी",
+    "कुशीनगर"
+   ],
+   "answer": "C",
+   "points": [
+    "महावीर स्वामी ने पावापुरी में निर्वाण प्राप्त किया।",
+    "पावापुरी वर्तमान बिहार राज्य में स्थित है।",
+    "उनके पिता का नाम सिद्धार्थ और माता का नाम त्रिशला था।"
+   ],
+   "trick": "पावापुरी में महावीर ने पा लिया निर्वाण।"
+  },
+  {
+   "q": "वेग-समय ग्राफ का क्षेत्रफल किस राशि को बताता है?",
+   "options": [
+    "त्वरण",
+    "संवेग",
+    "बल",
+    "विस्थापन"
+   ],
+   "answer": "D",
+   "points": [
+    "वेग और समय का गुणनफल विस्थापन देता है।",
+    "ग्राफ के नीचे का क्षेत्रफल इसी गुणनफल के बराबर है।",
+    "वेग-समय ग्राफ की ढाल त्वरण को दर्शाती है।"
+   ],
+   "trick": "वेग × समय = विस्थापन = ग्राफ का क्षेत्रफल।"
+  },
+  {
+   "q": "न्यूटन के दूसरे नियम के अनुसार बल किसके बराबर है?",
+   "options": [
+    "m / a",
+    "m + a",
+    "v / t",
+    "m × a"
+   ],
+   "answer": "D",
+   "points": [
+    "बल द्रव्यमान (m) और त्वरण (a) के गुणनफल के बराबर है।",
+    "यह संवेग परिवर्तन की दर के समानुपाती होता है।",
+    "सूत्र F = ma से बल की गणना की जाती है।"
+   ],
+   "trick": "F = ma (मां का बल)।"
+  },
+  {
+   "q": "तुग़लक़ कालीन लाट की मस्जिद हरियाणा के किस जिले में स्थित है?",
+   "options": [
+    "हिसार",
+    "अंबाला",
+    "सिरसा",
+    "पानीपत"
+   ],
+   "answer": "A",
+   "points": [
+    "लाट की मस्जिद हिसार जिले में स्थित है।",
+    "इसका निर्माण फिरोज़ शाह तुग़लक़ ने 14वीं शताब्दी में करवाया था।",
+    "मस्जिद के प्रांगन में बलुआ पत्थर से बना एक विशाल स्तंभ (लाट) है।"
+   ],
+   "trick": "लाट की मस्जिद = हिसार।"
+  }
+ ]
+}

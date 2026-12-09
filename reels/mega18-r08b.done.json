@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 9 (Haryana GK, Indian GK, Science) · भाग 8.2",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 18",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "8.2"
+ },
+ "questions": [
+  {
+   "q": "वेग अनुपात (Velocity Ratio - VR) का सही सूत्र क्या है?",
+   "options": [
+    "बल × समय",
+    "भार द्वारा तय दूरी / आयास द्वारा तय दूरी",
+    "आयास × भार",
+    "आयास द्वारा तय दूरी / भार द्वारा तय दूरी"
+   ],
+   "answer": "D",
+   "points": [
+    "वेग अनुपात = आयास द्वारा तय दूरी (dE) / भार द्वारा तय दूरी (dL)।",
+    "वेग अनुपात केवल मशीन की बनावट पर निर्भर करता है, घर्षण पर नहीं।",
+    "आदर्श मशीन के लिए MA और VR आपस में बराबर होते हैं।"
+   ],
+   "trick": "VR = आयास की दूरी / भार की दूरी।"
+  },
+  {
+   "q": "एक पहिए की कूड़ा गाड़ी (Wheelbarrow) किस श्रेणी का उत्तोलक है?",
+   "options": [
+    "प्रथम श्रेणी",
+    "चतुर्थ श्रेणी",
+    "तृतीय श्रेणी",
+    "द्वितीय श्रेणी"
+   ],
+   "answer": "D",
+   "points": [
+    "आगे का पहिया आलंब और पीछे का हत्था आयास का काम करता है।",
+    "कूड़ा (भार) बीच में रखा होता है, इसलिए यह द्वितीय श्रेणी है।",
+    "इसका यांत्रिक लाभ सदैव 1 से बड़ा होता है।"
+   ],
+   "trick": "Wheelbarrow = Load बीच में = 2nd Class।"
+  },
+  {
+   "q": "चाकू (Knife) की तेज धार किस सरल मशीन का उदाहरण है?",
+   "options": [
+    "उत्तोलक",
+    "घिरनी",
+    "फाचर (Wedge)",
+    "पेच"
+   ],
+   "answer": "C",
+   "points": [
+    "चाकू का धारदार किनारा वस्तु को काटने के लिए फाचर की तरह कार्य करता है।",
+    "यह लगाए गए लंबवत बल को साइड के फाड़ने वाले बल में बदलता है।",
+    "कुल्हाड़ी और सुई की नोक भी फाचर के उदाहरण हैं।"
+   ],
+   "trick": "काटना या चीरना = फाचर (Wedge)।"
+  },
+  {
+   "q": "पेचकश (Screwdriver) से पेच घुमाना किस सरल मशीन का उदाहरण है?",
+   "options": [
+    "केवल उत्तोलक",
+    "पहिया और धुरी (Wheel and Axle)",
+    "घिरनी",
+    "आनत तल"
+   ],
+   "answer": "B",
+   "points": [
+    "पेचकश का चौड़ा हत्था पहिये की तरह और पतली छड़ धुरी की तरह कार्य करती है।",
+    "हत्थे पर कम बल लगाकर धुरी पर बड़ा बल-आघूर्ण पैदा किया जाता है।",
+    "साइकिल का पेडल भी इसी सिद्धांत पर कार्य करता है।"
+   ],
+   "trick": "पेचकश का हत्था = Wheel, छड़ = Axle।"
+  },
+  {
+   "q": "जिस मशीन की दक्षता 100% होती है, उसे क्या कहते हैं?",
+   "options": [
+    "आदर्श मशीन (Ideal Machine)",
+    "वास्तविक मशीन",
+    "जटिल मशीन",
+    "अकार्यक्षम मशीन"
+   ],
+   "answer": "A",
+   "points": [
+    "जिस मशीन में घर्षण के कारण ऊर्जा का कोई नुकसान न हो, उसे आदर्श मशीन कहते हैं।",
+    "आदर्श मशीन में यांत्रिक लाभ (MA) = वेग अनुपात (VR) होता है।",
+    "वास्तविक जीवन में कोई भी मशीन पूर्णतः आदर्श नहीं होती।"
+   ],
+   "trick": "100% Efficiency = Ideal Machine।"
+  }
+ ]
+}

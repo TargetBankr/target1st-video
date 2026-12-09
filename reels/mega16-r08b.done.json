@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 7 (Haryana GK, Indian GK, Science) · भाग 8.2",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 16",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "8.2"
+ },
+ "questions": [
+  {
+   "q": "द्रव्यमान (m) और संवेग (p) वाली वस्तु की गतिज ऊर्जा (E) का सही सूत्र क्या है?",
+   "options": [
+    "E = p² / (2m)",
+    "E = p / (2m)",
+    "E = 2m / p",
+    "E = p² m"
+   ],
+   "answer": "A",
+   "points": [
+    "गतिज ऊर्जा E = (1/2)mv² = p² / (2m) होता है।",
+    "संवेग दोगुना होने पर गतिज ऊर्जा 4 गुना हो जाती है।",
+    "समान संवेग पर हल्की वस्तु की गतिज ऊर्जा अधिक होगी।"
+   ],
+   "trick": "E = p स्क्वायर बटा 2m।"
+  },
+  {
+   "q": "यदि किसी गतिमान वस्तु का संवेग 2 गुना कर दिया जाए, तो उसकी गतिज ऊर्जा कितने गुना हो जाएगी?",
+   "options": [
+    "2 गुना",
+    "3 गुना",
+    "8 गुना",
+    "4 गुना"
+   ],
+   "answer": "D",
+   "points": [
+    "E = p² / (2m) के अनुसार p दोगुना करने पर E 4 गुना (2²) होगा।",
+    "संवेग आधा करने पर गतिज ऊर्जा एक-चौथाई रह जाती है।",
+    "गतिज ऊर्जा वस्तु के वेग के वर्ग पर निर्भर करती है।"
+   ],
+   "trick": "संवेग का वर्ग (2² = 4) = गतिज ऊर्जा गुणांक।"
+  },
+  {
+   "q": "बल और समय का गुणनफल (F × Δt) किसके बराबर होता है?",
+   "options": [
+    "आवेग",
+    "कार्य",
+    "शक्ति",
+    "त्वरण"
+   ],
+   "answer": "A",
+   "points": [
+    "आवेग (Impulse) = बल × समय = संवेग में परिवर्तन।",
+    "आवेग का SI मात्रक kg m/s या N s होता है।",
+    "कैच लेते समय खिलाड़ी हाथ पीछे करके आवेग का प्रभाव घटाता है।"
+   ],
+   "trick": "बल × समय = आवेग (Impulse)।"
+  },
+  {
+   "q": "पूर्णतः अप्रत्यास्थ टक्कर (Perfectly Inelastic Collision) में कौन सी राशि संरक्षित रहती है?",
+   "options": [
+    "संवेग",
+    "गतिज ऊर्जा",
+    "तापीय ऊर्जा",
+    "घर्षण बल"
+   ],
+   "answer": "A",
+   "points": [
+    "सभी प्रकार की टक्करों में कुल रेखीय संवेग संरक्षित रहता है।",
+    "अप्रत्यास्थ टक्कर में गतिज ऊर्जा की हानि होती है।",
+    "टक्कर के बाद वस्तुएँ आपस में चिपक जाती हैं।"
+   ],
+   "trick": "टक्कर कोई भी हो, संवेग हमेशा बचेगा।"
+  },
+  {
+   "q": "संवेग (Momentum) का विमीय सूत्र (Dimensional Formula) क्या होता है?",
+   "options": [
+    "[M L² T⁻¹]",
+    "[M L T⁻²]",
+    "[M L T⁻¹]",
+    "[M L T⁰]"
+   ],
+   "answer": "C",
+   "points": [
+    "द्रव्यमान [M] × वेग [L T⁻¹] = [M L T⁻¹]।",
+    "बल का विमीय सूत्र [M L T⁻²] होता है।",
+    "संवेग और आवेग दोनों के विमीय सूत्र समान होते हैं।"
+   ],
+   "trick": "M L T माइनस 1 = संवेग का आयाम।"
+  }
+ ]
+}

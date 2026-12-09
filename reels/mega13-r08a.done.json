@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 4 (Haryana GK, Indian GK, Science) · भाग 8.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 13",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "8.1"
+ },
+ "questions": [
+  {
+   "q": "आवृत्ति (Frequency) को मापने की SI इकाई क्या है?",
+   "options": [
+    "डेसिबल",
+    "हर्ट्ज़ (Hz)",
+    "मीटर",
+    "फैराड"
+   ],
+   "answer": "B",
+   "points": [
+    "आवृत्ति की SI इकाई हर्ट्ज़ (Hz) होती है।",
+    "ध्वनि की तीव्रता डेसिबल में मापी जाती है।",
+    "विद्युत धारिता की इकाई फैराड है।"
+   ],
+   "trick": "दिल की धड़कन और आवृत्ति हर्ट्ज़ से याद रखें।"
+  },
+  {
+   "q": "प्रकाश वर्ष (Light Year) निम्नलिखित में से किसकी इकाई है?",
+   "options": [
+    "समय",
+    "प्रकाश की तीव्रता",
+    "दूरी",
+    "द्रव्यमान"
+   ],
+   "answer": "C",
+   "points": [
+    "प्रकाश वर्ष खगोलीय दूरी मापने की इकाई है।",
+    "1 प्रकाश वर्ष = 9.46 x 10^15 मीटर होता है।",
+    "दूरी की सबसे बड़ी इकाई पारसेक है।"
+   ],
+   "trick": "नाम में वर्ष है, पर यह दूरी का मात्रक है।"
+  },
+  {
+   "q": "निम्नलिखित में से कौन-सी एक अदिश (Scalar) राशि है?",
+   "options": [
+    "वेग",
+    "बल",
+    "त्वरण",
+    "द्रव्यमान"
+   ],
+   "answer": "D",
+   "points": [
+    "द्रव्यमान एक अदिश राशि है क्योंकि इसमें दिशा नहीं होती।",
+    "वेग, बल और त्वरण सदिश राशियाँ हैं।",
+    "चाल और दूरी भी अदिश राशियाँ होती हैं।"
+   ],
+   "trick": "जिसमें दिशा न हो, वह अदिश (द्रव्यमान)।"
+  },
+  {
+   "q": "लेंस की क्षमता (Power of Lens) को किसमें मापा जाता है?",
+   "options": [
+    "डायोप्टर",
+    "ल्यूमेन",
+    "लक्स",
+    "वेबर"
+   ],
+   "answer": "A",
+   "points": [
+    "लेंस की क्षमता का मात्रक डायोप्टर (D) है।",
+    "लेंस की क्षमता का सूत्र P = 1/f (मीटर में) है।",
+    "प्रदीप्ति का मात्रक लक्स होता है।"
+   ],
+   "trick": "चश्मे का लेंस लगाओ, डॉक्टर (डायोप्टर) बनो।"
+  },
+  {
+   "q": "पारसेक (Parsec) निम्नलिखित में से किसकी मापने की इकाई है?",
+   "options": [
+    "तारों की चमक",
+    "समय",
+    "खगोलीय दूरी",
+    "चुंबकीय बल"
+   ],
+   "answer": "C",
+   "points": [
+    "पारसेक दूरी मापने की सबसे बड़ी इकाई है।",
+    "1 पारसेक = 3.26 प्रकाश वर्ष के बराबर होता है।",
+    "समय की SI इकाई सेकंड होती है।"
+   ],
+   "trick": "पार-सेक = दूर पार की खगोलीय दूरी।"
+  }
+ ]
+}

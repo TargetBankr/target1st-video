@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 12 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 10.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 21",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "10.1"
+ },
+ "questions": [
+  {
+   "q": "'Scarce' शब्द का सही हिंदी अर्थ क्या है?",
+   "options": [
+    "प्रचुर",
+    "पूर्ण",
+    "असीम",
+    "दुर्लभ या कम"
+   ],
+   "answer": "D",
+   "points": [
+    "Scarce का अर्थ कम या दुर्लभ मात्रा में उपलब्ध है।",
+    "कमी या अभाव को दिखाने के लिए यह शब्द आता है।",
+    "प्रचुर और असीम इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Scarce चीज़ बाज़ार में बहुत कम मिलती है।"
+  },
+  {
+   "q": "'Vast' शब्द का सही हिंदी अर्थ क्या है?",
+   "options": [
+    "छोटा",
+    "संकीर्ण",
+    "विशाल या बहुत बड़ा",
+    "सूक्ष्म"
+   ],
+   "answer": "C",
+   "points": [
+    "Vast का अर्थ विशाल या बहुत बड़ा क्षेत्र होता है।",
+    "विशाल महासागर या रेगिस्तान के लिए यह आता है।",
+    "छोटा और सूक्ष्म इसके विलोम शब्द हैं।"
+   ],
+   "trick": "Vast का अर्थ वास्ट यानी बहुत बड़ा विस्तार।"
+  },
+  {
+   "q": "'Silent' का पर्यायवाची शब्द कौन-सा है?",
+   "options": [
+    "शोरगुल भरा",
+    "चिल्लाता हुआ",
+    "मौन या शांत",
+    "ध्वनिपूर्ण"
+   ],
+   "answer": "C",
+   "points": [
+    "Silent का अर्थ मौन या बिना आवाज़ के होता है।",
+    "साइलेंट मोड का अर्थ आवाज़ बंद करना है।",
+    "शोरगुल भरा इसका विपरीत अर्थ देता है।"
+   ],
+   "trick": "Silent मोड फोन को पूरी तरह शांत कर देता है।"
+  },
+  {
+   "q": "'Cruel' का सही विलोम शब्द क्या है?",
+   "options": [
+    "निर्दयी",
+    "कठोर",
+    "दयालु",
+    "क्रूर"
+   ],
+   "answer": "C",
+   "points": [
+    "Cruel का अर्थ क्रूर है, जिसका विलोम दयालु है।",
+    "निर्दयी और कठोर क्रूर के समानार्थी शब्द हैं।",
+    "दयालु व्यक्ति दूसरों पर कृपा करता है।"
+   ],
+   "trick": "Cruel का उल्टा स्वभाव हमेशा दयालु होता है।"
+  },
+  {
+   "q": "'Frail' शब्द का सही अर्थ क्या है?",
+   "options": [
+    "मजबूत",
+    "मोटा",
+    "कमज़ोर या नाज़ुक",
+    "कठोर"
+   ],
+   "answer": "C",
+   "points": [
+    "Frail का अर्थ कमज़ोर या आसानी से टूटने वाला है।",
+    "यह स्वास्थ्य या वस्तु की नाज़ुक स्थिति बताता है।",
+    "मजबूत और कठोर इसके विलोम शब्द हैं।"
+   ],
+   "trick": "Frail शरीर आसानी से थक जाता है, यानी कमज़ोर।"
+  }
+ ]
+}

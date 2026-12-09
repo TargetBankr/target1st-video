@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 12 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 10.2",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 21",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "10.2"
+ },
+ "questions": [
+  {
+   "q": "'Hostile' शब्द का सही हिंदी अर्थ क्या है?",
+   "options": [
+    "मित्रवत",
+    "शत्रुतापूर्ण",
+    "सहानुभूतिपूर्ण",
+    "विनम्र"
+   ],
+   "answer": "B",
+   "points": [
+    "Hostile का अर्थ शत्रुतापूर्ण या विरोधी होता है।",
+    "दुश्मनी भरे व्यवहार के लिए यह शब्द आता है।",
+    "मित्रवत और विनम्र इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Hostile व्यवहार दोस्ती नहीं, शत्रुता दिखाता है।"
+  },
+  {
+   "q": "'Genuine' का सही अर्थ क्या है?",
+   "options": [
+    "नकली",
+    "झूठा",
+    "मिलावटी",
+    "असली या सच्चा"
+   ],
+   "answer": "D",
+   "points": [
+    "Genuine का अर्थ असली या प्रामाणिक होता है।",
+    "असली चीज़ के लिए जेनुइन शब्द का प्रयोग होता है।",
+    "नकली और मिलावटी इसके विलोम शब्द हैं।"
+   ],
+   "trick": "Genuine प्रोडक्ट हमेशा असली होता है।"
+  },
+  {
+   "q": "'Timid' शब्द का सही अर्थ क्या है?",
+   "options": [
+    "निडर",
+    "डरपोक या संकोची",
+    "साहसी",
+    "उत्साही"
+   ],
+   "answer": "B",
+   "points": [
+    "Timid का अर्थ डरपोक या संकोची होता है।",
+    "जल्दी घबरा जाने वाला स्वभाव टिमिड कहलाता है।",
+    "निडर और साहसी इसके विलोम शब्द हैं।"
+   ],
+   "trick": "Timid व्यक्ति नई बात से जल्दी डर जाता है।"
+  },
+  {
+   "q": "'Fragile' का सही अर्थ क्या है?",
+   "options": [
+    "मजबूत",
+    "टिकाऊ",
+    "नाज़ुक या भंगुर",
+    "भारी"
+   ],
+   "answer": "C",
+   "points": [
+    "Fragile का अर्थ नाज़ुक है जो जल्दी टूट जाए।",
+    "काँच के सामान पर अक्सर फ्रैजाइल लिखा होता है।",
+    "मजबूत और टिकाऊ इसके विलोम शब्द हैं।"
+   ],
+   "trick": "Fragile काँच गिरते ही टूट सकता है, यानी नाज़ुक।"
+  },
+  {
+   "q": "'Generous' का सही अर्थ क्या है?",
+   "options": [
+    "कंजूस",
+    "स्वार्थी",
+    "लालची",
+    "उदार या दानी"
+   ],
+   "answer": "D",
+   "points": [
+    "Generous का अर्थ उदार या खुलकर देने वाला है।",
+    "दूसरों की मदद करने वाला स्वभाव जेनरस होता है।",
+    "कंजूस और लालची इसके विलोम शब्द हैं।"
+   ],
+   "trick": "Generous इंसान दिल खोलकर दान देता है।"
+  }
+ ]
+}

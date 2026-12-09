@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए, फिर मिलाइए! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 10 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 9.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 19",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए, फिर मिलाइए!",
+  "intro_small": "5 प्रश्न · आख़िर तक देखिए",
+  "promo": true,
+  "reel_of": "9.1"
+ },
+ "questions": [
+  {
+   "q": "गौतम बुद्ध का जन्म किस स्थान पर हुआ था?",
+   "options": [
+    "कुशीनगर",
+    "बोधगया",
+    "सारनाथ",
+    "लुम्बिनी"
+   ],
+   "answer": "D",
+   "points": [
+    "बुद्ध का जन्म शाक्य कुल में लुम्बिनी में हुआ था।",
+    "यह स्थान वर्तमान नेपाल क्षेत्र में स्थित है।",
+    "बोधगया में उन्हें ज्ञान और सारनाथ में प्रथम उपदेश मिला।"
+   ],
+   "trick": "जन्म लुम्बिनी, ज्ञान बोधगया, उपदेश सारनाथ।"
+  },
+  {
+   "q": "महावीर स्वामी का बचपन का नाम क्या था?",
+   "options": [
+    "वर्धमान",
+    "सिद्धार्थ",
+    "राहुल",
+    "आनंद"
+   ],
+   "answer": "A",
+   "points": [
+    "महावीर स्वामी के बचपन का नाम वर्धमान था।",
+    "उनके पिता का नाम सिद्धार्थ था।",
+    "तीस वर्ष की आयु में उन्होंने गृह त्याग किया।"
+   ],
+   "trick": "वर्धमान से बने महावीर महान।"
+  },
+  {
+   "q": "'अमृत' का सही विलोम शब्द कौन-सा है?",
+   "options": [
+    "सुधा",
+    "विष",
+    "नीर",
+    "पीयूष"
+   ],
+   "answer": "B",
+   "points": [
+    "अमृत का सीधा विलोम विष होता है।",
+    "सुधा और पीयूष अमृत के पर्यायवाची हैं।",
+    "नीर का अर्थ पानी होता है।"
+   ],
+   "trick": "अमृत जीवन देता है, विष उल्टा है।"
+  },
+  {
+   "q": "महावीर स्वामी को किस वृक्ष के नीचे कैवल्य प्राप्त हुआ था?",
+   "options": [
+    "पीपल",
+    "बरगद",
+    "साल",
+    "नीम"
+   ],
+   "answer": "C",
+   "points": [
+    "महावीर स्वामी को साल वृक्ष के नीचे कैवल्य मिला।",
+    "कैवल्य का अर्थ सर्वोच्च या पूर्ण ज्ञान है।",
+    "यह उन्हें ऋजुपालिका नदी के तट पर प्राप्त हुआ।"
+   ],
+   "trick": "साल भर की तपस्या नहीं, साल वृक्ष तले ज्ञान।"
+  },
+  {
+   "q": "हरियाणा में प्रतिवर्ष 23 सितंबर को 'वीर एवं शहीदी दिवस' किसकी याद में मनाया जाता है?",
+   "options": [
+    "नवाब अब्दुर रहमान",
+    "राजा नाहर सिंह",
+    "लाला हुकमचंद जैन",
+    "राव तुलाराम"
+   ],
+   "answer": "D",
+   "points": [
+    "23 सितंबर को राव तुलाराम का शहीदी दिवस मनाया जाता है।",
+    "इसी दिन 1863 में काबुल में उनका निधन हुआ था।",
+    "हरियाणा सरकार इस दिन राज्य स्तरीय श्रद्धांजलि अर्पित करती है।"
+   ],
+   "trick": "23 सितंबर = राव तुलाराम।"
+  }
+ ]
+}

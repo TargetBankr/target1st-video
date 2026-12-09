@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 4 (Haryana GK, Indian GK, Science) · भाग 10.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 13",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "10.1"
+ },
+ "questions": [
+  {
+   "q": "कैच लेते समय क्रिकेट खिलाड़ी अपने हाथों को पीछे क्यों खींचता है?",
+   "options": [
+    "बल बढ़ाने के लिए",
+    "त्वरण बढ़ाने के लिए",
+    "जड़त्व बढ़ाने के लिए",
+    "समय बढ़ाकर बल कम करने के लिए"
+   ],
+   "answer": "D",
+   "points": [
+    "समय बढ़ाने से संवेग परिवर्तन की दर घटती है और बल कम लगता है।",
+    "यह न्यूटन के द्वितीय नियम (F = Δp/Δt) का व्यावहारिक उदाहरण है।",
+    "इससे खिलाड़ी के हाथों में चोट नहीं लगती।"
+   ],
+   "trick": "हाथ पीछे = संपर्क समय ज्यादा = बल/चोट कम।"
+  },
+  {
+   "q": "पानी में तैरना (Swimming) न्यूटन के किस नियम के कारण संभव है?",
+   "options": [
+    "तृतीय नियम",
+    "द्वितीय नियम",
+    "प्रथम नियम",
+    "गुरुत्वीय नियम"
+   ],
+   "answer": "A",
+   "points": [
+    "तैराक पानी को पीछे धकेलता है (क्रिया) और पानी उसे आगे धकेलता है (प्रतिक्रिया)।",
+    "तैरना न्यूटन के गति के तृतीय नियम पर आधारित है।",
+    "नाव से किनारे पर कूदना भी इसी नियम का उदाहरण है।"
+   ],
+   "trick": "पानी ढकेलना और आगे बढ़ना = 3rd नियम।"
+  },
+  {
+   "q": "कार्य (Work) और ऊर्जा (Energy) का SI मात्रक क्या होता है?",
+   "options": [
+    "जूल (Joule)",
+    "वाट (Watt)",
+    "पास्कल (Pascal)",
+    "न्यूटन (Newton)"
+   ],
+   "answer": "A",
+   "points": [
+    "कार्य और ऊर्जा दोनों का SI मात्रक जूल (Joule) होता है।",
+    "1 जूल = 1 न्यूटन × 1 मीटर होता है।",
+    "शक्ति (Power) की SI इकाई वाट (Watt) होती है।"
+   ],
+   "trick": "कार्य करने से ऊर्जा मिलती है और दोनों का 'जूल' (Joule) बनता है।"
+  },
+  {
+   "q": "विद्युत धारा (Electric Current) को मापने का SI मात्रक क्या है?",
+   "options": [
+    "कूलॉम (Coulomb)",
+    "ऐम्पियर (Ampere)",
+    "वोल्ट (Volt)",
+    "ओम (Ohm)"
+   ],
+   "answer": "B",
+   "points": [
+    "विद्युत धारा का मूल SI मात्रक ऐम्पियर (Ampere) है।",
+    "विद्युत आवेश (Charge) का SI मात्रक कूलॉम (Coulomb) होता है।",
+    "अमीटर का उपयोग परिपथ में धारा मापने हेतु किया जाता है।"
+   ],
+   "trick": "करंट (धारा) से ऐंप (Ampere) बढ़ता है।"
+  },
+  {
+   "q": "ज्योति तीव्रता (Luminous Intensity) का मूल SI मात्रक क्या है?",
+   "options": [
+    "कैंडेला (Candela)",
+    "मोल (Mole)",
+    "केल्विन (Kelvin)",
+    "रेडियन (Radian)"
+   ],
+   "answer": "A",
+   "points": [
+    "ज्योति तीव्रता का SI मात्रक कैंडेला (Candela) होता है।",
+    "पदार्थ की मात्रा का SI मात्रक मोल (Mole) है।",
+    "तापमान का SI मात्रक केल्विन (Kelvin) होता है।"
+   ],
+   "trick": "कैंडल (Candle) से ज्योति (प्रकाश) निकलती है = कैंडेला।"
+  }
+ ]
+}

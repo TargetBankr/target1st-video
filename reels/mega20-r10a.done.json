@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 11 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 10.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 20",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "10.1"
+ },
+ "questions": [
+  {
+   "q": "'Forsake' शब्द का सही अर्थ क्या है?",
+   "options": [
+    "अपनाना",
+    "सँभालना",
+    "रक्षा करना",
+    "त्यागना या छोड़ देना"
+   ],
+   "answer": "D",
+   "points": [
+    "Forsake का अर्थ त्यागना या साथ छोड़ देना है।",
+    "किसी आदत या स्थान को छोड़ने के लिए यह आता है।",
+    "अपनाना और रक्षा करना इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Forsake यानी हमेशा के लिए छोड़ देना।"
+  },
+  {
+   "q": "'Deficit' का सही अर्थ क्या होता है?",
+   "options": [
+    "अधिकता",
+    "घाटा या कमी",
+    "बचत",
+    "मुनाफा"
+   ],
+   "answer": "B",
+   "points": [
+    "Deficit का अर्थ आय से अधिक खर्च या मात्रा में कमी है।",
+    "बजट या व्यापार के घाटे को डेफिसिट कहते हैं।",
+    "बचत और मुनाफा इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Deficit यानी घाटा या कमी, बचत नहीं।"
+  },
+  {
+   "q": "'Expand' का सही विलोम शब्द क्या है?",
+   "options": [
+    "सिकोड़ना या घटाना",
+    "बढ़ाना",
+    "फैलाना",
+    "विस्तार करना"
+   ],
+   "answer": "A",
+   "points": [
+    "Expand का अर्थ फैलाना है, विलोम सिकोड़ना है।",
+    "फैलाना, बढ़ाना और विस्तार करना समान भाव देते हैं।",
+    "आकार कम करने को संकुचित या सिकोड़ना कहते हैं।"
+   ],
+   "trick": "Expand का उल्टा चीज़ को सिकोड़ना होता है।"
+  },
+  {
+   "q": "'Cordial' शब्द का सही हिंदी अर्थ क्या है?",
+   "options": [
+    "रूखा या कठोर",
+    "आत्मीय या सौहार्दपूर्ण",
+    "शत्रुतापूर्ण",
+    "उदास"
+   ],
+   "answer": "B",
+   "points": [
+    "Cordial का अर्थ मैत्रीपूर्ण, गर्मजोशी भरा या आत्मीय है।",
+    "सौहार्दपूर्ण स्वागत या संबंध के लिए यह आता है।",
+    "रूखा और शत्रुतापूर्ण इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Cordial व्यवहार दिल से गर्मजोशी भरा होता है।"
+  },
+  {
+   "q": "'Ambitious' का सही अर्थ क्या होता है?",
+   "options": [
+    "आलसी",
+    "उदासीन",
+    "महत्वाकांक्षी",
+    "संकोची"
+   ],
+   "answer": "C",
+   "points": [
+    "Ambitious का अर्थ बड़ी सफलता पाने की इच्छा रखने वाला है।",
+    "आगे बढ़ने का मजबूत लक्ष्य रखने वाला एम्बिशियस होता है।",
+    "आलसी और उदासीन इसके विलोम शब्द हैं।"
+   ],
+   "trick": "Ambitious लोग ऊँचे लक्ष्य लेकर चलते हैं।"
+  }
+ ]
+}

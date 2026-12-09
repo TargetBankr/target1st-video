@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 12 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 9.2",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 21",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "9.2"
+ },
+ "questions": [
+  {
+   "q": "अंबाला छावनी (Ambala Cantt) की स्थापना किस वर्ष की गई थी?",
+   "options": [
+    "1843",
+    "1857",
+    "1803",
+    "1858"
+   ],
+   "answer": "A",
+   "points": [
+    "अंबाला छावनी की स्थापना वर्ष 1843 में हुई थी।",
+    "पहले यह छावनी करनाल में स्थित थी।",
+    "1857 की क्रांति की शुरुआत हरियाणा में यहीं से हुई थी।"
+   ],
+   "trick": "1843 = अंबाला छावनी।"
+  },
+  {
+   "q": "6 से 14 वर्ष के बच्चों के लिए मुफ्त और अनिवार्य शिक्षा का अधिकार किस अनुच्छेद में है?",
+   "options": [
+    "अनुच्छेद 19",
+    "अनुच्छेद 21A",
+    "अनुच्छेद 29",
+    "अनुच्छेद 45"
+   ],
+   "answer": "B",
+   "points": [
+    "अनुच्छेद 21A को 86वें संशोधन 2002 द्वारा मौलिक अधिकार बनाया गया।",
+    "यह 6 से 14 वर्ष के बच्चों के लिए शिक्षा का मौलिक अधिकार देता है।",
+    "इसे शिक्षा का अधिकार (RTE) अधिनियम 2009 द्वारा लागू किया गया।"
+   ],
+   "trick": "21A = 21 के साथ A (Academic/Education)।"
+  },
+  {
+   "q": "1857 की क्रांति के समय झज्जर रियासत का नवाब कौन था?",
+   "options": [
+    "नवाब अब्दुल रहमान खान",
+    "अहमद अली",
+    "समद खान",
+    "बहादुर शाह"
+   ],
+   "answer": "A",
+   "points": [
+    "झज्जर के नवाब अब्दुल रहमान खान ने 1857 की क्रांति में भाग लिया था।",
+    "इन्हें अंग्रेजों ने दिल्ली में फांसी दे दी थी।",
+    "झज्जर हरियाणा की प्रमुख विद्रोही रियासतों में से एक थी।"
+   ],
+   "trick": "झज्जर = अब्दुल रहमान खान।"
+  },
+  {
+   "q": "'कठिन' शब्द का सही विलोम क्या है?",
+   "options": [
+    "सरल",
+    "कड़ा",
+    "सख्त",
+    "दृढ़"
+   ],
+   "answer": "A",
+   "points": [
+    "कठिन का अर्थ मुश्किल और सरल आसान है।",
+    "कड़ा और सख्त कठिन के समानार्थी लगते हैं।",
+    "दृढ़ का अर्थ मजबूत होता है।"
+   ],
+   "trick": "कठिन प्रश्न का उल्टा सरल प्रश्न।"
+  },
+  {
+   "q": "'हवा' का सही पर्यायवाची शब्द कौन-सा है?",
+   "options": [
+    "सलिल",
+    "वायु",
+    "उदक",
+    "तोय"
+   ],
+   "answer": "B",
+   "points": [
+    "वायु हवा का सीधा पर्यायवाची शब्द है।",
+    "सलिल, उदक और तोय जल के पर्यायवाची हैं।",
+    "हवा को पवन और समीर भी कहते हैं।"
+   ],
+   "trick": "प्राणवायु हवा से मिलती है।"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 12 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 3.2",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 21",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "3.2"
+ },
+ "questions": [
+  {
+   "q": "त्वरण का CGS मात्रक क्या है?",
+   "options": [
+    "m/s²",
+    "cm/s",
+    "cm/s²",
+    "g/cm²"
+   ],
+   "answer": "C",
+   "points": [
+    "CGS प्रणाली में लंबाई cm और समय s होता है, अतः मात्रक cm/s² है।",
+    "1 m/s² बराबर 100 cm/s² होता है।",
+    "cm/s चाल या वेग का CGS मात्रक है।"
+   ],
+   "trick": "CGS में मीटर की जगह cm, बाकी वही वर्ग सेकंड।"
+  },
+  {
+   "q": "73वां संविधान संशोधन 1992 मुख्य रूप से किस संस्था से संबंधित है?",
+   "options": [
+    "नगरपालिका",
+    "दलबदल कानून",
+    "पंचायती राज व्यवस्था",
+    "GST"
+   ],
+   "answer": "C",
+   "points": [
+    "73वां संशोधन पंचायती राज व्यवस्था को संवैधानिक दर्जा देता है।",
+    "इसके द्वारा संविधान में भाग IX और 11वीं अनुसूची जोड़ी गई।",
+    "पंचायती राज संस्थाओं को कार्य करने के लिए 29 विषय दिए गए।"
+   ],
+   "trick": "73वां = ग्रामीण पंचायती राज"
+  },
+  {
+   "q": "राजा नाहर सिंह को अंग्रेजों ने किस स्थान पर फाँसी दी थी?",
+   "options": [
+    "चांदनी चौक (दिल्ली)",
+    "अंबाला कैंट",
+    "लाल किला",
+    "बल्लभगढ़ किला"
+   ],
+   "answer": "A",
+   "points": [
+    "नाहर सिंह को दिल्ली के चांदनी चौक पर फाँसी दी गई।",
+    "फाँसी 9 जनवरी 1858 को दी गई थी।",
+    "उन्हें धोखे से बातचीत के बहाने दिल्ली बुलाया गया था।"
+   ],
+   "trick": "नाहर सिंह = चांदनी चौक पर फाँसी।"
+  },
+  {
+   "q": "ऋणात्मक त्वरण को सामान्यतः क्या कहते हैं?",
+   "options": [
+    "मंदन",
+    "संवेग",
+    "विस्थापन",
+    "जड़त्व"
+   ],
+   "answer": "A",
+   "points": [
+    "वेग घटने पर त्वरण ऋणात्मक होता है, जिसे मंदन कहते हैं।",
+    "ब्रेक लगाने पर वाहन में मंदन उत्पन्न होता है।",
+    "मंदन का मान वेग घटने की दर बताता है।"
+   ],
+   "trick": "चाल घटे तो मंदन, चाल बढ़े तो त्वरण।"
+  },
+  {
+   "q": "समुद्र तल पर मानक वायुमंडलीय दाब का मान कितना होता है?",
+   "options": [
+    "1.013 × 10³ Pa",
+    "1.013 × 10⁵ Pa",
+    "76 × 10⁵ Pa",
+    "1.013 × 10⁷ Pa"
+   ],
+   "answer": "B",
+   "points": [
+    "समुद्र तल पर वायुमंडलीय दाब 1.013 × 10⁵ Pa या 1 atm होता है।",
+    "यह पारे (Hg) के 760 mm (या 76 cm) स्तंभ के दाब के बराबर है।",
+    "1 atm = 760 टॉर (Torr) भी माना जाता है।"
+   ],
+   "trick": "1 atm = 1.013 गुणा 10 की घात 5 Pa।"
+  }
+ ]
+}

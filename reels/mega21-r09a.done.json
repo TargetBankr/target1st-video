@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए, फिर मिलाइए! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 12 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 9.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 21",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए, फिर मिलाइए!",
+  "intro_small": "5 प्रश्न · आख़िर तक देखिए",
+  "promo": true,
+  "reel_of": "9.1"
+ },
+ "questions": [
+  {
+   "q": "1857 की क्रांति के समय फर्रुखनगर (गुरुग्राम) के नवाब कौन थे जिन्होंने विद्रोह किया?",
+   "options": [
+    "अकबर अली",
+    "राजा नाहर सिंह",
+    "अब्दुल रहमान",
+    "नवाब अहमद अली खान"
+   ],
+   "answer": "D",
+   "points": [
+    "फर्रुखनगर के नवाब अहमद अली खान ने 1857 के संग्राम का नेतृत्व किया।",
+    "अंग्रेजों ने विद्रोह दबाने के बाद इन्हें फांसी दी थी।",
+    "फर्रुखनगर वर्तमान में गुरुग्राम जिले में स्थित है।"
+   ],
+   "trick": "फर्रुखनगर = अहमद अली।"
+  },
+  {
+   "q": "वित्तीय आपातकाल (Financial Emergency) का प्रावधान किस अनुच्छेद में है?",
+   "options": [
+    "अनुच्छेद 360",
+    "अनुच्छेद 356",
+    "अनुच्छेद 352",
+    "अनुच्छेद 370"
+   ],
+   "answer": "A",
+   "points": [
+    "अनुच्छेद 360 राष्ट्रपति को वित्तीय आपातकाल लगाने की शक्ति देता है।",
+    "भारत में आज तक एक बार भी वित्तीय आपातकाल नहीं लगा है।",
+    "वित्तीय आपातकाल के दौरान वेतन में कटौती की जा सकती है।"
+   ],
+   "trick": "360 = 360 डिग्री वित्तीय संकट (जीरो बार लगा)।"
+  },
+  {
+   "q": "1857 की क्रांति के समय रानिया (सिरसा) से अंग्रेजों के खिलाफ किसने बिगुल फूँका था?",
+   "options": [
+    "नूर समंद खान",
+    "बिसारत अली",
+    "राव किशन सिंह",
+    "जफर अली"
+   ],
+   "answer": "A",
+   "points": [
+    "रानिया से क्रांति का नेतृत्व नूर समंद खान ने किया था।",
+    "रानिया रियासत को अंग्रेजों ने क्रांति के बाद जब्त कर लिया।",
+    "रानिया वर्तमान में सिरसा जिले में स्थित है।"
+   ],
+   "trick": "रानिया = नूर समंद।"
+  },
+  {
+   "q": "'प्रतिदिन होने वाला' के लिए एक शब्द है:",
+   "options": [
+    "मासिक",
+    "वार्षिक",
+    "साप्ताहिक",
+    "दैनिक"
+   ],
+   "answer": "D",
+   "points": [
+    "दैनिक का अर्थ प्रतिदिन होने वाला है।",
+    "मासिक महीने में और वार्षिक वर्ष में होता है।",
+    "साप्ताहिक सप्ताह से जुड़ा शब्द है।"
+   ],
+   "trick": "दिन से बना दैनिक।"
+  },
+  {
+   "q": "दाब का विमीय सूत्र (Dimensional Formula) क्या है?",
+   "options": [
+    "[M¹ L¹ T⁻²]",
+    "[M⁰ L⁻¹ T⁻¹]",
+    "[M¹ L² T⁻²]",
+    "[M¹ L⁻¹ T⁻²]"
+   ],
+   "answer": "D",
+   "points": [
+    "दाब = बल / क्षेत्रफल = [M¹ L¹ T⁻²] / [L²] = [M¹ L⁻¹ T⁻²]।",
+    "प्रतिबल (Stress) का विमीय सूत्र भी यही होता है।",
+    "बल का विमीय सूत्र [M¹ L¹ T⁻²] होता है।"
+   ],
+   "trick": "दाब का डायमेंशन = M1 L-1 T-2।"
+  }
+ ]
+}

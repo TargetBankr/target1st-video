@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 8 (Haryana GK, Indian GK, Science) · भाग 9.2",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 17",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "9.2"
+ },
+ "questions": [
+  {
+   "q": "प्रथम श्रेणी के उत्तोलक में मध्य में क्या स्थित होता है?",
+   "options": [
+    "भार (Load)",
+    "आयास (Effort)",
+    "घर्षण (Friction)",
+    "आलंब (Fulcrum)"
+   ],
+   "answer": "D",
+   "points": [
+    "प्रथम श्रेणी उत्तोलक में आलंब (Fulcrum) बीच में होता है।",
+    "कैंची, संडासी और हैंडपंप का हत्था इसके प्रमुख उदाहरण हैं।",
+    "इसमें भार और आयास दोनों विपरीत किनारों पर होते हैं।"
+   ],
+   "trick": "FLI - 1st Class = Fulcrum (आलंब) बीच में।"
+  },
+  {
+   "q": "द्वितीय श्रेणी के उत्तोलक का सही उदाहरण कौन-सा है?",
+   "options": [
+    "सरौता (Nutcracker)",
+    "चिमटा",
+    "कैंची",
+    "मनुष्य का हाथ"
+   ],
+   "answer": "A",
+   "points": [
+    "सरौता में भार (Load) आलंब और आयास के बीच में होता है।",
+    "द्वितीय श्रेणी के उत्तोलक का यांत्रिक लाभ हमेशा 1 से अधिक होता है।",
+    "नींबू निचोड़ने की मशीन भी इसी का उदाहरण है।"
+   ],
+   "trick": "2nd Class = Load (भार) बीच में = सरौता।"
+  },
+  {
+   "q": "रोटी पकड़ने वाला चिमटा किस श्रेणी का उत्तोलक है?",
+   "options": [
+    "प्रथम श्रेणी",
+    "द्वितीय श्रेणी",
+    "तृतीय श्रेणी",
+    "चतुर्थ श्रेणी"
+   ],
+   "answer": "C",
+   "points": [
+    "चिमटे में आयास (बल) बीच में लगाया जाता है।",
+    "तृतीय श्रेणी उत्तोलक का यांत्रिक लाभ हमेशा 1 से कम होता है।",
+    "मनुष्य की भुजा और किसान का हल भी तृतीय श्रेणी में आते हैं।"
+   ],
+   "trick": "3rd Class = Effort (बल) बीच में = चिमटा।"
+  },
+  {
+   "q": "यांत्रिक लाभ (Mechanical Advantage - MA) का सूत्र क्या होता है?",
+   "options": [
+    "भार / आयास",
+    "आयास / भार",
+    "आयास × भार",
+    "दूरी / बल"
+   ],
+   "answer": "A",
+   "points": [
+    "यांत्रिक लाभ (MA) = उठाया गया भार (Load) / लगाया गया आयास (Effort)।",
+    "यह समान भौतिक राशियों का अनुपात है, इसलिए इसकी कोई इकाई नहीं होती।",
+    "यदि MA > 1 है, तो कम बल से अधिक भार उठाया जा सकता है।"
+   ],
+   "trick": "MA = W / P (भार / प्रयास)।"
+  },
+  {
+   "q": "द्वितीय श्रेणी के उत्तोलक का यांत्रिक लाभ (MA) सदैव कितना होता है?",
+   "options": [
+    "1 के बराबर",
+    "1 से कम",
+    "शून्य",
+    "1 से अधिक"
+   ],
+   "answer": "D",
+   "points": [
+    "द्वितीय श्रेणी में आयास भुजा हमेशा भार भुजा से बड़ी होती है।",
+    "इसलिए इसका यांत्रिक लाभ सदैव 1 से अधिक होता है।",
+    "उदाहरण: एक पहिए की कूड़ा गाड़ी, नींबू निचोड़ने की मशीन।"
+   ],
+   "trick": "2nd Class Lever = MA हमेशा > 1।"
+  }
+ ]
+}

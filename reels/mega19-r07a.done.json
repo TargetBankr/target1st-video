@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 10 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 7.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 19",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "7.1"
+ },
+ "questions": [
+  {
+   "q": "अनेकांतवाद का संबंध किस दर्शन से है?",
+   "options": [
+    "जैन दर्शन",
+    "सांख्य दर्शन",
+    "योग दर्शन",
+    "मीमांसा दर्शन"
+   ],
+   "answer": "A",
+   "points": [
+    "अनेकांतवाद जैन दर्शन का प्रमुख सिद्धांत है।",
+    "इसके अनुसार सत्य के अनेक पहलू हो सकते हैं।",
+    "स्याद्वाद इसी दृष्टिकोण से जुड़ा तर्क सिद्धांत है।"
+   ],
+   "trick": "अनेक अंत यानी अनेक पहलू — जैन दर्शन।"
+  },
+  {
+   "q": "वेग कैसी भौतिक राशि है?",
+   "options": [
+    "अदिश राशि",
+    "विमाहीन राशि",
+    "सदिश राशि",
+    "केवल परिणामी राशि"
+   ],
+   "answer": "C",
+   "points": [
+    "वेग में परिमाण और दिशा दोनों होते हैं।",
+    "यह विस्थापन के समय के साथ परिवर्तन की दर है।",
+    "दिशा बदलने पर वेग भी बदल जाता है।"
+   ],
+   "trick": "वेग में 'व' से दिशा का भाव याद रखें।"
+  },
+  {
+   "q": "'उत्थान' शब्द का सही विलोम क्या है?",
+   "options": [
+    "प्रभात",
+    "पतन",
+    "आगत",
+    "सरल"
+   ],
+   "answer": "B",
+   "points": [
+    "उत्थान का अर्थ ऊपर उठना और पतन का गिरना है।",
+    "प्रभात का विलोम संध्या होता है।",
+    "आगत का विलोम अनागत होता है।"
+   ],
+   "trick": "उठने के बाद पतन याद रखो।"
+  },
+  {
+   "q": "36 km/h को m/s में बदलने पर मान क्या होगा?",
+   "options": [
+    "5 m/s",
+    "18 m/s",
+    "10 m/s",
+    "12 m/s"
+   ],
+   "answer": "C",
+   "points": [
+    "km/h को m/s में बदलने के लिए 5/18 से गुणा करें।",
+    "36 × (5/18) करने पर मान 10 m/s आता है।",
+    "18 km/h की चाल 5 m/s के बराबर होती है।"
+   ],
+   "trick": "36 को 18 से भाग दें, 2 को 5 से गुणा करें।"
+  },
+  {
+   "q": "बुद्ध ने किस स्थान पर सबसे अधिक वर्षावास किए?",
+   "options": [
+    "नालंदा",
+    "कपिलवस्तु",
+    "बोधगया",
+    "श्रावस्ती"
+   ],
+   "answer": "D",
+   "points": [
+    "बुद्ध ने श्रावस्ती में सर्वाधिक वर्षावास किए।",
+    "यह कोशल महाजनपद का प्रमुख नगर था।",
+    "यहाँ उन्होंने अनेक उपदेश और प्रवचन दिए।"
+   ],
+   "trick": "वर्षावास की बस्ती श्रावस्ती।"
+  }
+ ]
+}

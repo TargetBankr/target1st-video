@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "title": "HSSC MOCK TEST SET 15 · भाग 7.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D 15",
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_models": [
+   "gemini-3.8-flash-lite",
+   "gemini-3.8-flash"
+  ],
+  "speech_prep_key_slot": 4,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "7.1"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा में 'पिंजौर गार्डन' किस जिले में स्थित है?",
+   "options": [
+    "पंचकूला",
+    "अंबाला",
+    "यमुनानगर",
+    "कुरुक्षेत्र"
+   ],
+   "answer": "A",
+   "points": [
+    "पिंजौर गार्डन पंचकूला जिले में स्थित है।",
+    "इसे यादवेंद्र गार्डन भी कहा जाता है।",
+    "इसका मूल निर्माण फिदाई खान ने कराया था।"
+   ]
+  },
+  {
+   "q": "भारत की सबसे बड़ी नदी (जल आयतन व प्रवाह के आधार पर) कौन सी है?",
+   "options": [
+    "यमुना",
+    "गंगा",
+    "गोदावरी",
+    "नर्मदा"
+   ],
+   "answer": "B",
+   "points": [
+    "गंगा भारत की सबसे बड़ी व महत्वपूर्ण नदी है।",
+    "यह गंगोत्री के पास गोमुख से निकलती है।",
+    "यह बंगाल की खाड़ी में जाकर गिरती है।"
+   ]
+  },
+  {
+   "q": "भारतीय संविधान में मौलिक अधिकार किस देश से लिए गए हैं?",
+   "options": [
+    "ब्रिटेन",
+    "अमेरिका",
+    "कनाडा",
+    "आयरलैंड"
+   ],
+   "answer": "B",
+   "points": [
+    "मौलिक अधिकारों की प्रेरणा अमेरिका से ली गई।",
+    "ये संविधान के भाग 3 में दिए गए हैं।",
+    "अनुच्छेद 12 से 35 मौलिक अधिकारों से जुड़े हैं।"
+   ]
+  },
+  {
+   "q": "बल का एसआई मात्रक क्या है?",
+   "options": [
+    "जूल",
+    "न्यूटन",
+    "पास्कल",
+    "वाट"
+   ],
+   "answer": "B",
+   "points": [
+    "बल का एसआई मात्रक न्यूटन है।",
+    "इसे प्रतीक N से दर्शाया जाता है।",
+    "बल वस्तु की अवस्था या गति बदल सकता है।"
+   ]
+  },
+  {
+   "q": "'सदाचार' का विलोम शब्द क्या है?",
+   "options": [
+    "दुराचार",
+    "शिष्टाचार",
+    "व्यवहार",
+    "आचार"
+   ],
+   "answer": "A",
+   "points": [
+    "'सदाचार' का सही विलोम शब्द 'दुराचार' है।",
+    "सत + आचार से सदाचार शब्द बनता है।",
+    "विलोम शब्दों से शब्द भंडार मजबूत होता है।"
+   ]
+  }
+ ]
+}

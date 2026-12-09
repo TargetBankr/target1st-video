@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "title": "HSSC MOCK TEST SET 15 · भाग 5.1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D 15",
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_models": [
+   "gemini-3.8-flash-lite",
+   "gemini-3.8-flash"
+  ],
+  "speech_prep_key_slot": 4,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "NOTES (EBOOK)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "5.1"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा में 'नाहर वन्यजीव अभयारण्य' किस जिले में स्थित है?",
+   "options": [
+    "रेवाड़ी",
+    "रोहतक",
+    "सोनीपत",
+    "भिवानी"
+   ],
+   "answer": "A",
+   "points": [
+    "नाहर वन्यजीव अभयारण्य रेवाड़ी जिले में है।",
+    "यह काले हिरण और लोमड़ी के लिए जाना जाता है।",
+    "इसे क्षेत्रफल की दृष्टि से छोटा अभयारण्य मानते हैं।"
+   ]
+  },
+  {
+   "q": "भारत के किस राज्य में 'साइलेंट वैली' स्थित है?",
+   "options": [
+    "कर्नाटक",
+    "केरल",
+    "तमिलनाडु",
+    "आंध्र प्रदेश"
+   ],
+   "answer": "B",
+   "points": [
+    "साइलेंट वैली राष्ट्रीय उद्यान केरल में है।",
+    "यह नीलगिरि पहाड़ियों के पास स्थित है।",
+    "यह समृद्ध जैव विविधता के लिए प्रसिद्ध है।"
+   ]
+  },
+  {
+   "q": "लोकसभा के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+   "options": [
+    "18 वर्ष",
+    "21 वर्ष",
+    "25 वर्ष",
+    "30 वर्ष"
+   ],
+   "answer": "C",
+   "points": [
+    "लोकसभा सदस्य बनने हेतु न्यूनतम आयु 25 वर्ष है।",
+    "राज्यसभा के लिए न्यूनतम आयु 30 वर्ष है।",
+    "मतदान की न्यूनतम आयु 18 वर्ष निर्धारित है।"
+   ]
+  },
+  {
+   "q": "विद्युत प्रतिरोध का एसआई मात्रक क्या है?",
+   "options": [
+    "वोल्ट",
+    "ओम",
+    "जूल",
+    "वाट"
+   ],
+   "answer": "B",
+   "points": [
+    "विद्युत प्रतिरोध का एसआई मात्रक ओम है।",
+    "इसे ग्रीक अक्षर ओमेगा से दर्शाते हैं।",
+    "प्रतिरोध धारा के प्रवाह में बाधा डालता है।"
+   ]
+  },
+  {
+   "q": "'अंधेरा' का विलोम शब्द क्या है?",
+   "options": [
+    "तम",
+    "उजाला",
+    "तिमिर",
+    "छाया"
+   ],
+   "answer": "B",
+   "points": [
+    "'अंधेरा' का सही विलोम शब्द 'उजाला' है।",
+    "तम और तिमिर अंधेरे के पर्यायवाची हैं।",
+    "यह विपरीतार्थी शब्दों का सामान्य उदाहरण है।"
+   ]
+  }
+ ]
+}
