@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 13 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 8",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 22",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "8/20"
+ },
+ "questions": [
+  {
+   "q": "मुर्रा नस्ल की भैंस मूल रूप से किस राज्य की है?",
+   "options": [
+    "गुजरात",
+    "हरियाणा",
+    "पंजाब",
+    "राजस्थान"
+   ],
+   "answer": "B",
+   "points": [
+    "मुर्रा भैंस की नस्ल का मूल क्षेत्र हरियाणा है।",
+    "यह रोहतक, हिसार और जींद क्षेत्र में पाई जाती है।",
+    "यह अधिक दूध देने के लिए जानी जाती है।"
+   ],
+   "trick": "मुर्रा = हरियाणा की शान।"
+  },
+  {
+   "q": "'विद्यालय' शब्द का सही संधि-विच्छेद क्या है?",
+   "options": [
+    "विद्या + आलय",
+    "विद्य + आलय",
+    "विद्या + लय",
+    "विद + यालय"
+   ],
+   "answer": "A",
+   "points": [
+    "विद्या के अंतिम आ और आलय के पहले आ के मिलने से आ बनता है।",
+    "यह दीर्घ स्वर संधि का उदाहरण है।",
+    "दीर्घ संधि में समान स्वर मिलकर दीर्घ बन जाते हैं।"
+   ],
+   "trick": "आ + आ = आ, दीर्घ संधि।"
+  },
+  {
+   "q": "फतेहपुर सीकरी में बुलंद दरवाज़ा किस विजय की स्मृति में बनवाया गया?",
+   "options": [
+    "चित्तौड़ विजय",
+    "बंगाल विजय",
+    "मालवा विजय",
+    "गुजरात विजय"
+   ],
+   "answer": "D",
+   "points": [
+    "बुलंद दरवाज़ा अकबर ने गुजरात विजय की याद में बनवाया।",
+    "इसकी ऊँचाई लगभग 54 मीटर है।",
+    "फतेहपुर सीकरी अकबर की राजधानी रही।"
+   ],
+   "trick": "बुलंद दरवाज़ा = गुजरात जीत।"
+  },
+  {
+   "q": "विजयनगर के किस शासक को 'आंध्र भोज' कहा जाता है?",
+   "options": [
+    "रामराय",
+    "हरिहर प्रथम",
+    "देवराय द्वितीय",
+    "कृष्णदेव राय"
+   ],
+   "answer": "D",
+   "points": [
+    "कृष्णदेव राय को आंध्र भोज की उपाधि मिली।",
+    "वे तुलुव वंश के सबसे प्रसिद्ध शासक थे।",
+    "उन्होंने अमुक्तमाल्यद की रचना की थी।"
+   ],
+   "trick": "आंध्र भोज = कृष्णदेव राय।"
+  },
+  {
+   "q": "राष्ट्रीय अश्व अनुसंधान केंद्र हरियाणा के किस जिले में स्थित है?",
+   "options": [
+    "हिसार",
+    "सोनीपत",
+    "कैथल",
+    "जींद"
+   ],
+   "answer": "A",
+   "points": [
+    "राष्ट्रीय अश्व अनुसंधान केंद्र हिसार में स्थित है।",
+    "यह घोड़ों से जुड़ी बीमारियों और नस्ल पर शोध करता है।",
+    "इसी शहर में केंद्रीय भैंस अनुसंधान संस्थान भी है।"
+   ],
+   "trick": "घोड़ों का शोध = हिसार।"
+  }
+ ]
+}

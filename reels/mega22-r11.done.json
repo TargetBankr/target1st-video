@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 13 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 11",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 22",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "11/20"
+ },
+ "questions": [
+  {
+   "q": "घोड़ों को दागने की प्रथा (दाग) किस सुल्तान ने शुरू की थी?",
+   "options": [
+    "इब्राहीम लोदी",
+    "बलबन",
+    "अलाउद्दीन खिलजी",
+    "फिरोजशाह तुगलक"
+   ],
+   "answer": "C",
+   "points": [
+    "अलाउद्दीन खिलजी ने सेना में घोड़ों को दागने की प्रथा शुरू की।",
+    "उसने सैनिकों का हुलिया दर्ज करने की प्रथा भी चलाई।",
+    "उसने बाजार नियंत्रण व्यवस्था भी लागू की।"
+   ],
+   "trick": "दाग = अलाउद्दीन।"
+  },
+  {
+   "q": "ऋग्वेद में कुल कितने मंडल हैं?",
+   "options": [
+    "12",
+    "8",
+    "10",
+    "16"
+   ],
+   "answer": "C",
+   "points": [
+    "ऋग्वेद दस मंडलों में विभाजित है।",
+    "इसके दूसरे से सातवें मंडल सबसे प्राचीन माने जाते हैं।",
+    "इन्हें वंश मंडल भी कहा जाता है।"
+   ],
+   "trick": "ऋग्वेद के दस मंडल।"
+  },
+  {
+   "q": "'यथाशक्ति' शब्द में कौन-सा समास है?",
+   "options": [
+    "द्वंद्व समास",
+    "तत्पुरुष समास",
+    "अव्ययीभाव समास",
+    "बहुव्रीहि समास"
+   ],
+   "answer": "C",
+   "points": [
+    "यथाशक्ति का विग्रह शक्ति के अनुसार है।",
+    "इसका पहला पद यथा अव्यय है और वही प्रधान है।",
+    "ऐसे समास को अव्ययीभाव कहते हैं।"
+   ],
+   "trick": "पहला पद अव्यय = अव्ययीभाव।"
+  },
+  {
+   "q": "केंद्रीय भैंस अनुसंधान संस्थान हरियाणा के किस शहर में है?",
+   "options": [
+    "गुरुग्राम",
+    "हिसार",
+    "करनाल",
+    "रोहतक"
+   ],
+   "answer": "B",
+   "points": [
+    "केंद्रीय भैंस अनुसंधान संस्थान हिसार में स्थित है।",
+    "यह भैंसों की नस्ल सुधार पर काम करता है।",
+    "हिसार में ही राष्ट्रीय अश्व अनुसंधान केंद्र भी है।"
+   ],
+   "trick": "भैंस शोध = हिसार।"
+  },
+  {
+   "q": "हरियाणा के पहले राज्यपाल कौन थे?",
+   "options": [
+    "बी. एन. चक्रवर्ती",
+    "धर्मवीर",
+    "जयसुख लाल हाथी",
+    "हरि आनंद बरारी"
+   ],
+   "answer": "B",
+   "points": [
+    "हरियाणा के पहले राज्यपाल धर्मवीर थे।",
+    "उनका कार्यकाल 1966 से 1967 तक रहा।",
+    "हरियाणा 1 नवंबर 1966 को अलग राज्य बना।"
+   ],
+   "trick": "पहला राज्यपाल: धर्मवीर।"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 13 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 22",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "Meaning of the idiom 'a piece of cake' || 'अ पीस ऑफ केक' मुहावरे का अर्थ",
+   "options": [
+    "Very easy || वेरी ईज़ी",
+    "Very costly || वेरी कॉस्टली",
+    "Very tasty || वेरी टेस्टी",
+    "Very small || वेरी स्मॉल"
+   ],
+   "answer": "A",
+   "points": [
+    "A piece of cake means something very easy to do. || अ पीस ऑफ केक का मतलब है कोई बहुत आसान काम।",
+    "Example: The exam was a piece of cake. || जैसे: द एग्ज़ाम वॉज़ अ पीस ऑफ केक।",
+    "It has nothing to do with food in meaning. || अर्थ का खाने से कोई संबंध नहीं है।"
+   ],
+   "trick": "Cake is easy to eat. || केक खाना आसान।"
+  },
+  {
+   "q": "Meaning of the idiom 'to spill the beans' || 'टू स्पिल द बीन्स' मुहावरे का अर्थ",
+   "options": [
+    "To reveal a secret || टू रिवील अ सीक्रेट",
+    "To cook food || टू कुक फूड",
+    "To waste food || टू वेस्ट फूड",
+    "To tell a lie || टू टेल अ लाई"
+   ],
+   "answer": "A",
+   "points": [
+    "To spill the beans means to reveal a secret by mistake. || टू स्पिल द बीन्स का मतलब है गलती से राज़ खोल देना।",
+    "Example: She spilled the beans about the party. || जैसे: शी स्पिल्ड द बीन्स अबाउट द पार्टी।",
+    "It does not mean wasting food. || इसका मतलब खाना बर्बाद करना नहीं है।"
+   ],
+   "trick": "Beans spilled, secret out. || बीन्स गिरे, राज़ खुला।"
+  },
+  {
+   "q": "One word for 'a person who collects stamps' || 'अ पर्सन हू कलेक्ट्स स्टैम्प्स' के लिए एक शब्द",
+   "options": [
+    "Cartographer || कार्टोग्राफर",
+    "Bibliophile || बिब्लियोफाइल",
+    "Philatelist || फिलैटलिस्ट",
+    "Numismatist || न्यूमिज़्मैटिस्ट"
+   ],
+   "answer": "C",
+   "points": [
+    "Philatelist is a person who collects stamps. || फिलैटलिस्ट वह है जो डाक टिकट इकट्ठा करता है।",
+    "The hobby of stamp collecting is called philately. || डाक टिकट इकट्ठा करने के शौक को फिलैटली कहते हैं।",
+    "Cartographer is a person who makes maps. || कार्टोग्राफर नक्शे बनाने वाले को कहते हैं।"
+   ],
+   "trick": "Stamp collector is Philatelist. || स्टैम्प कलेक्टर यानी फिलैटलिस्ट।"
+  },
+  {
+   "q": "One word for 'the study of birds' || 'द स्टडी ऑफ बर्ड्स' के लिए एक शब्द",
+   "options": [
+    "Zoology || ज़ूलॉजी",
+    "Ornithology || ऑर्निथोलॉजी",
+    "Entomology || एंटोमोलॉजी",
+    "Geology || जियोलॉजी"
+   ],
+   "answer": "B",
+   "points": [
+    "Ornithology is the scientific study of birds. || ऑर्निथोलॉजी पक्षियों के वैज्ञानिक अध्ययन को कहते हैं।",
+    "Entomology is the study of insects. || एंटोमोलॉजी कीड़ों के अध्ययन को कहते हैं।",
+    "Geology is the study of the earth. || जियोलॉजी पृथ्वी के अध्ययन को कहते हैं।"
+   ],
+   "trick": "Ornis means bird. || ऑर्निस का मतलब पक्षी।"
+  },
+  {
+   "q": "One word for 'fear of heights' || 'फियर ऑफ हाइट्स' के लिए एक शब्द",
+   "options": [
+    "Claustrophobia || क्लॉस्ट्रोफोबिया",
+    "Acrophobia || एक्रोफोबिया",
+    "Hydrophobia || हाइड्रोफोबिया",
+    "Xenophobia || ज़ेनोफोबिया"
+   ],
+   "answer": "B",
+   "points": [
+    "Acrophobia is the fear of heights. || एक्रोफोबिया का मतलब है ऊँचाई से डर।",
+    "Claustrophobia is the fear of closed spaces. || क्लॉस्ट्रोफोबिया का मतलब है बंद जगह से डर।",
+    "Hydrophobia is the fear of water. || हाइड्रोफोबिया का मतलब है पानी से डर।"
+   ],
+   "trick": "Acro means high. || एक्रो का मतलब ऊँचा।"
+  }
+ ]
+}

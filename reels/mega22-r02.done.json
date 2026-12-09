@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए, फिर मिलाइए! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 13 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 2",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 22",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए, फिर मिलाइए!",
+  "intro_small": "5 प्रश्न · आख़िर तक देखिए",
+  "promo": true,
+  "reel_of": "2/20"
+ },
+ "questions": [
+  {
+   "q": "चंडीगढ़ की सीमा हरियाणा के किस जिले से लगती है?",
+   "options": [
+    "सिरसा",
+    "पंचकुला",
+    "सोनीपत",
+    "रोहतक"
+   ],
+   "answer": "B",
+   "points": [
+    "चंडीगढ़ की सीमा हरियाणा के पंचकुला जिले से लगती है।",
+    "चंडीगढ़ पंजाब और हरियाणा दोनों की संयुक्त राजधानी है।",
+    "यह एक केंद्र शासित प्रदेश है।"
+   ],
+   "trick": "चंडीगढ़ का पड़ोसी, पंचकुला।"
+  },
+  {
+   "q": "निम्न में से कौन-सा पदार्थ कार्बन का रूप होते हुए भी विद्युत का सुचालक है?",
+   "options": [
+    "हीरा",
+    "गंधक",
+    "सिलिकॉन",
+    "ग्रेफाइट"
+   ],
+   "answer": "D",
+   "points": [
+    "ग्रेफाइट में मुक्त इलेक्ट्रॉन होते हैं, इसलिए यह विद्युत का सुचालक है।",
+    "हीरा विद्युत का कुचालक है।",
+    "ग्रेफाइट का उपयोग पेंसिल की लीड में होता है।"
+   ],
+   "trick": "ग्रेफाइट = चालक, हीरा = कुचालक।"
+  },
+  {
+   "q": "मोहनजोदड़ो की खोज 1922 में किसने की?",
+   "options": [
+    "राखालदास बनर्जी",
+    "दयाराम साहनी",
+    "जॉन मार्शल",
+    "अलेक्जेंडर कनिंघम"
+   ],
+   "answer": "A",
+   "points": [
+    "मोहनजोदड़ो की खोज 1922 में राखालदास बनर्जी ने की थी।",
+    "यह स्थल सिंधु नदी के किनारे पाकिस्तान के सिंध प्रांत में है।",
+    "जॉन मार्शल उस समय भारतीय पुरातत्व सर्वेक्षण के महानिदेशक थे।"
+   ],
+   "trick": "मोहनजोदड़ो के खोजी: राखाल।"
+  },
+  {
+   "q": "प्रथम बौद्ध संगीति कहाँ आयोजित हुई थी?",
+   "options": [
+    "राजगृह",
+    "वैशाली",
+    "पाटलिपुत्र",
+    "कुंडलवन"
+   ],
+   "answer": "A",
+   "points": [
+    "प्रथम बौद्ध संगीति राजगृह की सप्तपर्णी गुफा में हुई।",
+    "यह अजातशत्रु के शासनकाल में हुई थी।",
+    "इसकी अध्यक्षता महाकश्यप ने की थी।"
+   ],
+   "trick": "पहली संगीति राजगृह में।"
+  },
+  {
+   "q": "'सत् + जन' का संधि-रूप क्या होगा?",
+   "options": [
+    "सज्जन",
+    "सतजन",
+    "सदजन",
+    "सत्जन"
+   ],
+   "answer": "A",
+   "points": [
+    "त् के बाद ज् आने पर त् बदलकर ज् हो जाता है।",
+    "इस प्रकार सत् + जन से सज्जन बनता है।",
+    "यह व्यंजन संधि का उदाहरण है।"
+   ],
+   "trick": "त् + ज = ज्ज, सज्जन।"
+  }
+ ]
+}

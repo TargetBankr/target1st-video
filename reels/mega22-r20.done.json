@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 13 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 22",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Meaning of the idiom 'to break the ice' || 'टू ब्रेक द आइस' मुहावरे का अर्थ",
+   "options": [
+    "To feel very cold || टू फील वेरी कोल्ड",
+    "To break a glass || टू ब्रेक अ ग्लास",
+    "To get angry || टू गेट एंग्री",
+    "To start a conversation in an awkward situation || टू स्टार्ट अ कन्वर्सेशन इन एन ऑकवर्ड सिचुएशन"
+   ],
+   "answer": "D",
+   "points": [
+    "To break the ice means to start a friendly talk with strangers. || टू ब्रेक द आइस का मतलब है अजनबियों से दोस्ताना बातचीत शुरू करना।",
+    "Example: He told a joke to break the ice. || जैसे: ही टोल्ड अ जोक टू ब्रेक द आइस।",
+    "It is used for the first awkward moment of a meeting. || यह मुलाकात के पहले असहज पल के लिए इस्तेमाल होता है।"
+   ],
+   "trick": "Ice is the silence. || आइस यानी चुप्पी।"
+  },
+  {
+   "q": "One word for 'one who knows everything' || 'वन हू नोज़ एवरीथिंग' के लिए एक शब्द",
+   "options": [
+    "Omniscient || ओम्निशिएंट",
+    "Omnipotent || ओम्निपोटेंट",
+    "Omnivorous || ओम्निवोरस",
+    "Optimist || ऑप्टिमिस्ट"
+   ],
+   "answer": "A",
+   "points": [
+    "Omniscient means all-knowing. || ओम्निशिएंट का मतलब है सब कुछ जानने वाला।",
+    "Omnipotent means all-powerful. || ओम्निपोटेंट का मतलब है सर्वशक्तिमान।",
+    "Omnivorous means eating both plants and animals. || ओम्निवोरस का मतलब है पौधे और जानवर दोनों खाने वाला।"
+   ],
+   "trick": "Omni plus science means knowing all. || ओम्नी और साइंस, यानी सब जानना।"
+  },
+  {
+   "q": "Meaning of the idiom 'once in a blue moon' || 'वन्स इन अ ब्लू मून' मुहावरे का अर्थ",
+   "options": [
+    "Every night || एवरी नाइट",
+    "Very often || वेरी ऑफ़न",
+    "Very rarely || वेरी रेयरली",
+    "At midnight || एट मिडनाइट"
+   ],
+   "answer": "C",
+   "points": [
+    "Once in a blue moon means something that happens very rarely. || वन्स इन अ ब्लू मून का मतलब है बहुत कम होने वाली बात।",
+    "Example: He visits us once in a blue moon. || जैसे: ही विज़िट्स अस वन्स इन अ ब्लू मून।",
+    "Its opposite is very often. || इसका उल्टा है वेरी ऑफ़न।"
+   ],
+   "trick": "Blue moon is rare. || ब्लू मून दुर्लभ।"
+  },
+  {
+   "q": "Meaning of the idiom 'to hit the nail on the head' || 'टू हिट द नेल ऑन द हेड' मुहावरे का अर्थ",
+   "options": [
+    "To say exactly the right thing || टू से एग्ज़ैक्टली द राइट थिंग",
+    "To make a mistake || टू मेक अ मिस्टेक",
+    "To hurt someone || टू हर्ट समवन",
+    "To work very hard || टू वर्क वेरी हार्ड"
+   ],
+   "answer": "A",
+   "points": [
+    "To hit the nail on the head means to be exactly right. || टू हिट द नेल ऑन द हेड का मतलब है बिल्कुल सही बात कहना।",
+    "Example: You hit the nail on the head. || जैसे: यू हिट द नेल ऑन द हेड।",
+    "It is used when someone describes a problem accurately. || यह तब इस्तेमाल होता है जब कोई समस्या को सही बताए।"
+   ],
+   "trick": "Nail hit right means right answer. || नेल सही ठोका यानी सही जवाब।"
+  },
+  {
+   "q": "One word for 'a person who loves books' || 'अ पर्सन हू लव्ज़ बुक्स' के लिए एक शब्द",
+   "options": [
+    "Numismatist || न्यूमिज़्मैटिस्ट",
+    "Philatelist || फिलैटलिस्ट",
+    "Misanthrope || मिसेन्थ्रोप",
+    "Bibliophile || बिब्लियोफाइल"
+   ],
+   "answer": "D",
+   "points": [
+    "Bibliophile means a lover of books. || बिब्लियोफाइल का मतलब है किताबों से प्यार करने वाला।",
+    "Philatelist collects stamps. || फिलैटलिस्ट डाक टिकट इकट्ठा करता है।",
+    "Numismatist collects coins. || न्यूमिज़्मैटिस्ट सिक्के इकट्ठा करता है।"
+   ],
+   "trick": "Biblio means book. || बिब्लियो का मतलब किताब।"
+  }
+ ]
+}
