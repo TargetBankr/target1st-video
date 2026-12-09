@@ -379,8 +379,9 @@ jobs:
           import json, sys
           m = json.load(open(sys.argv[1], encoding="utf-8")).get("meta", {})
           wide = m.get("aspect", "wide") != "reel" and not m.get("story")
-          try: n = max(0, int(m.get("reel_size", 10)))
-          except (TypeError, ValueError): n = 10
+          try: n = int(m.get("reel_size", 5))
+          except (TypeError, ValueError): n = 5
+          if not 1 <= n <= 5: n = 5
           print("true" if wide and m.get("auto_reels") is True else "false",
                 "false" if m.get("auto_stories") is False else "true", n)
           PY2

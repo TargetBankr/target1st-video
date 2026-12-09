@@ -2001,6 +2001,28 @@ def reel_caption(meta, qs):
     return text if len(text) <= 2200 else text[:2190].rstrip() + "..."
 
 
+def fit_reel(steps, limit):
+    """Instagram does not show a reel over 3 minutes to non-followers. If this one is longer than `limit` seconds, leave
+    out extra explanation points (2nd onwards, last question first), then tricks, only as many as needed."""
+    total = sum(s["dur"] for s in steps)
+    if total <= limit:
+        return steps
+    back = steps[::-1]
+    extra = ([s for s in back if s["state"]["mode"] == "answer" and s["state"].get("pts", 0) >= 2]
+             + [s for s in back if s["state"]["mode"] == "trick"])
+    drop, left = set(), total
+    for s in extra:
+        if left <= limit:
+            break
+        drop.add(id(s))
+        left -= s["dur"]
+    if left > limit:
+        print(f"::warning::Reel is {total:.0f}s, too long to bring under {limit:.0f}s. Use fewer questions.")
+        return steps
+    print(f"Reel was {total:.0f}s: left out {len(drop)} extra point/trick line(s), now {left:.0f}s")
+    return [s for s in steps if id(s) not in drop]
+
+
 def sync_report(mp4, planned, timeline, meta):
     """Prints how long the voice and the picture really are, and lists any clip whose speed is far from the rest
     (those are the places where the voice can run ahead of the picture). Exits if voice and picture differ."""
@@ -2119,9 +2141,14 @@ def main():
             dur = probe(wav)
             if dur < 0.3:
                 sys.exit(f"Voice clip came out empty for: {s['say'][:60]}")
+        s["dur"], s["pause"], s["wav"] = dur, pause, wav
+    if aspect == "reel" and not meta.get("story"):
+        steps = fit_reel(steps, float(meta.get("reel_max_secs", 178)))
+    for s in steps:
+        dur, wav = s["dur"], s["wav"]
         if "chapter" in s:
             chapters.append((t, s["chapter"]))
-        s["t"], s["dur"], s["pause"] = t, dur, pause
+        s["t"] = t
         wav_lines.append(f"file '{wav.resolve()}'")
         if "say" in s and "silence" not in s and not s.get("min_dur"):
             timeline.append((t, dur - pause, s["say"], line_weight(s.get("vsay") or s["say"]), bool(s.get("edge_fb"))))

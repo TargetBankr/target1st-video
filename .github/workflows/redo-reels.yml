@@ -1,0 +1,59 @@
+name: "Tool · Redo long reels as 5 questions"
+
+# Takes the reels that are built but NOT posted yet and have more than 5 questions, makes two 5-question reels out of each,
+# takes the long one out of the posting queue and starts the video build for the new ones.
+#   dry_run = true -> only lists them, changes nothing
+#   limit   = how many old reels to redo (1 = a test, 0 = all)
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "How many old reels to redo (1 = test, 0 = all)"
+        default: "1"
+      dry_run:
+        description: "true = only list, change nothing"
+        type: choice
+        default: "false"
+        options: ["false", "true"]
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  redo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Split the long reels
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIMIT: ${{ inputs.limit }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          python tools/redo_reels.py --limit "${LIMIT:-1}" --list-file made.txt $([ "$DRY" = "true" ] && echo --dry-run)
+
+      - name: Save and start the build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s made.txt ]; then echo "Nothing to build."; exit 0; fi
+          git config user.name "target1st-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add reels ig/posted.json fb/posted.json
+          git commit -m "Reels redone with 5 questions"
+          ok=0
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && { ok=1; break; }
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          if [ "$ok" -ne 1 ]; then echo "::error::Could not save the files (something else was posting). Run it again."; exit 1; fi
+          gh workflow run video.yml --ref "$GITHUB_REF_NAME" -f "file=$(paste -sd, made.txt)" < /dev/null

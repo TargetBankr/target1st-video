@@ -7,7 +7,7 @@ name: "Extra · Make reels from an old JSON"
 # Use it by hand for an OLD JSON (made before the switch existed).
 # Run it: Actions > Extra · Make reels from an old JSON > Run workflow
 #   file      = the JSON file name in the repo, e.g. questionshr25.done.json
-#   size      = questions per reel (10 = a reel of 10 questions; 0 = the whole set in ONE reel)
+#   size      = questions per reel (5; never more than 5, so a reel stays under 3 minutes)
 #   points    = how many explanation points per question are shown and spoken (0 = all)
 #   countdown = seconds of thinking time after the options
 #   format    = quiz (options + countdown) or revision
@@ -28,9 +28,9 @@ on:
         description: "JSON file in the repo to turn into reels, e.g. questionshr25.done.json"
         required: true
       size:
-        description: "Questions per reel (0 = whole set in one reel)"
+        description: "Questions per reel (5 at most)"
         required: false
-        default: "10"
+        default: "5"
       points:
         description: "Explanation points per question (0 = all)"
         required: false
@@ -104,7 +104,7 @@ jobs:
               echo "::error::File '$FILE' is not anywhere in the repo. Check the spelling (capital letters, .done.json)."; exit 1
             fi
           fi
-          python tools/make_reels.py "$FILE" --out reels --size "${SIZE:-10}" --points "${POINTS:-2}" \
+          python tools/make_reels.py "$FILE" --out reels --size "${SIZE:-5}" --points "${POINTS:-2}" \
             --countdown "${COUNTDOWN:-3}" --format "$FORMAT" --first "${FIRST:-1}" --count "${COUNT:-0}" --list-file made.txt \
             $([ "$STORIES" = "true" ] && echo --stories)
           if [ ! -s made.txt ]; then echo "::error::No reel file was made (check first / count)."; exit 1; fi

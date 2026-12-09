@@ -39,7 +39,7 @@
   "checkpoint_secs": 5,
   "auto_reels": true,
   "auto_stories": true,
-  "reel_size": 10,
+  "reel_size": 5,
   "qr": [
    {
     "url": "https://target1st.in/products/hrn-hi/",

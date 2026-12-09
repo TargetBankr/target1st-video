@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Split one long quiz JSON into short Instagram-reel JSONs (9:16).
 
-    python tools/make_reels.py questionshr25.done.json                 # 3 questions per reel, into reels/
+    python tools/make_reels.py questionshr25.done.json                 # 5 questions per reel, into reels/
     python tools/make_reels.py questionshr25.done.json --size 4 --out reels --suffix .done+after
 
 Every reel JSON gets the same meta as the original (voice engine, speaker, pronounce list, keys...) plus:
@@ -14,7 +14,7 @@ Push the files you want built (they are named <name>-r01.done.json ...). Several
 another in file-name order, so r01, r02, r03 ... come out in order.
 
 Options
-    --size N        questions per reel (default 3, 0 = the whole set in ONE reel). Rough length: about 30-40 s per question.
+    --size N        questions per reel (default 5, and never more than 5: a reel over 3 minutes is not shown to non-followers)
     --out DIR       output folder (default reels)
     --suffix TEXT   ending of the file name before .json (default ".done"; use ".done+after" to also wait for earlier runs)
     --points N      points spoken and shown per question (default 2, 0 = all)
@@ -30,6 +30,8 @@ import json
 import re
 from pathlib import Path
 
+
+MAX_SIZE = 5   # questions per reel
 
 HOOKS = [   # honest curiosity hooks only: no invented "90% fail" claims. {n} = number of questions in the reel
     ("{n} में से कितने सही कर पाएँगे?", "जवाब सोचिए, फिर स्कोर कमेंट कीजिए"),
@@ -51,7 +53,7 @@ STORY_HOOKS = [   # one question only, so no "{n} में से"
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("json_file")
-    ap.add_argument("--size", type=int, default=3)
+    ap.add_argument("--size", type=int, default=MAX_SIZE)
     ap.add_argument("--out", default="reels")
     ap.add_argument("--suffix", default=".done")
     ap.add_argument("--points", type=int, default=2)
@@ -63,15 +65,16 @@ def main():
     ap.add_argument("--first", type=int, default=1)
     ap.add_argument("--count", type=int, default=0)
     a = ap.parse_args()
-    if a.size < 0:
-        ap.error("--size must be 0 (everything in one reel) or more")
+    if not 1 <= a.size <= MAX_SIZE:   # old JSONs and old saved settings still say 10: always cut down to 5
+        print(f"NOTE: {a.size} questions per reel asked, using {MAX_SIZE} (reels must stay under 3 minutes)")
+        a.size = MAX_SIZE
 
     src = Path(a.json_file)
     data = json.loads(src.read_text(encoding="utf-8"))
     qs = data["questions"]
     base = re.sub(r"\.done.*\.json$|\.json$", "", src.name)
 
-    chunks = [qs[i:i + a.size] for i in range(0, len(qs), a.size)] if a.size else [list(qs)]
+    chunks = [qs[i:i + a.size] for i in range(0, len(qs), a.size)]
     if len(chunks) > 1 and len(chunks[-1]) == 1:
         chunks[-2] += chunks.pop()
 
