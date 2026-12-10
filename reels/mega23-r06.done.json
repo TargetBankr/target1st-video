@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 14 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 6",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 23",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "6/20"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा का प्रसिद्ध महिला लोक नृत्य कौन-सा है?",
+   "options": [
+    "खोड़िया",
+    "धमाल",
+    "घूमर",
+    "फाग"
+   ],
+   "answer": "C",
+   "points": [
+    "घूमर हरियाणा का प्रसिद्ध महिला लोक नृत्य है।",
+    "इसमें महिलाएँ गोल घेरा बनाकर घूमती हुई नाचती हैं।",
+    "धमाल नृत्य मुख्य रूप से पुरुष करते हैं।"
+   ],
+   "trick": "घूमर = घूम-घूम कर नाचना।"
+  },
+  {
+   "q": "पश्चिमी यमुना नहर का निर्माण सबसे पहले किस शासक ने करवाया था?",
+   "options": [
+    "अकबर",
+    "फिरोजशाह तुगलक",
+    "शाहजहाँ",
+    "मुहम्मद बिन तुगलक"
+   ],
+   "answer": "B",
+   "points": [
+    "पश्चिमी यमुना नहर सबसे पहले फिरोजशाह तुगलक ने 14वीं शताब्दी में बनवाई।",
+    "बाद में मुगल शासकों और अंग्रेजों ने इसका पुनर्निर्माण करवाया।",
+    "यह नहर हरियाणा के कई जिलों में सिंचाई करती है।"
+   ],
+   "trick": "नहर वाला सुल्तान: फिरोजशाह।"
+  },
+  {
+   "q": "औरंगज़ेब की मृत्यु किस स्थान पर हुई थी?",
+   "options": [
+    "दिल्ली",
+    "अहमदनगर",
+    "आगरा",
+    "लाहौर"
+   ],
+   "answer": "B",
+   "points": [
+    "औरंगज़ेब की मृत्यु 1707 में अहमदनगर में हुई।",
+    "उसे खुल्दाबाद (औरंगाबाद के पास) में दफनाया गया।",
+    "उसने लगभग 49 वर्ष शासन किया।"
+   ],
+   "trick": "औरंगज़ेब का अंत अहमदनगर में।"
+  },
+  {
+   "q": "यमुना नदी का पौराणिक नाम क्या है?",
+   "options": [
+    "कालिंदी",
+    "भागीरथी",
+    "जाह्नवी",
+    "विपाशा"
+   ],
+   "answer": "A",
+   "points": [
+    "यमुना को कालिंदी भी कहा जाता है।",
+    "मान्यता है कि यमुना यमराज की बहन हैं।",
+    "भागीरथी और जाह्नवी गंगा के नाम हैं।"
+   ],
+   "trick": "यमुना = कालिंदी।"
+  },
+  {
+   "q": "'दिल्ली चलो' का नारा किसने दिया था?",
+   "options": [
+    "बाल गंगाधर तिलक",
+    "महात्मा गांधी",
+    "भगत सिंह",
+    "सुभाष चंद्र बोस"
+   ],
+   "answer": "D",
+   "points": [
+    "दिल्ली चलो का नारा सुभाष चंद्र बोस ने आज़ाद हिंद फौज के लिए दिया था।",
+    "उन्हें नेताजी कहा जाता है।",
+    "उनका प्रसिद्ध नारा तुम मुझे खून दो, मैं तुम्हें आज़ादी दूँगा भी है।"
+   ],
+   "trick": "दिल्ली चलो = नेताजी।"
+  }
+ ]
+}

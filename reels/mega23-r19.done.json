@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 14 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 23",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "Fill in the blank: '___ sun rises in the east.' || 'द सन राइज़ेज़ इन द ईस्ट' में खाली जगह भरें",
+   "options": [
+    "No article || नो आर्टिकल",
+    "A || अ",
+    "An || एन",
+    "The || द"
+   ],
+   "answer": "D",
+   "points": [
+    "We use the before unique things like the sun and the moon. || सन और मून जैसी अकेली चीज़ों से पहले द लगता है।",
+    "There is only one sun, so it is a definite thing. || सूरज एक ही है, इसलिए यह निश्चित चीज़ है।",
+    "We also say the east, the north. || हम द ईस्ट, द नॉर्थ भी कहते हैं।"
+   ],
+   "trick": "Only one means the. || एक ही हो तो द।"
+  },
+  {
+   "q": "Fill in the blank: '___ umbrella is useful in the rain.' || 'अ अम्ब्रेला इज़ यूज़फुल इन द रेन' में खाली जगह भरें",
+   "options": [
+    "The || द",
+    "A || अ",
+    "An || एन",
+    "No article || नो आर्टिकल"
+   ],
+   "answer": "C",
+   "points": [
+    "Umbrella begins with a vowel sound, so we use an. || अम्ब्रेला स्वर की ध्वनि से शुरू होता है, इसलिए एन लगता है।",
+    "A is used before consonant sounds. || अ व्यंजन की ध्वनि से पहले लगता है।",
+    "Example: an apple, an umbrella. || जैसे: एन एप्पल, एन अम्ब्रेला।"
+   ],
+   "trick": "Vowel sound takes an. || स्वर की ध्वनि पर एन।"
+  },
+  {
+   "q": "Fill in the blank: 'I will meet you ___ Monday.' || 'आई विल मीट यू मंडे' में खाली जगह भरें",
+   "options": [
+    "on || ऑन",
+    "at || एट",
+    "in || इन",
+    "by || बाय"
+   ],
+   "answer": "A",
+   "points": [
+    "We use on with days and dates. || दिन और तारीख के साथ ऑन लगता है।",
+    "Example: on Sunday, on 15 August. || जैसे: ऑन संडे, ऑन फिफ्टींथ अगस्त।",
+    "We use at with clock time and in with months. || घड़ी के समय के साथ एट और महीनों के साथ इन लगता है।"
+   ],
+   "trick": "Day takes on. || दिन पर ऑन।"
+  },
+  {
+   "q": "Fill in the blank: 'She is ___ honest girl.' || 'शी इज़ एन ऑनेस्ट गर्ल' में खाली जगह भरें",
+   "options": [
+    "An || एन",
+    "A || अ",
+    "The || द",
+    "No article || नो आर्टिकल"
+   ],
+   "answer": "A",
+   "points": [
+    "Honest begins with a vowel sound because h is silent. || ऑनेस्ट स्वर की ध्वनि से शुरू होता है क्योंकि एच साइलेंट है।",
+    "So we use an before honest. || इसलिए ऑनेस्ट से पहले एन लगता है।",
+    "Example: an hour, an honest man. || जैसे: एन आवर, एन ऑनेस्ट मैन।"
+   ],
+   "trick": "Silent h takes an. || साइलेंट एच पर एन।"
+  },
+  {
+   "q": "Fill in the blank: 'He is ___ university student.' || 'ही इज़ अ यूनिवर्सिटी स्टूडेंट' में खाली जगह भरें",
+   "options": [
+    "No article || नो आर्टिकल",
+    "An || एन",
+    "The || द",
+    "A || अ"
+   ],
+   "answer": "D",
+   "points": [
+    "University begins with a y sound, so we use a. || यूनिवर्सिटी य की ध्वनि से शुरू होता है, इसलिए अ लगता है।",
+    "The sound matters, not the spelling. || ध्वनि मायने रखती है, वर्तनी नहीं।",
+    "Example: a one-rupee coin, a university. || जैसे: अ वन रुपी कॉइन, अ यूनिवर्सिटी।"
+   ],
+   "trick": "U with y sound takes a. || य ध्वनि वाले यू पर अ।"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 14 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 9",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 23",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "9/20"
+ },
+ "questions": [
+  {
+   "q": "'उपकार' शब्द में कौन-सा उपसर्ग है?",
+   "options": [
+    "उपक",
+    "उप",
+    "उ",
+    "उपका"
+   ],
+   "answer": "B",
+   "points": [
+    "उपकार में उप उपसर्ग और कार मूल शब्द है।",
+    "उप का अर्थ समीप या छोटा होता है।",
+    "उप + वन = उपवन भी इसी प्रकार बनता है।"
+   ],
+   "trick": "उप + कार = उपकार।"
+  },
+  {
+   "q": "दही और खट्टे दूध में कौन-सा अम्ल पाया जाता है?",
+   "options": [
+    "लैक्टिक अम्ल",
+    "ऐसीटिक अम्ल",
+    "ऑक्सेलिक अम्ल",
+    "फॉर्मिक अम्ल"
+   ],
+   "answer": "A",
+   "points": [
+    "दही और खट्टे दूध में लैक्टिक अम्ल पाया जाता है।",
+    "यह अम्ल दूध की शर्करा लैक्टोज़ से जीवाणुओं द्वारा बनता है।",
+    "चींटी के डंक में फॉर्मिक अम्ल होता है।"
+   ],
+   "trick": "दही = लैक्टिक।"
+  },
+  {
+   "q": "'अनुशासन' शब्द में कौन-सा उपसर्ग है?",
+   "options": [
+    "अनुश",
+    "अन",
+    "अनु",
+    "आन"
+   ],
+   "answer": "C",
+   "points": [
+    "अनुशासन में अनु उपसर्ग और शासन मूल शब्द है।",
+    "अनु का अर्थ पीछे या अनुसार होता है।",
+    "उपसर्ग मूल शब्द के पहले लगकर नया शब्द बनाते हैं।"
+   ],
+   "trick": "अनु + शासन = अनुशासन।"
+  },
+  {
+   "q": "1975 का राष्ट्रीय आपातकाल किस राष्ट्रपति के कार्यकाल में लगाया गया था?",
+   "options": [
+    "वी. वी. गिरि",
+    "फखरुद्दीन अली अहमद",
+    "डॉ. जाकिर हुसैन",
+    "नीलम संजीव रेड्डी"
+   ],
+   "answer": "B",
+   "points": [
+    "1975 में राष्ट्रपति फखरुद्दीन अली अहमद ने आपातकाल की घोषणा की।",
+    "यह 25 जून 1975 से 21 मार्च 1977 तक चला।",
+    "उस समय प्रधानमंत्री इंदिरा गांधी थीं।"
+   ],
+   "trick": "पचहत्तर के राष्ट्रपति फखरुद्दीन।"
+  },
+  {
+   "q": "पिंजौर गार्डन का निर्माण किसने करवाया था?",
+   "options": [
+    "फिदाई खान",
+    "शाहजहाँ",
+    "अकबर",
+    "जहाँगीर"
+   ],
+   "answer": "A",
+   "points": [
+    "पिंजौर गार्डन का निर्माण औरंगज़ेब के समय के नवाब फिदाई खान ने करवाया।",
+    "यह पंचकुला जिले में स्थित है।",
+    "इसे यादविंद्रा गार्डन भी कहा जाता है।"
+   ],
+   "trick": "पिंजौर का बाग, फिदाई का।"
+  }
+ ]
+}

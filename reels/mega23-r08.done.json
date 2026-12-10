@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 14 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 8",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 23",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "8/20"
+ },
+ "questions": [
+  {
+   "q": "'खिलाड़ी' शब्द में कौन-सा प्रत्यय है?",
+   "options": [
+    "ड़ी",
+    "आड़ी",
+    "खिल",
+    "आड़"
+   ],
+   "answer": "B",
+   "points": [
+    "खिलाड़ी में खेल मूल शब्द और आड़ी प्रत्यय है।",
+    "आड़ी प्रत्यय से कर्ता का बोध होता है।",
+    "इसी प्रकार अनाड़ी भी बनता है।"
+   ],
+   "trick": "खेल + आड़ी = खिलाड़ी।"
+  },
+  {
+   "q": "चुंबक के समान ध्रुवों के बीच क्या बल कार्य करता है?",
+   "options": [
+    "घर्षण बल",
+    "आकर्षण बल",
+    "कोई बल नहीं",
+    "प्रतिकर्षण बल"
+   ],
+   "answer": "D",
+   "points": [
+    "चुंबक के समान ध्रुव एक-दूसरे को दूर धकेलते हैं।",
+    "असमान ध्रुव एक-दूसरे को आकर्षित करते हैं।",
+    "इसे चुंबकत्व का मूल नियम कहा जाता है।"
+   ],
+   "trick": "समान से दूरी, असमान से यारी।"
+  },
+  {
+   "q": "महावीर ने पार्श्वनाथ के चार व्रतों में कौन-सा पाँचवाँ महाव्रत जोड़ा?",
+   "options": [
+    "अहिंसा",
+    "सत्य",
+    "ब्रह्मचर्य",
+    "अपरिग्रह"
+   ],
+   "answer": "C",
+   "points": [
+    "पार्श्वनाथ के चार व्रत अहिंसा, सत्य, अस्तेय और अपरिग्रह थे।",
+    "महावीर ने इनमें ब्रह्मचर्य को पाँचवें महाव्रत के रूप में जोड़ा।",
+    "इन्हें पंच महाव्रत कहा जाता है।"
+   ],
+   "trick": "पाँचवाँ व्रत, महावीर का ब्रह्मचर्य।"
+  },
+  {
+   "q": "हरियाणा से राज्यसभा में कितने सदस्य भेजे जाते हैं?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "9"
+   ],
+   "answer": "B",
+   "points": [
+    "हरियाणा से राज्यसभा में 5 सदस्य जाते हैं।",
+    "राज्यसभा के सदस्य का कार्यकाल 6 वर्ष होता है।",
+    "हरियाणा से लोकसभा में 10 सांसद जाते हैं।"
+   ],
+   "trick": "राज्यसभा में हरियाणा के पाँच।"
+  },
+  {
+   "q": "'दुर्जन' शब्द में कौन-सा उपसर्ग है?",
+   "options": [
+    "दूर",
+    "दु",
+    "दुर",
+    "दुर्"
+   ],
+   "answer": "D",
+   "points": [
+    "दुर्जन का विच्छेद दुर् + जन है।",
+    "दुर् उपसर्ग का अर्थ बुरा या कठिन होता है।",
+    "दुर् + गम = दुर्गम भी इसी का उदाहरण है।"
+   ],
+   "trick": "दुर् यानी बुरा: दुर्जन।"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 14 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 23",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "1/20"
+ },
+ "questions": [
+  {
+   "q": "भगवान महावीर को ज्ञान की प्राप्ति किस नदी के तट पर हुई थी?",
+   "options": [
+    "गंगा",
+    "ऋजुपालिका",
+    "सरयू",
+    "गंडक"
+   ],
+   "answer": "B",
+   "points": [
+    "महावीर को जृंभिक ग्राम के पास ऋजुपालिका नदी के तट पर ज्ञान मिला।",
+    "उस समय वे साल वृक्ष के नीचे बैठे थे।",
+    "ज्ञान प्राप्त होने के बाद वे जिन और केवलिन कहलाए।"
+   ],
+   "trick": "ज्ञान मिला ऋजुपालिका तट पर।"
+  },
+  {
+   "q": "मगध की राजधानी राजगृह से पाटलिपुत्र किस शासक ने स्थानांतरित की थी?",
+   "options": [
+    "उदायिन",
+    "बिंबिसार",
+    "अजातशत्रु",
+    "महापद्म नंद"
+   ],
+   "answer": "A",
+   "points": [
+    "उदायिन ने राजधानी राजगृह से पाटलिपुत्र स्थानांतरित की।",
+    "वह अजातशत्रु का पुत्र था।",
+    "पाटलिपुत्र गंगा और सोन के संगम पर स्थित था।"
+   ],
+   "trick": "पाटलिपुत्र बसाने वाला उदायिन।"
+  },
+  {
+   "q": "मारकंडा नदी का उद्गम किस पर्वतीय क्षेत्र से माना जाता है?",
+   "options": [
+    "सतपुड़ा",
+    "अरावली",
+    "विंध्य",
+    "शिवालिक"
+   ],
+   "answer": "D",
+   "points": [
+    "मारकंडा नदी शिवालिक की पहाड़ियों से निकलती है।",
+    "यह अंबाला और कुरुक्षेत्र से होकर बहती है।",
+    "यह घग्गर नदी की सहायक नदी है।"
+   ],
+   "trick": "मारकंडा की जड़ें शिवालिक में।"
+  },
+  {
+   "q": "'मानवता' शब्द में कौन-सा प्रत्यय है?",
+   "options": [
+    "ता",
+    "वता",
+    "नवता",
+    "ना"
+   ],
+   "answer": "A",
+   "points": [
+    "मानवता में मानव मूल शब्द और ता प्रत्यय है।",
+    "ता प्रत्यय से भाववाचक संज्ञा बनती है।",
+    "इसी प्रकार सुंदर + ता = सुंदरता बनता है।"
+   ],
+   "trick": "मानव + ता = मानवता।"
+  },
+  {
+   "q": "कांग्रेस की पहली महिला अध्यक्ष कौन थीं?",
+   "options": [
+    "सुचेता कृपलानी",
+    "सरोजिनी नायडू",
+    "एनी बेसेंट",
+    "कमला नेहरू"
+   ],
+   "answer": "C",
+   "points": [
+    "एनी बेसेंट 1917 के कलकत्ता अधिवेशन में कांग्रेस की पहली महिला अध्यक्ष बनीं।",
+    "उन्होंने होमरूल आंदोलन भी चलाया था।",
+    "सरोजिनी नायडू पहली भारतीय महिला अध्यक्ष थीं।"
+   ],
+   "trick": "पहली महिला अध्यक्ष: बेसेंट।"
+  }
+ ]
+}

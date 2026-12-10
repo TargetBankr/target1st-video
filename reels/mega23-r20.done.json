@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 14 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 23",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Fill in the blank: 'She is married ___ a doctor.' || 'शी इज़ मैरिड अ डॉक्टर' में खाली जगह भरें",
+   "options": [
+    "with || विद",
+    "to || टू",
+    "by || बाय",
+    "from || फ्रॉम"
+   ],
+   "answer": "B",
+   "points": [
+    "The correct phrase is married to. || सही वाक्यांश है मैरिड टू।",
+    "Example: She is married to a teacher. || जैसे: शी इज़ मैरिड टू अ टीचर।",
+    "We never say married with. || हम कभी मैरिड विद नहीं बोलते।"
+   ],
+   "trick": "Married takes to. || मैरिड पर टू।"
+  },
+  {
+   "q": "Fill in the blank: 'He has been living here ___ 2010.' || 'ही हैज़ बीन लिविंग हियर दो हज़ार दस' में खाली जगह भरें",
+   "options": [
+    "by || बाय",
+    "for || फॉर",
+    "from || फ्रॉम",
+    "since || सिंस"
+   ],
+   "answer": "D",
+   "points": [
+    "Since is used with a fixed point of time like 2010. || सिंस किसी निश्चित समय बिंदु जैसे दो हज़ार दस के साथ आता है।",
+    "For is used with a period like for ten years. || फॉर अवधि के साथ आता है, जैसे फॉर टेन इयर्स।",
+    "Example: since Monday, for two days. || जैसे: सिंस मंडे, फॉर टू डेज़।"
+   ],
+   "trick": "Point of time takes since. || समय बिंदु पर सिंस।"
+  },
+  {
+   "q": "Fill in the blank: 'He is good ___ mathematics.' || 'ही इज़ गुड मैथमेटिक्स' में खाली जगह भरें",
+   "options": [
+    "at || एट",
+    "in || इन",
+    "on || ऑन",
+    "with || विद"
+   ],
+   "answer": "A",
+   "points": [
+    "The correct phrase is good at. || सही वाक्यांश है गुड एट।",
+    "Example: good at drawing, good at English. || जैसे: गुड एट ड्रॉइंग, गुड एट इंग्लिश।",
+    "We say good at a subject or skill. || किसी विषय या कौशल के लिए गुड एट बोलते हैं।"
+   ],
+   "trick": "Skill needs at. || कौशल पर एट।"
+  },
+  {
+   "q": "Fill in the blank: 'She plays ___ guitar very well.' || 'शी प्लेज़ द गिटार वेरी वेल' में खाली जगह भरें",
+   "options": [
+    "No article || नो आर्टिकल",
+    "A || अ",
+    "An || एन",
+    "The || द"
+   ],
+   "answer": "D",
+   "points": [
+    "We use the before musical instruments. || वाद्य यंत्रों से पहले द लगता है।",
+    "Example: plays the piano, plays the flute. || जैसे: प्लेज़ द पियानो, प्लेज़ द फ्लूट।",
+    "But we say plays cricket, with no article for games. || लेकिन खेलों के साथ कोई आर्टिकल नहीं लगता, जैसे प्लेज़ क्रिकेट।"
+   ],
+   "trick": "Instruments take the. || वाद्य यंत्र पर द।"
+  },
+  {
+   "q": "Fill in the blank: 'She is afraid ___ dogs.' || 'शी इज़ अफ्रेड डॉग्स' में खाली जगह भरें",
+   "options": [
+    "from || फ्रॉम",
+    "of || ऑफ",
+    "with || विद",
+    "at || एट"
+   ],
+   "answer": "B",
+   "points": [
+    "The correct phrase is afraid of. || सही वाक्यांश है अफ्रेड ऑफ।",
+    "Example: afraid of snakes, afraid of the dark. || जैसे: अफ्रेड ऑफ स्नेक्स, अफ्रेड ऑफ द डार्क।",
+    "Afraid is always followed by of. || अफ्रेड के बाद हमेशा ऑफ आता है।"
+   ],
+   "trick": "Afraid takes of. || अफ्रेड पर ऑफ।"
+  }
+ ]
+}
