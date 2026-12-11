@@ -1581,7 +1581,8 @@ async def tts_all(steps, meta, work, fake, provider):
         # language mode is part of the key only when set, so old caches stay valid with "off"; the default "auto"
         # re-voices clips once so the whole video gets the same accent treatment
         lk = "" if str(meta.get("gemini_lang", "hi-IN")).lower() == "off" else "|lang" + str(meta.get("gemini_lang", "hi-IN"))
-        key = hashlib.md5(f"gemini|{g_voice}|{g_style}{lk}|{s.get('prep_key') or s['say']}".encode()).hexdigest()
+        st = s.get("gstyle") or g_style   # block videos give every block its own voice mood (blocks.py)
+        key = hashlib.md5(f"gemini|{g_voice}|{st}{lk}|{s.get('prep_key') or s['say']}".encode()).hexdigest()
         return work / "audio" / f"{key}.wav"
 
     def g_edge_path(s):
@@ -1589,7 +1590,8 @@ async def tts_all(steps, meta, work, fake, provider):
 
     def g_prompt(lines):
         text = "\n\n".join(l.get("vsay") or l["say"] for l in lines)  # one paragraph per line: Gemini pauses between paragraphs
-        return f"{g_style}: {text}" if g_style else text
+        st = lines[0].get("gstyle") or g_style
+        return f"{st}: {text}" if st else text
 
     lang_off = {"v": False}
 
@@ -2073,6 +2075,9 @@ def main():
 
     data = json.loads(Path(a.json_file).read_text(encoding="utf-8"))
     meta = data["meta"]
+    if "blocks" in data:   # block video (any kind: topic, concept, update, strategy): see blocks.py + templates/README.md
+        import blocks
+        return blocks.build(sys.modules[__name__], data, a)
     if "scenes" in data:   # topic video (drawing animation + side facts): see topic.py
         import topic
         return topic.build(sys.modules[__name__], data, a)
