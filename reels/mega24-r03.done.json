@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 15 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 3",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 24",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "3/20"
+ },
+ "questions": [
+  {
+   "q": "'घोड़ा' का सही पर्यायवाची शब्द कौन-सा है?",
+   "options": [
+    "गिरि",
+    "तुरंग",
+    "अब्धि",
+    "वायु"
+   ],
+   "answer": "B",
+   "points": [
+    "तुरंग घोड़ा का प्रसिद्ध पर्यायवाची शब्द है।",
+    "गिरि पर्वत और अब्धि समुद्र का पर्याय है।",
+    "घोड़ा के अन्य पर्याय अश्व और घोटक हैं।"
+   ],
+   "trick": "तुरंग तेज़ दौड़ता है।"
+  },
+  {
+   "q": "'आशा' शब्द का सही विलोम क्या है?",
+   "options": [
+    "उम्मीद",
+    "निराशा",
+    "इच्छा",
+    "कामना"
+   ],
+   "answer": "B",
+   "points": [
+    "आशा का अर्थ उम्मीद और निराशा उम्मीद टूटना है।",
+    "उम्मीद आशा का समानार्थी शब्द है।",
+    "निराशा शब्द में निर- उपसर्ग जुड़ा है।"
+   ],
+   "trick": "आशा का उल्टा निराशा।"
+  },
+  {
+   "q": "'वन' या 'जंगल' का पर्यायवाची शब्द कौन-सा है?",
+   "options": [
+    "सरोवर",
+    "कानन",
+    "उदधि",
+    "सरिता"
+   ],
+   "answer": "B",
+   "points": [
+    "कानन जंगल का प्रचलित पर्यायवाची शब्द है।",
+    "सरोवर तालाब, सरिता नदी और उदधि समुद्र का पर्याय है।",
+    "जंगल को अरण्य और विपिन भी कहते हैं।"
+   ],
+   "trick": "कानन में घने पेड़ होते हैं।"
+  },
+  {
+   "q": "हरियाणा में सबसे अधिक (5 बार) मुख्यमंत्री पद की शपथ लेने वाले नेता कौन हैं?",
+   "options": [
+    "चौधरी बंसीलाल",
+    "चौधरी भजन लाल",
+    "ओम प्रकाश चौटाला",
+    "चौधरी देवीलाल"
+   ],
+   "answer": "C",
+   "points": [
+    "ओम प्रकाश चौटाला ने 5 अलग-अलग अवसरों पर CM पद की शपथ ली।",
+    "ये चौधरी देवीलाल के पुत्र हैं।",
+    "इनकी राजनीतिक पार्टी 'इंडियन नेशनल लोकदल' (INLD) है।"
+   ],
+   "trick": "5 बार शपथ लेने वाले = ओम प्रकाश चौटाला।"
+  },
+  {
+   "q": "मंत्रिपरिषद के सदस्यों का वेतन और भत्ता कौन निर्धारित करता है?",
+   "options": [
+    "राष्ट्रपति",
+    "वित्त आयोग",
+    "संसद",
+    "प्रधानमंत्री"
+   ],
+   "answer": "C",
+   "points": [
+    "मंत्रियों के वेतन और भत्ते संसद द्वारा कानून बनाकर तय किए जाते हैं।",
+    "संविधान के अनुच्छेद 75(6) में इसका उल्लेख है।",
+    "संसद समय-समय पर अधिनियम पारित करके इसमें बदलाव करती है।"
+   ],
+   "trick": "वेतन और भत्ते = संसद का अधिकार।"
+  }
+ ]
+}

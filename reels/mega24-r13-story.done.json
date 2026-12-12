@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "इस प्रश्न का जवाब आता है? आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 15 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 13",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 24",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "इस प्रश्न का जवाब आता है?",
+  "intro_small": "जवाब सोचिए, फिर मिलाइए",
+  "promo": true,
+  "reel_of": "13/20",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "उपराष्ट्रपति का सामान्य कार्यकाल पद ग्रहण की तिथि से कितने वर्ष का होता है?",
+   "options": [
+    "4 वर्ष",
+    "65 वर्ष की आयु तक",
+    "6 वर्ष",
+    "5 वर्ष"
+   ],
+   "answer": "D",
+   "points": [
+    "उपराष्ट्रपति का कार्यकाल पद ग्रहण की तारीख से 5 वर्ष होता है।",
+    "राज्यसभा सदस्यों का कार्यकाल 6 वर्ष होता है पर सभापति (उपराष्ट्रपति) का 5 वर्ष।",
+    "उपराष्ट्रपति दोबारा इस पद पर निर्वाचित हो सकता है।"
+   ],
+   "trick": "उपराष्ट्रपति का कार्यकाल = पूरे 5 वर्ष।"
+  }
+ ]
+}

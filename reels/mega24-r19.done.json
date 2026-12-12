@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 15 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 24",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "'Grateful' शब्द का सही हिंदी अर्थ क्या है?",
+   "options": [
+    "कृतघ्न",
+    "कृतज्ञ या आभारी",
+    "अहंकारी",
+    "उदासीन"
+   ],
+   "answer": "B",
+   "points": [
+    "Grateful का अर्थ उपकार मानने वाला या आभारी होता है।",
+    "मदद करने वाले के प्रति धन्यवाद का भाव ग्रेटफुल है।",
+    "कृतघ्न इसका विपरीत अर्थ देता है।"
+   ],
+   "trick": "Grateful इंसान हर मदद के लिए आभारी रहता है।"
+  },
+  {
+   "q": "'Eloquent' शब्द का सही अर्थ क्या है?",
+   "options": [
+    "हकलाने वाला",
+    "वाक्पटु या प्रभावशाली वक्ता",
+    "मौन रहने वाला",
+    "अस्पष्ट बोलने वाला"
+   ],
+   "answer": "B",
+   "points": [
+    "Eloquent का अर्थ प्रभावशाली और सुंदर ढंग से बोलने वाला है।",
+    "अच्छे भाषण देने वाले व्यक्ति के लिए यह शब्द आता है।",
+    "अस्पष्ट या मौन इसके विपरीत अर्थ देते हैं।"
+   ],
+   "trick": "Eloquent वक्ता अपनी बातों से सबका मन जीत लेता है।"
+  },
+  {
+   "q": "'Notorious' का सही अर्थ क्या है?",
+   "options": [
+    "प्रसिद्ध",
+    "सम्मानित",
+    "लोकप्रिय",
+    "कुख्यात या बदनाम"
+   ],
+   "answer": "D",
+   "points": [
+    "Notorious का अर्थ बुरे कामों के कारण प्रसिद्ध या बदनाम है।",
+    "अपराधी या बुरे कृत्य के लिए यह शब्द आता है।",
+    "सम्मानित और लोकप्रिय इसके विपरीत अर्थ देते हैं।"
+   ],
+   "trick": "Notorious नाम बुरे काम से जुड़ता है, यानी कुख्यात।"
+  },
+  {
+   "q": "'Imitate' शब्द का सही हिंदी अर्थ क्या है?",
+   "options": [
+    "नष्ट करना",
+    "विरोध करना",
+    "छिपाना",
+    "नकल करना या अनुकरण करना"
+   ],
+   "answer": "D",
+   "points": [
+    "Imitate का अर्थ किसी की नकल या अनुकरण करना है।",
+    "सीखते समय बड़ों या आदर्शों का अनुकरण किया जाता है।",
+    "यह क्रिया बताने वाला शब्द है।"
+   ],
+   "trick": "Imitate करने का अर्थ किसी की नकल करना है।"
+  },
+  {
+   "q": "'Judicious' का सही अर्थ क्या है?",
+   "options": [
+    "अविवेकी",
+    "लापरवाह",
+    "विवेकपूर्ण या समझदार",
+    "मूर्खतापूर्ण"
+   ],
+   "answer": "C",
+   "points": [
+    "Judicious का अर्थ सोच-समझकर और सही निर्णय लेने वाला है।",
+    "बुद्धिमानी भरे फैसले के लिए यह शब्द आता है।",
+    "अविवेकी और लापरवाह इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Judicious फैसला हमेशा विवेक और समझ से होता है।"
+  }
+ ]
+}

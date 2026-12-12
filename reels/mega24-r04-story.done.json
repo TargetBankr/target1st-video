@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "क्या आपको सही जवाब पता है? आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 15 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 4",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 24",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "क्या आपको सही जवाब पता है?",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "4/20",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "हरियाणा में 1991 में तीसरे राष्ट्रपति शासन के दौरान हरियाणा के राज्यपाल कौन थे?",
+   "options": [
+    "एच. एस. बराड़",
+    "महावीर प्रसाद",
+    "बाबू परमानंद",
+    "धनिक लाल मंडल"
+   ],
+   "answer": "D",
+   "points": [
+    "हरियाणा में तीसरा राष्ट्रपति शासन 6 अप्रैल 1991 से 23 जुलाई 1991 तक रहा।",
+    "उस समय धनिक लाल मंडल हरियाणा के राज्यपाल थे।",
+    "इसके बाद चुनाव हुए और भजन लाल हरियाणा के मुख्यमंत्री बने।"
+   ],
+   "trick": "तीसरा शासन स्क्रीन पर || धनिक लाल मंडल के समय"
+  }
+ ]
+}

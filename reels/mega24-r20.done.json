@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 15 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 24",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "'Fertile' का सही विलोम शब्द कौन-सा है?",
+   "options": [
+    "उपजाऊ",
+    "उर्वर",
+    "बंजर या अनुपजाऊ",
+    "फलदायी"
+   ],
+   "answer": "C",
+   "points": [
+    "Fertile का अर्थ उपजाऊ है, जिसका विलोम बंजर है।",
+    "उपजाऊ और उर्वर समान अर्थ वाले शब्द हैं।",
+    "बंजर ज़मीन में फसल आसानी से नहीं उगती।"
+   ],
+   "trick": "Fertile मिट्टी फसल उगाती है; उल्टा होगा बंजर।"
+  },
+  {
+   "q": "'Hinder' का पर्यायवाची शब्द कौन-सा है?",
+   "options": [
+    "बाधा डालना या रोकना",
+    "बढ़ावा देना",
+    "सहायता करना",
+    "सहयोग करना"
+   ],
+   "answer": "A",
+   "points": [
+    "Hinder का अर्थ काम में रुकावट या बाधा डालना होता है।",
+    "प्रगति धीमी करने वाली चीज़ हिंडर करती है।",
+    "सहायता और सहयोग इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Hinder करने का अर्थ रास्ते में बाधा डालना है।"
+  },
+  {
+   "q": "'Lethargic' का सही विलोम शब्द क्या है?",
+   "options": [
+    "सुस्त",
+    "ऊर्जावान या फुर्तीला",
+    "आलसी",
+    "निष्क्रिय"
+   ],
+   "answer": "B",
+   "points": [
+    "Lethargic का अर्थ सुस्त है, विलोम ऊर्जावान है।",
+    "सुस्त और आलसी इसके समान अर्थ वाले शब्द हैं।",
+    "फुर्तीला व्यक्ति पूरे जोश से काम करता है।"
+   ],
+   "trick": "Lethargic यानी सुस्त; उल्टा होगा फुर्तीला।"
+  },
+  {
+   "q": "'Keen' शब्द का सही हिंदी अर्थ क्या है?",
+   "options": [
+    "निराश",
+    "उदासीन",
+    "उत्सुक या तीव्र इच्छा वाला",
+    "आलसी"
+   ],
+   "answer": "C",
+   "points": [
+    "Keen का अर्थ किसी चीज़ में गहरी रुचि या उत्सुकता है।",
+    "सीखने की तीव्र इच्छा रखने वाला कीन होता है।",
+    "उदासीन और निराश इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Keen विद्यार्थी नई चीज़ सीखने को उत्सुक रहता है।"
+  },
+  {
+   "q": "'Mandatory' शब्द का सही अर्थ क्या है?",
+   "options": [
+    "अनिवार्य या ज़रूरी",
+    "वैकल्पिक",
+    "अनावश्यक",
+    "ऐच्छिक"
+   ],
+   "answer": "A",
+   "points": [
+    "Mandatory का अर्थ नियम के अनुसार अनिवार्य या आवश्यक है।",
+    "जिसका पालन करना ज़रूरी हो वह मैंडेटरी होता है।",
+    "वैकल्पिक और ऐच्छिक इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Mandatory नियम मानना अनिवार्य होता है, विकल्प नहीं।"
+  }
+ ]
+}
