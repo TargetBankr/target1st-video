@@ -2037,6 +2037,15 @@ def sync_report(mp4, planned, timeline, meta):
         except ValueError:
             pass
     a, v = dur.get("audio", 0.0), dur.get("video", 0.0)
+    if v <= 0:   # some ffmpeg builds give no stream duration after a copy-concat: count the frames instead
+        try:
+            fr = run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries",
+                      "stream=nb_read_packets,r_frame_rate", "-of", "csv=p=0", str(mp4)]).split()[0]
+            rate, _, n = fr.partition(",")
+            num, _, den = rate.partition("/")
+            v = int(n) / (float(num) / float(den or 1))
+        except Exception:
+            print(f"  (could not measure the picture length; ffprobe said: {info.strip()[:200]!r})", flush=True)
     print(f"SYNC CHECK: planned {planned:.2f}s | voice {a:.2f}s | picture {v:.2f}s | difference {abs(a - v) * 1000:.0f} ms",
           flush=True)
     rates = sorted(w / max(0.1, d) for _, d, _, w, fb in timeline if w >= 15 and not fb)
