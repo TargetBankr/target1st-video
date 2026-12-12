@@ -1,281 +1,247 @@
 {
   "meta": {
-    "title": "फरवरी पेपर से पहले HSSC Group D में नंबर कैसे बढ़ाएँ",
+    "title": "AHC RO/ARO Stage 2 & 3 Strategy",
     "template": "strategy",
     "tts": "gemini",
     "gemini_voice": "Kore",
-    "intro": "फरवरी में HSSC Group D का पेपर है और मॉक टेस्ट में नंबर अटक गए हैं? बचे हुए समय में स्कोर बढ़ाने की पक्की रणनीति समझिए।"
+    "intro": "Allahabad High Court RO ARO Stage two aur Stage three ki complete strategy, jisse final merit banti hai. Chaliye shuru karte hain."
   },
   "blocks": [
     {
       "type": "hook",
-      "text": "फरवरी में पेपर है और स्कोर **60-65** पर अटका है?",
-      "sub": "अब सही रणनीति ही गेम बदलेगी",
-      "emoji": "⏳",
-      "say": "फरवरी में पेपर है और मॉक टेस्ट में स्कोर साठ से पैंसठ पर अटका है? अब सही रणनीति ही आपका गेम बदलेगी।"
+      "text": "Final Merit sirf **200 Marks** se banti hai! || Final Merit sirf do sau marks se banti hai!",
+      "sub": "Stage 2 (150) + Stage 3 (50)",
+      "emoji": "🎯",
+      "say": "Kya aapko pata hai ki Allahabad High Court RO ARO mein final selection sirf Stage two aur Stage three ke do sau marks se hota hai?"
     },
     {
       "type": "story",
-      "title": "छात्र की उलझन",
+      "title": "Asli Game Changer",
       "lines": [
         {
-          "who": "अमित",
-          "text": "सर, पेपर फरवरी में है और मेरे नंबर 62 से आगे नहीं बढ़ रहे।"
+          "who": "Aspirant",
+          "text": "Prelims clear ho jayega, par Mains aur Typing ka darr hai. || Prelims clear ho jayega, par Mains aur Typing ka darr hai."
         },
         {
-          "who": "सर",
-          "text": "घबराओ मत। अब नई चीज़ें छोड़कर सिर्फ़ हाई-स्कोरिंग टॉपिक्स और ग़लतियों पर काम करो।"
-        },
-        {
-          "who": "अमित",
-          "text": "क्या फरवरी तक 75 पार जाना संभव है?"
-        },
-        {
-          "who": "सर",
-          "text": "बिल्कुल, अगर बचे हुए हफ़्तों का हर दिन सही से इस्तेमाल हो।"
+          "who": "Mentor",
+          "text": "Prelims sirf qualifying hai! Final merit 150 + 50 marks se banegi. || Prelims sirf qualifying hai! Final merit ek sau pachaas plus pachaas marks se banegi."
         }
       ]
     },
     {
       "type": "level",
-      "name": "फरवरी तक का रोडमैप"
+      "name": "Exam Structure"
     },
     {
-      "type": "timeline",
-      "title": "फरवरी परीक्षा से पहले चरणबद्ध प्लान",
-      "events": [
-        { "year": "चरण 1", "text": "दिसंबर: कमज़ोर टॉपिक सुधारें और नोट्स समेटें" },
-        { "year": "चरण 2", "text": "जनवरी पहला पखवाड़ा: पूरा सिलेबस रिवीज़न + PYQ" },
-        { "year": "चरण 3", "text": "जनवरी अंतिम पखवाड़ा: हर दूसरे दिन फुल मॉक टेस्ट" },
-        { "year": "चरण 4", "text": "फरवरी पेपर से पहले: सिर्फ़ ग़लती कॉपी और शांत दिमाग" }
+      "type": "table",
+      "title": "Merit Deciding Stages (200 Marks)",
+      "cols": ["Stage", "Mode & Time", "Marks"],
+      "rows": [
+        {
+          "cells": ["Stage-II Mains", "Pen-Paper (2 Hrs)", "150 (Min 50)"],
+          "say": "Stage two Mains pen and paper mode mein do ghante ka hota hai, total ek sau pachaas marks aur minimum qualifying pachaas marks."
+        },
+        {
+          "cells": ["Stage-III Typing", "Computer (20 Min)", "50 (Min 25)"],
+          "say": "Stage three Computer Knowledge Test bees minute ka hota hai, total pachaas marks aur minimum qualifying pachees marks."
+        }
+      ],
+      "highlight": 0,
+      "note": "Source: AHC RO/ARO Official Notification 2026"
+    },
+    {
+      "type": "mcq",
+      "q": "Stage-II Mains mein qualify karne ke liye minimum kitne marks chahiye? || Stage two Mains mein qualify karne ke liye minimum kitne marks chahiye?",
+      "options": ["35 Marks", "50 Marks", "60 Marks", "75 Marks"],
+      "answer": "B",
+      "why": "150 mein se minimum **50 Marks** laana zaroori hai. || Ek sau pachaas mein se minimum pachaas marks laana zaroori hai."
+    },
+    {
+      "type": "level",
+      "name": "Stage-II Mains Strategy"
+    },
+    {
+      "type": "table",
+      "title": "Stage-II: 4 Sections Breakdown",
+      "cols": ["Section", "Topic", "Marks"],
+      "rows": [
+        {
+          "cells": ["Section A", "English Essay (~200 words)", "30 Marks"],
+          "say": "Section A mein lagbhag do sau shabdon ka English Essay likhna hota hai, tees marks ka."
+        },
+        {
+          "cells": ["Section B", "English Precis Writing", "30 Marks"],
+          "say": "Section B mein English Precis Writing hoti hai, yeh bhi tees marks ki."
+        },
+        {
+          "cells": ["Section C", "Translation (Eng-Hin & Hin-Eng)", "25 + 25 Marks"],
+          "say": "Section C mein do translation hote hain, English se Hindi aur Hindi se English, pachees plus pachees marks."
+        },
+        {
+          "cells": ["Section D", "English Comprehension", "40 Marks"],
+          "say": "Section D mein English Comprehension hota hai, sabse zyada chaalis marks ka."
+        }
+      ],
+      "highlight": 3,
+      "note": "Total 150 Marks in 120 Minutes"
+    },
+    {
+      "type": "points",
+      "title": "Section A & B: Essay aur Precis",
+      "icons": ["✍️", "📏", "✂️", "🏛️"],
+      "points": [
+        "**Essay** limit: sirf ~200 words || Essay ki word limit lagbhag do sau words hoti hai, isliye har line to the point likhein.",
+        "Constitutional aur Legal topics par focus || Constitutional, social aur legal topics par khaas focus karein.",
+        "**Precis** mein passage ka one-third likhein || Precis writing mein original passage ka lagbhag ek tihai hissa apne shabdon mein likhein.",
+        "Precis ko ek crisp **Title** zaroor dein || Precis ko ek chhota aur sateek title dena bilkul na bhoolein."
       ]
     },
     {
       "type": "points",
-      "title": "कहाँ से तेज़ी से बढ़ेंगे नंबर",
-      "icons": ["🏛️", "🧠", "📐", "📝"],
+      "title": "Section C & D: Translation & Comprehension",
+      "icons": ["🔄", "📖", "⚖️", "⏱️"],
       "points": [
-        "**हरियाणा GK**: लगभग 25% हिस्सा || हरियाणा सामान्य ज्ञान से लगभग पच्चीस प्रतिशत सवाल पूछे जाते हैं।",
-        "**सामान्य ज्ञान व विज्ञान**: मज़बूत आधार || सामान्य ज्ञान और सामान्य विज्ञान मिलकर बड़ा हिस्सा बनाते हैं।",
-        "**गणित व रीज़निंग**: पूरे अंक संभव || गणित और रीज़निंग में अभ्यास से पूरे अंक लाए जा सकते हैं।",
-        "**हिंदी व अंग्रेज़ी**: कम समय में ज़्यादा स्कोर || हिंदी और अंग्रेज़ी कम समय में अच्छे और पक्के अंक दिलाते हैं।"
+        "**Translation** (50 Marks): Legal aur Admin terms || Translation poore pachaas marks ka hai, iske liye legal aur administrative glossary yaad karein.",
+        "Tense aur Active-Passive structure sahi rakhein || Translation karte waqt tense aur sentence structure par poora dhyan dein.",
+        "**Comprehension** (40 Marks): Sabse bada section || Comprehension chaalis marks ka sabse bada section hai, ismein answers direct aur clear likhein.",
+        "Pehle questions padhein, phir passage || Passage padhne se pehle questions padh lein taaki time bache."
       ]
     },
     {
       "type": "mnemonic",
-      "title": "फरवरी मिशन का सूत्र",
-      "trick": "H M R G",
+      "title": "Mains Paper Time Split (120 Min)",
+      "trick": "E P T C = 25-25-35-35",
       "parts": [
-        { "key": "H", "text": "Haryana GK रोज़" },
-        { "key": "M", "text": "Mock Test + विश्लेषण" },
-        { "key": "R", "text": "Revision पुराने नोट्स" },
-        { "key": "G", "text": "Galti की अलग कॉपी" }
+        { "key": "E (25m)", "text": "Essay (30 Marks)" },
+        { "key": "P (25m)", "text": "Precis (30 Marks)" },
+        { "key": "T (35m)", "text": "Translation (50 Marks)" },
+        { "key": "C (35m)", "text": "Comprehension (40 Marks)" }
       ]
     },
     {
-      "type": "poll",
-      "q": "फरवरी के पेपर के लिए आपका सबसे कमज़ोर हिस्सा कौन सा है?",
-      "a": "हरियाणा GK / सामान्य विज्ञान",
-      "b": "गणित / रीज़निंग / भाषा"
-    },
-    {
-      "type": "level",
-      "name": "विषयवार सटीक रणनीति"
-    },
-    {
-      "type": "points",
-      "title": "हरियाणा GK और सामान्य विज्ञान",
-      "icons": ["🗺️", "📜", "🔬", "🧪"],
-      "points": [
-        "हरियाणा के ज़िले, नदियाँ, नहरें और मेले पक्के करें || हरियाणा के ज़िले, नदियाँ, नहरें और मेले अच्छी तरह पक्के करें।",
-        "पिछले वर्षों के HSSC प्रश्न बार-बार लगाएँ || पिछले वर्षों के एचएसएससी प्रश्न बार-बार हल करें।",
-        "विज्ञान में NCERT कक्षा 6 से 10 तक का सार पढ़ें || विज्ञान में एनसीईआरटी कक्षा छह से दस तक का सार पढ़ें।",
-        "रोज़मर्रा के विज्ञान, रोग और विटामिन पर ध्यान दें"
-      ]
-    },
-    {
-      "type": "points",
-      "title": "गणित, रीज़निंग और भाषा",
-      "icons": ["➗", "🧩", "🔤", "📖"],
-      "points": [
-        "गणित में प्रतिशत, अनुपात, औसत और लाभ-हानि पक्के करें",
-        "रीज़निंग में कोडिंग, शृंखला और दिशा पर रोज़ अभ्यास करें",
-        "हिंदी में संधि, समास, मुहावरे और शुद्ध वर्तनी दोहराएँ",
-        "अंग्रेज़ी में Tense, Preposition और Synonyms देखें || अंग्रेज़ी में टेंस, प्रेपोज़िशन और समानार्थी शब्द ज़रूर देखें।"
-      ]
-    },
-    {
-      "type": "mcq",
-      "q": "फरवरी परीक्षा से पहले कम समय में सबसे तेज़ स्कोर किस सेक्शन से बढ़ता है?",
-      "options": [
-        "कठिन पहेलियाँ हल करने से",
-        "हरियाणा GK और भाषा के रिवीज़न से",
-        "नई-नई किताबें खरीदने से",
-        "सिर्फ़ करंट अफेयर्स पढ़ने से"
-      ],
-      "answer": "B",
-      "why": "**हरियाणा GK और भाषा** के सवाल सीधे और कम समय लेने वाले होते हैं"
-    },
-    {
-      "type": "level",
-      "name": "मॉक टेस्ट और डेली रूटीन"
-    },
-    {
-      "type": "flow",
-      "title": "मॉक टेस्ट विश्लेषण का तरीका",
-      "steps": [
-        "मॉक दें",
-        "ग़लत सवाल छाँटें",
-        "कारण लिखें",
-        "48 घंटे में दोहराएँ"
-      ],
-      "say": "मॉक टेस्ट देने के बाद ग़लत सवाल छाँटें, ग़लती का कारण लिखें, और अड़तालीस घंटे में उन्हें दोबारा दोहराएँ।"
-    },
-    {
-      "type": "checklist",
-      "title": "फरवरी तक रोज़ की ज़रूरी आदतें",
-      "items": [
-        "सुबह 45 मिनट हरियाणा GK रिवीज़न || सुबह पैंतालीस मिनट हरियाणा जीके का रिवीज़न करें।",
-        "गणित और रीज़निंग के 30 सवाल रोज़ || गणित और रीज़निंग के तीस सवाल रोज़ हल करें।",
-        "हिंदी और अंग्रेज़ी व्याकरण के 20-20 प्रश्न || हिंदी और अंग्रेज़ी व्याकरण के बीस-बीस प्रश्न लगाएँ।",
-        "सोने से पहले ग़लतियों की कॉपी 15 मिनट पढ़ें || सोने से पहले ग़लतियों की कॉपी पंद्रह मिनट ज़रूर पढ़ें।"
-      ]
-    },
-    {
-      "type": "pause",
-      "q": "क्या आपने फरवरी के पेपर के लिए अपनी ग़लतियों की अलग कॉपी बनाई है?",
-      "reveal": "सिर्फ़ टेस्ट देना नहीं, **विश्लेषण** और ग़लती कॉपी ही असली नंबर बढ़ाती है।",
-      "reveal_say": "सिर्फ़ टेस्ट देना काफी नहीं है, उसका सही विश्लेषण और ग़लती कॉपी ही असली नंबर बढ़ाती है।",
-      "secs": 3
-    },
-    {
-      "type": "level",
-      "name": "सामान्य ग़लतियाँ और जाल"
+      "type": "blank",
+      "text": "Stage-II Mains mein sabse zyada ___ marks ka English Comprehension hota hai. || Stage two Mains mein sabse zyada dash marks ka English Comprehension hota hai.",
+      "answer": "40",
+      "why": "Comprehension **40 Marks** ka hota hai! || Comprehension chaalis marks ka hota hai!"
     },
     {
       "type": "compare",
       "mode": "myth",
-      "title": "गलतफ़हमी बनाम सच्चाई",
+      "title": "Stage-II Mains: Myth vs Reality",
       "left": {
-        "head": "गलतफ़हमी",
+        "head": "Myth (Galatfahmi)",
         "items": [
-          "जनवरी में नई किताब शुरू करना",
-          "सिर्फ़ कठिन सवाल लगाना",
-          "मॉक का स्कोर देखकर बंद कर देना"
+          "Lamba Essay likhne se zyada marks || Lamba essay likhne se zyada marks milte hain",
+          "Sirf Grammar rules ratna kaafi hai || Sirf grammar rules ratna kaafi hai"
         ]
       },
       "right": {
-        "head": "सच्चाई",
+        "head": "Reality (Sach)",
         "items": [
-          "पुराने नोट्स **बार-बार** पढ़ना",
-          "आसान सवाल **100%** सही करना",
-          "हर ग़लत सवाल की जड़ समझना"
+          "**200 words** mein clarity aur structure || Do sau words mein clarity aur structure dekha jata hai",
+          "Daily **written practice** aur legal vocab || Daily written practice aur legal vocabulary zaroori hai"
         ]
       }
     },
     {
+      "type": "level",
+      "name": "Stage-III Typing Strategy"
+    },
+    {
+      "type": "count",
+      "value": "500",
+      "label": "Words in 20 Minutes (English)",
+      "say": "Stage three mein aapko bees minute mein lagbhag paanch sau shabdon ka English passage type karna hota hai."
+    },
+    {
+      "type": "points",
+      "title": "Stage-III: Rules jo Merit Badalte Hain",
+      "icons": ["⌨️", "🎯", "⚠️", "🏆"],
+      "points": [
+        "Minimum speed **25 WPM** zaroori hai || Minimum speed pachees words per minute hona zaroori hai.",
+        "**0.1 mark** kat-ta hai har ek galti par || Har ek galti par point one mark kat-ta hai, isliye accuracy sabse zaroori hai.",
+        "Qualifying 25 hai, par target **42+ Marks** rakhein || Qualifying marks pachees hain, par merit mein aane ke liye bayaalis plus marks ka target rakhein.",
+        "Punctuation, Capital letters aur Spacing check karein || Punctuation, capital letters aur spacing ki galtiyon se bachein."
+      ]
+    },
+    {
       "type": "trap",
-      "title": "सबसे बड़ा जाल",
-      "wrong": "कठिन सवालों के पीछे आसान सवाल गलत कर देना",
-      "right": "पहले **आसान और मध्यम** सवाल शत-प्रतिशत पक्के करें"
+      "title": "Typing Test ka Sabse Bada Trap",
+      "wrong": "25 WPM speed aate hi practice chhod dena || Pachees words per minute speed aate hi practice chhod dena",
+      "right": "Typing ke **50 Marks** final merit mein judte hain! || Typing ke pachaas marks final merit mein judte hain!"
     },
     {
       "type": "spot",
-      "wrong": "फरवरी पेपर से पहले रोज़ दस नई किताबें पढ़नी चाहिए",
-      "wrong_word": "किताबें",
-      "right": "रिवीज़न",
-      "why": "सीमित सामग्री का बार-बार **रिवीज़न** ज़्यादा अंक दिलाता है"
-    },
-    {
-      "type": "blank",
-      "text": "मॉक टेस्ट के ग़लत सवालों को ___ घंटे के भीतर दोहराना चाहिए",
-      "answer": "48",
-      "why": "अड़तालीस घंटे में दोहराने से वह जानकारी लंबे समय तक याद रहती है"
+      "wrong": "Stage-III Computer Knowledge Test sirf qualifying nature ka hota hai. || Stage three Computer Knowledge Test sirf qualifying nature ka hota hai.",
+      "wrong_word": "sirf qualifying",
+      "right": "merit mein judta || merit mein judta hai",
+      "why": "Stage 2 (150) + Stage 3 (50) = 200 se merit banti hai! || Stage two aur Stage three ke marks jodkar final merit banti hai!"
     },
     {
       "type": "level",
-      "name": "फरवरी एग्ज़ाम हॉल रणनीति"
+      "name": "Daily Action Plan"
+    },
+    {
+      "type": "timeline",
+      "title": "Daily 4-Hour Combined Routine",
+      "events": [
+        { "year": "Hr 1", "text": "Essay + Precis Writing" },
+        { "year": "Hr 2", "text": "Translation + Legal Vocab" },
+        { "year": "Hr 3", "text": "Comprehension Practice" },
+        { "year": "Hr 4", "text": "2x 20-Min Typing Drills" }
+      ]
+    },
+    {
+      "type": "checklist",
+      "title": "Aaj Se Follow Karein",
+      "items": [
+        "Roz ek 200-word Essay aur ek Precis likhein || Roz ek do sau word ka essay aur ek precis likhein",
+        "Court aur Admin glossary ke 20 words yaad karein || Court aur administrative glossary ke bees words yaad karein",
+        "Subah-shaam 20-20 minute English typing karein || Subah shaam bees bees minute English typing karein",
+        "Hafte mein 1 baar 2-hour pen-paper mock dein || Hafte mein ek baar do ghante ka pen paper mock test dein"
+      ]
     },
     {
       "type": "compare",
       "mode": "dodont",
-      "title": "परीक्षा कक्ष में क्या करें",
+      "title": "Exam Day: Do's & Don'ts",
       "left": {
-        "head": "यह न करें",
+        "head": "Don'ts (Mat Karein)",
         "items": [
-          "एक सवाल पर 3 मिनट लगाना",
-          "अंत में OMR भरने की जल्दबाज़ी",
-          "बिना पूरा प्रश्न पढ़े विकल्प चुनना"
+          "Essay mein 200 words cross karna || Essay mein do sau words ki limit cross karna",
+          "Typing mein speed ke chakkar mein galtiyan || Typing mein speed ke chakkar mein zyada galtiyan karna"
         ]
       },
       "right": {
-        "head": "यह ज़रूर करें",
+        "head": "Do's (Zaroor Karein)",
         "items": [
-          "दो राउंड में पेपर हल करें",
-          "हर 20 सवाल पर OMR साथ भरें",
-          "समय का संतुलन बनाए रखें"
+          "Saaf handwriting aur proper paragraphs || Saaf handwriting aur proper paragraphs mein likhein",
+          "Typing mein **95%+ accuracy** maintain karein || Typing mein pichaanve percent se zyada accuracy rakhein"
         ]
       }
     },
     {
-      "type": "flow",
-      "title": "पेपर हल करने के 2 राउंड",
-      "steps": [
-        "राउंड 1: पक्के सवाल",
-        "राउंड 2: सोचने वाले सवाल",
-        "अंत में: OMR जाँच"
-      ],
-      "say": "पहले राउंड में वे सवाल करें जो पक्के आते हैं। दूसरे राउंड में सोचने वाले सवाल हल करें, और अंत में ओएमआर ज़रूर जाँचें।"
+      "type": "pause",
+      "q": "Aapki abhi English typing speed aur accuracy kitni aa rahi hai? || Aapki abhi English typing speed aur accuracy kitni aa rahi hai?",
+      "reveal": "Target: 35+ WPM with 96%+ Accuracy! || Target rakhein thirty five plus words per minute aur ninety six percent accuracy!",
+      "reveal_say": "Apna target thirty five plus words per minute aur ninety six percent accuracy rakhein taaki pachaas mein se bayaalis plus marks aayein.",
+      "secs": 3
     },
     {
-      "type": "odd",
-      "options": [
-        "पुराने नोट्स दोहराना",
-        "ग़लतियों की कॉपी बनाना",
-        "आसान सवाल पक्के करना",
-        "फरवरी पेपर से एक दिन पहले नई किताब पढ़ना"
-      ],
-      "answer": "D",
-      "why": "अंतिम दिन नई किताब पढ़ने से तनाव बढ़ता है और पुराना याद किया हुआ भी उलझता है"
-    },
-    {
-      "type": "mcq",
-      "q": "परीक्षा में किसी कठिन सवाल पर अटकने पर क्या करना चाहिए?",
-      "options": [
-        "उसे हल करके ही आगे बढ़ें",
-        "निशान लगाकर अगले आसान सवाल पर जाएँ",
-        "बिना सोचे कोई भी गोला भर दें",
-        "घबराकर बाकी पेपर छोड़ दें"
-      ],
-      "answer": "B",
-      "why": "समय बचाने के लिए कठिन सवाल पर निशान लगाकर पहले **आसान सवाल** पूरे करें"
-    },
-    {
-      "type": "rapid",
-      "secs": 3,
-      "items": [
-        { "q": "सबसे ज़रूरी रिवीज़न किसका?", "a": "हरियाणा GK और ग़लतियों का" },
-        { "q": "पेपर कितने राउंड में करें?", "a": "दो राउंड में" },
-        { "q": "OMR कब भरें?", "a": "हर बीस सवाल पर साथ-साथ" },
-        { "q": "जनवरी के अंत में क्या बढ़ाएँ?", "a": "फुल मॉक टेस्ट और विश्लेषण" }
-      ]
+      "type": "poll",
+      "q": "Aapko kis stage mein zyada mehnat karni hai? || Aapko kis stage mein zyada mehnat karni hai?",
+      "a": "Stage-II Mains (Writing)",
+      "b": "Stage-III Typing (50 Marks)"
     },
     {
       "type": "recap",
-      "title": "फरवरी परीक्षा के लिए 5 मंत्र",
+      "title": "Quick Recap",
       "items": [
-        "दिसंबर-जनवरी में सिलेबस समेटकर रिवीज़न पर ध्यान",
-        "हरियाणा GK, विज्ञान और भाषा पर मज़बूत पकड़",
-        "हर मॉक का पूरा विश्लेषण और ग़लती कॉपी",
-        "आसान सवालों में एक भी ग़लती नहीं",
-        "फरवरी एग्ज़ाम हॉल में दो राउंड की रणनीति"
+        "Merit = Stage 2 (150) + Stage 3 (50) || Final merit Stage two aur Stage three ke do sau marks se banti hai",
+        "Mains = Essay, Precis, Translation, Comprehension || Mains mein chaar sections hain: Essay, Precis, Translation aur Comprehension",
+        "Time Split = 25m + 25m + 35m + 35m || Time split rakhein pachees, pachees, paintees aur paintees minute",
+        "Typing = 500 words in 20 min (Target 42+) || Typing mein bees minute mein paanch sau words, target rakhein bayaalis plus marks"
       ]
-    },
-    {
-      "type": "cta",
-      "title": "फरवरी मिशन शुरू करें",
-      "text": "नियमित मॉक टेस्ट और क्विज़ के लिए जुड़ें",
-      "link": "https://prep.target1st.in"
     }
   ]
 }
