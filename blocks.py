@@ -47,16 +47,33 @@ TEMPLATES = {
     "update":   {"themes": ["news", "blueprint"], "tag": "Exam Update"},
     "strategy": {"themes": ["sunset", "paper", "mint"], "tag": "Strategy"},
 }
-# voice mood per block type (Gemini voices follow it; Sarvam / Edge ignore it). meta "styles" or a block's
-# "style" overrides. Values are short English instructions the Gemini voice understands.
-STYLES = {
-    "excited": "Say this in an energetic, excited, warm Hindi teacher voice",
-    "calm": "Say this clearly and warmly, like a patient teacher explaining slowly",
-    "fast": "Say this quickly and with high energy, like a rapid fire quiz host",
-    "suspense": "Say this in a low, curious, suspenseful voice",
-    "serious": "Say this confidently and seriously, like a news anchor",
-    "happy": "Say this cheerfully, smiling",
+# Voice mood per block type. NEVER send an English instruction in front of the Hindi text ("say this like a teacher:"):
+# Gemini reads it aloud and switches to an English accent. Two safer ways, both OFF by default, choose with meta
+# "voice_mood": "tags" (one short English tag like [cheerfully] before the line, the way Gemini 3.1 TTS documents it) or
+# "structured" (direction block above a "#### TRANSCRIPT" marker). Try them with Actions > "Extra · Voice mood test"
+# and listen before turning one on. The test also flags clips that came out too long (= instruction read aloud).
+MOODS = {   # name: (tag, style words, pace words)
+    "excited": ("cheerfully", "energetic, warm and excited", "brisk"),
+    "calm": ("warmly", "clear, warm and patient, like a good teacher", "steady"),
+    "fast": ("cheerfully", "high energy, like a rapid fire quiz host", "quick"),
+    "suspense": ("thoughtfully", "curious and slightly suspenseful", "measured"),
+    "serious": ("gently", "confident and serious, like a news anchor", "steady"),
+    "happy": ("cheerfully", "cheerful and smiling", "brisk"),
 }
+
+
+def mood_wrap(mood, mode):
+    """Returns a template with {t} for the spoken text, or None for plain text (no mood)."""
+    if mode not in ("tags", "structured") or mood not in MOODS:
+        return None
+    tag, style, pace = MOODS[mood]
+    if mode == "tags":
+        return f"[{tag}] {{t}}"
+    return ("Synthesize speech for the performance defined below. Everything above the TRANSCRIPT marker is direction only "
+            "and must never be spoken.\n\n### PERFORMANCE\nStyle: " + style + ". Pace: " + pace +
+            ". Accent: natural Indian Hindi.\n\n#### TRANSCRIPT\n{t}")
+
+
 BLOCK_STYLE = {"hook": "excited", "intro": "excited", "level": "excited", "rapid": "fast", "spot": "suspense",
                "trap": "suspense", "pause": "suspense", "blank": "suspense", "odd": "suspense", "count": "serious",
                "chart": "serious", "table": "serious", "outro": "happy", "poll": "happy", "cta": "happy"}
@@ -1549,18 +1566,14 @@ def build(bld, data, args):
         mode = "intro" if blk.kind == "intro" else "outro" if blk.kind == "outro" else "topic"
         state = {"mode": mode} if mode != "topic" else {"mode": "topic", "i": i}
         st_name = blk.b.get("style") or styles.get(blk.kind) or meta.get("style") or "calm"
-        gstyle = STYLES.get(st_name, st_name if " " in str(st_name) else STYLES["calm"])
-        # OFF by default: Gemini reads an English mood instruction aloud ("say this as a patient teacher") and
-        # switches to an English accent for that part. Turn on with meta "voice_styles": true only to experiment.
-        if meta.get("voice_styles", False) not in (True, "true", "yes", 1):
-            gstyle = None
+        wrap = mood_wrap(st_name, str(meta.get("voice_mood", "off")).lower())
         for k, ln in enumerate(blk.lines):
             if "silence" in ln:
                 steps.append({"state": state, "silence": ln["silence"], "blk": i, "k": k})
             else:
                 s = {"state": state, "say": ln["say"], "cap": ln["cap"], "keys": ln["keys"], "blk": i, "k": k}
-                if gstyle:
-                    s["gstyle"] = gstyle
+                if wrap:
+                    s["gwrap"] = wrap
                 steps.append(s)
         steps.append({"state": state, "silence": float(meta.get("block_gap", 0.7)), "blk": i, "k": None, "tail": True})
     pron = meta.get("pronounce") or {}

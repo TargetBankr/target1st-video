@@ -1,0 +1,61 @@
+name: "Extra · Voice mood test"
+
+# Hear Gemini voice moods before using them in a video. Voices 3 sample lines three ways:
+#   plain       no mood (what videos use today)
+#   tags        a short tag in front, like  [cheerfully] ...
+#   structured  a direction block above a "#### TRANSCRIPT" marker
+# Download the mp3s from "Artifacts" and listen: is the direction read aloud? does the accent stay Indian? is the mood audible?
+# The report flags clips that are much longer than plain (direction read aloud). Uses about 9 Gemini calls, about 4 minutes.
+# If one mode sounds clean, put  "voice_mood": "tags"  (or "structured")  in the JSON meta of a block video.
+
+on:
+  workflow_dispatch:
+    inputs:
+      modes:
+        description: "Modes to compare"
+        default: "plain,tags,structured"
+      moods:
+        description: "Moods (excited, calm, fast, suspense, serious, happy)"
+        default: "excited,calm,suspense"
+      voice:
+        description: "Gemini voice"
+        default: "Kore"
+      key_slot:
+        description: "Which API key"
+        type: choice
+        default: "1"
+        options: ["1", "2", "3", "4", "5"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -q ffmpeg
+      - run: pip install numpy
+      - name: Run the mood test
+        env:
+          MODES: ${{ inputs.modes }}
+          MOODS: ${{ inputs.moods }}
+          VOICE: ${{ inputs.voice }}
+          KEY_SLOT: ${{ inputs.key_slot }}
+          OUT_DIR: moodtest
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+        run: python tools/mood_test.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mood-test
+          path: moodtest/*
+          if-no-files-found: ignore

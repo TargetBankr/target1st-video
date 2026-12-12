@@ -1581,7 +1581,7 @@ async def tts_all(steps, meta, work, fake, provider):
         # language mode is part of the key only when set, so old caches stay valid with "off"; the default "auto"
         # re-voices clips once so the whole video gets the same accent treatment
         lk = "" if str(meta.get("gemini_lang", "hi-IN")).lower() == "off" else "|lang" + str(meta.get("gemini_lang", "hi-IN"))
-        st = s.get("gstyle") or g_style   # block videos give every block its own voice mood (blocks.py)
+        st = (s.get("gwrap") or "") + (g_style or "")   # block videos: optional voice mood wrapper (blocks.py)
         key = hashlib.md5(f"gemini|{g_voice}|{st}{lk}|{s.get('prep_key') or s['say']}".encode()).hexdigest()
         return work / "audio" / f"{key}.wav"
 
@@ -1590,8 +1590,9 @@ async def tts_all(steps, meta, work, fake, provider):
 
     def g_prompt(lines):
         text = "\n\n".join(l.get("vsay") or l["say"] for l in lines)  # one paragraph per line: Gemini pauses between paragraphs
-        st = lines[0].get("gstyle") or g_style
-        return f"{st}: {text}" if st else text
+        if lines[0].get("gwrap"):
+            return lines[0]["gwrap"].replace("{t}", text)
+        return f"{g_style}: {text}" if g_style else text
 
     lang_off = {"v": False}
 
