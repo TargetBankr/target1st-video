@@ -50,8 +50,9 @@ TEMPLATES = {
 # Voice mood per block type. NEVER send an English instruction in front of the Hindi text ("say this like a teacher:"):
 # Gemini reads it aloud and switches to an English accent. Two safer ways, both OFF by default, choose with meta
 # "voice_mood": "tags" (one short English tag like [cheerfully] before the line, the way Gemini 3.1 TTS documents it) or
-# "structured" (direction block above a "#### TRANSCRIPT" marker). Try them with Actions > "Extra · Voice mood test"
-# and listen before turning one on. The test also flags clips that came out too long (= instruction read aloud).
+# "structured" (direction block above a "#### TRANSCRIPT" marker, the default: it sounded right in the 12 Dec 2026 listening
+# test). Meta "voice_mood": "off" turns moods off. Re-test with Actions > "Extra · Voice mood test" after any change. The test also flags clips that came out too long (= instruction read aloud).
+DEFAULT_MOOD = "structured"   # chosen after listening to the Voice mood test (12 Dec 2026); "off" in meta turns moods off
 MOODS = {   # name: (tag, style words, pace words)
     "excited": ("cheerfully", "energetic, warm and excited", "brisk"),
     "calm": ("warmly", "clear, warm and patient, like a good teacher", "steady"),
@@ -1566,7 +1567,7 @@ def build(bld, data, args):
         mode = "intro" if blk.kind == "intro" else "outro" if blk.kind == "outro" else "topic"
         state = {"mode": mode} if mode != "topic" else {"mode": "topic", "i": i}
         st_name = blk.b.get("style") or styles.get(blk.kind) or meta.get("style") or "calm"
-        wrap = mood_wrap(st_name, str(meta.get("voice_mood", "off")).lower())
+        wrap = mood_wrap(st_name, str(meta.get("voice_mood", DEFAULT_MOOD)).lower())
         for k, ln in enumerate(blk.lines):
             if "silence" in ln:
                 steps.append({"state": state, "silence": ln["silence"], "blk": i, "k": k})

@@ -9,7 +9,7 @@ Checks run before any voice is made (unknown block, missing field, wrong answer 
 
 ## meta
 `title`, `template` (sketch | concept | update | strategy), `tts`, `images`, `intro`, `outro`, `themes` (list: paper, mint, chalk,
-blueprint, news, sunset), `voice_mood` (off | tags | structured, default off, test first with the Voice mood test workflow), `styles` (mood per block type), `captions` (false = off),
+blueprint, news, sunset), `voice_mood` (structured = default, tags, or off; a different mood per block type, see MOODS in blocks.py), `styles` (mood per block type), `captions` (false = off),
 `countdown` (default 5 s for mcq), `block_gap`, `music`, `sfx`, `render_workers`, `telegram`.
 
 ## Blocks

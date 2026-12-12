@@ -16,3 +16,4 @@ RULES
 - Put a short mnemonic (mnemonic block or sketch trick) for every list of 3+ items.
 - Use "level" blocks to split the video into 3-4 parts.
 - meta: title, template, tts "gemini", gemini_voice "Kore", images the folder name for T1, intro line.
+- Voice mood is automatic per block type. Never write directions, tags like [cheerfully] or stage notes inside "say" or on-screen text: the voice would read them aloud.

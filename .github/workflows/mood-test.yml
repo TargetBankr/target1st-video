@@ -6,7 +6,7 @@ name: "Extra · Voice mood test"
 #   structured  a direction block above a "#### TRANSCRIPT" marker
 # Download the mp3s from "Artifacts" and listen: is the direction read aloud? does the accent stay Indian? is the mood audible?
 # The report flags clips that are much longer than plain (direction read aloud). Uses about 9 Gemini calls, about 4 minutes.
-# If one mode sounds clean, put  "voice_mood": "tags"  (or "structured")  in the JSON meta of a block video.
+# Block videos use "structured" by default (meta "voice_mood": "tags" or "off" to change). Re-run this after changing voice, model or the wording in blocks.py.
 
 on:
   workflow_dispatch:
