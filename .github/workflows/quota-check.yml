@@ -1,0 +1,35 @@
+name: "Extra · Gemini quota check"
+
+# Actions > this workflow > Run workflow, then open the run: the table is on its summary page.
+# Reads only the quota memory saved by the video builds. Uses no Gemini quota and changes nothing.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quota:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore voice cache (holds the quota memory)
+        uses: actions/cache/restore@v4
+        with:
+          path: output/work/audio
+          key: voice-cache-${{ github.run_id }}
+          restore-keys: |
+            voice-cache-
+      - name: Show quota
+        env:
+          HAS_KEY_1: ${{ secrets.GEMINI_API_KEY != '' }}
+          HAS_KEY_2: ${{ secrets.GEMINI_API_KEY_2 != '' }}
+          HAS_KEY_3: ${{ secrets.GEMINI_API_KEY_3 != '' }}
+          HAS_KEY_4: ${{ secrets.GEMINI_API_KEY_4 != '' }}
+          HAS_KEY_5: ${{ secrets.GEMINI_API_KEY_5 != '' }}
+        run: python tools/quota_status.py
