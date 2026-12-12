@@ -12,7 +12,8 @@ RULES
 - Every on-screen line under 60 characters. Numbers are spoken in words in "say".
 - Never put 3 blocks of the same type in a row. Every 4-5 blocks include a viewer activity (mcq, rapid, blank, spot, odd, match, pause or poll).
 - Quiz answers spread over A-D, never mostly one letter. Wrong options must be believable.
-- Total length 8-9 minutes for T1/T2/T4 (about 22-30 blocks), 5-8 for T3.
+- LENGTH (videos keep coming out under 8 minutes, so this is a hard rule): T1/T2/T4 must run 9-10 minutes = 40-48 blocks and at least 1,400 spoken words in total. T3 runs 6-8 minutes = 25-30 blocks. Each teaching block carries a full spoken sentence per point (15-25 words), a sketch has 4-5 points, a callout has 3 spots, a rapid has 5 items, a recap has 5-6 items. Each level (part) has 2-3 teaching blocks, then 2 viewer activities. Count the blocks before you answer; if there are fewer than 40, add teaching blocks, practice blocks (mcq, rapid, blank, spot, odd, match), a trap and a recap until there are.
+- mnemonic block: "trick" is only the short letters or word (like EPCG, max 8 characters); each part has key (one letter) and a short text. The letters appear on screen while they are spoken.
 - Put a short mnemonic (mnemonic block or sketch trick) for every list of 3+ items.
 - Use "level" blocks to split the video into 3-4 parts.
 - meta: title, template, tts "gemini", gemini_voice "Kore", images the folder name for T1, intro line.

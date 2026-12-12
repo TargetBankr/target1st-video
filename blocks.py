@@ -50,8 +50,13 @@ TEMPLATES = {
 # Voice mood per block type. NEVER send an English instruction in front of the Hindi text ("say this like a teacher:"):
 # Gemini reads it aloud and switches to an English accent. Two safer ways, both OFF by default, choose with meta
 # "voice_mood": "tags" (one short English tag like [cheerfully] before the line, the way Gemini 3.1 TTS documents it) or
-# "structured" (direction block above a "#### TRANSCRIPT" marker, the default: it sounded right in the 12 Dec 2026 listening
+# "structured" (direction block above a "#### TEXT" marker, the default: it sounded right in the 12 Dec 2026 listening
 # test). Meta "voice_mood": "off" turns moods off. If a clip ever sounds like the instruction is read aloud, set "voice_mood": "off".
+# Soft clip edges: Gemini clips end abruptly, which made a "computer disconnecting" click at every cut. Trim with a lower threshold
+# (keeps quiet word endings), fade in 0.04 s, add 0.15 s of silence and fade the end out over 0.25 s (areverse trick, no duration needed).
+TRIM_SOFT = ("silenceremove=start_periods=1:start_threshold=-60dB,areverse,"
+             "silenceremove=start_periods=1:start_threshold=-60dB,areverse")
+FADES = ",afade=t=in:d=0.04,apad=pad_dur=0.15,areverse,afade=t=in:d=0.25,areverse"
 DEFAULT_MOOD = "structured"   # chosen (12 Dec 2026); "off" in meta turns moods off
 MOODS = {   # name: (tag, style words, pace words)
     "excited": ("cheerfully", "energetic, warm and excited", "brisk"),
@@ -70,9 +75,9 @@ def mood_wrap(mood, mode):
     tag, style, pace = MOODS[mood]
     if mode == "tags":
         return f"[{tag}] {{t}}"
-    return ("Synthesize speech for the performance defined below. Everything above the TRANSCRIPT marker is direction only "
-            "and must never be spoken.\n\n### PERFORMANCE\nStyle: " + style + ". Pace: " + pace +
-            ". Accent: natural Indian Hindi.\n\n#### TRANSCRIPT\n{t}")
+    return ("Synthesize speech for the performance defined below. Read aloud only the text under the TEXT marker. "
+            "Everything above it is direction only and must never be spoken.\n\n### PERFORMANCE\nStyle: " + style + ". Pace: " + pace +
+            ". Accent: natural Indian Hindi.\n\n#### TEXT\n{t}")
 
 
 BLOCK_STYLE = {"hook": "excited", "intro": "excited", "level": "excited", "rapid": "fast", "spot": "suspense",
@@ -559,8 +564,10 @@ class Mnemonic(Block):
         trick = split_pair(self.b.get("trick", ""))[0]
         end = self.t(self.ks[-1], 1.0) if self.ks else 0.6
         self.sfx.append((end, "ding", 0.4))
+        # the trick letters (e.g. EPCG) appear the moment they are first spoken and stay; the tiles explain each letter after
         return (f"<div class=mn>{el('div', 'btitle', '💡 ' + H.escape(split_pair(self.b.get('title', 'याद रखने की ट्रिक'))[0]), 0.05, 'slide-l')}"
-                f"<div class=mtiles>{''.join(tiles)}</div>{el('div', 'mtrick', rich(trick), end, 'glow')}</div>")
+                f"{el('div', 'mtrick', rich(trick), self.t(self.k0), 'pop')}"
+                f"<div class=mtiles>{''.join(tiles)}</div></div>")
 
 
 class Flip(Block):
@@ -1178,7 +1185,7 @@ tr.hi td{{background:var(--mk);color:#2b2000;font-weight:800}}
 .mkey{{width:200px;height:200px;border-radius:32px;background:var(--ac);color:#fff;font-size:110px;font-weight:800;display:flex;align-items:center;justify-content:center;
  box-shadow:0 12px 0 color-mix(in srgb,var(--ac) 55%,#000)}}
 .mtext{{font-size:46px;font-weight:700;text-align:center;line-height:1.3}}
-.mtrick{{align-self:center;font-size:56px;font-weight:800;background:var(--mk);color:#2b2000;padding:12px 44px;border-radius:24px;margin-bottom:10px}}
+.mtrick{{align-self:center;font-size:96px;letter-spacing:.12em;font-weight:800;background:var(--mk);color:#2b2000;padding:14px 64px;border-radius:24px;margin:6px 0 4px}}
 /* flip cards */
 .fcs{{flex:1;display:flex;gap:36px;justify-content:center;align-items:center;perspective:1600px}}
 .fc{{width:440px;height:440px}}
@@ -1583,6 +1590,12 @@ def build(bld, data, args):
             st["say"] = bld.spoken(st["say"].replace("**", ""), pron).replace(bld.SAY0, "").replace(bld.SAY1, "")
     meta.setdefault("gemini_batch", 1)   # one block per call keeps each block's voice mood
     print(f"Block video: {len(blocks)} blocks, {qcount} questions, template {tmpl}, tts={provider}", flush=True)
+    # rough length estimate before any voice credit is spent (Hindi ~2.5 words/s after the 1.15 speed-up)
+    est = (sum(len(st["say"].split()) / 2.5 + 0.3 for st in steps if "say" in st)
+           + sum(st["silence"] for st in steps if "silence" in st)) / 60
+    print(f"Estimated length: about {est:.1f} min", flush=True)
+    if tmpl != "update" and est < 7.5:
+        print(f"::warning::This video will be only about {est:.1f} min. Aim for 8+ min: more blocks, 4-5 points per sketch, longer spoken lines.", flush=True)
 
     # --- voice
     asyncio.run(bld.tts_all(steps, meta, work, args.fake_tts, provider))
@@ -1590,7 +1603,7 @@ def build(bld, data, args):
     speed = float(meta.get("gemini_speed", 1.15)) if gem else 1.0
     tempo = f",atempo={speed:.3f}" if speed != 1.0 else ""
     sq = float(meta.get("gemini_squeeze", 0.2)) if gem else 0
-    squeeze = f",silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-45dB:stop_silence={sq:.2f}" if sq > 0 else ""
+    squeeze = f",silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-50dB:stop_silence={sq:.2f}" if sq > 0 else ""
     pause = float(meta.get("pause", 0.3))
     for n, s in enumerate(steps):
         wav = work / "wav" / f"{n:04d}.wav"
@@ -1599,7 +1612,7 @@ def build(bld, data, args):
             s["pause"] = 0
         else:
             own = s.get("edge_fb")
-            bld.run(["ffmpeg", "-y", "-i", str(s["mp3"]), "-af", f"{bld.TRIM}{'' if own else squeeze}{'' if own else tempo},apad=pad_dur={pause:.3f}",
+            bld.run(["ffmpeg", "-y", "-i", str(s["mp3"]), "-af", f"{TRIM_SOFT}{'' if own else squeeze}{'' if own else tempo}{FADES},apad=pad_dur={pause:.3f}",
                      "-ar", str(SR), "-ac", "1", str(wav)])
             s["pause"] = pause
         s["wav"], s["dur"] = wav, bld.probe(wav)
