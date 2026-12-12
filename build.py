@@ -2031,7 +2031,8 @@ def sync_report(mp4, planned, timeline, meta):
     info = run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,duration", "-of", "csv=p=0", str(mp4)])
     dur = {}
     for ln in info.split():
-        kind, _, val = ln.partition(",")
+        parts = ln.split(",")   # some ffprobe versions add an empty trailing field: "video,38.56,"
+        kind, val = parts[0], (parts[1] if len(parts) > 1 else "")
         try:
             dur[kind] = float(val)
         except ValueError:
