@@ -1550,7 +1550,9 @@ def build(bld, data, args):
         state = {"mode": mode} if mode != "topic" else {"mode": "topic", "i": i}
         st_name = blk.b.get("style") or styles.get(blk.kind) or meta.get("style") or "calm"
         gstyle = STYLES.get(st_name, st_name if " " in str(st_name) else STYLES["calm"])
-        if meta.get("voice_styles", True) in (False, "false", "no"):
+        # OFF by default: Gemini reads an English mood instruction aloud ("say this as a patient teacher") and
+        # switches to an English accent for that part. Turn on with meta "voice_styles": true only to experiment.
+        if meta.get("voice_styles", False) not in (True, "true", "yes", 1):
             gstyle = None
         for k, ln in enumerate(blk.lines):
             if "silence" in ln:
