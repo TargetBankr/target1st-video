@@ -51,8 +51,8 @@ TEMPLATES = {
 # Gemini reads it aloud and switches to an English accent. Two safer ways, both OFF by default, choose with meta
 # "voice_mood": "tags" (one short English tag like [cheerfully] before the line, the way Gemini 3.1 TTS documents it) or
 # "structured" (direction block above a "#### TRANSCRIPT" marker, the default: it sounded right in the 12 Dec 2026 listening
-# test). Meta "voice_mood": "off" turns moods off. Re-test with Actions > "Extra · Voice mood test" after any change. The test also flags clips that came out too long (= instruction read aloud).
-DEFAULT_MOOD = "structured"   # chosen after listening to the Voice mood test (12 Dec 2026); "off" in meta turns moods off
+# test). Meta "voice_mood": "off" turns moods off. If a clip ever sounds like the instruction is read aloud, set "voice_mood": "off".
+DEFAULT_MOOD = "structured"   # chosen (12 Dec 2026); "off" in meta turns moods off
 MOODS = {   # name: (tag, style words, pace words)
     "excited": ("cheerfully", "energetic, warm and excited", "brisk"),
     "calm": ("warmly", "clear, warm and patient, like a good teacher", "steady"),
