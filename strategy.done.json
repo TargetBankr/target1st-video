@@ -1,247 +1,251 @@
 {
   "meta": {
-    "title": "AHC RO/ARO Stage 2 & 3 Strategy",
-    "template": "strategy",
+    "title": "Allahabad High Court ARO Exam 2026: बड़ी अपडेट!",
+    "template": "update",
     "tts": "gemini",
     "gemini_voice": "Kore",
-    "intro": "Allahabad High Court RO ARO Stage two aur Stage three ki complete strategy, jisse final merit banti hai. Chaliye shuru karte hain."
+    "intro": "इलाहाबाद हाईकोर्ट आरओ, एआरओ और कंप्यूटर असिस्टेंट भर्ती दो हज़ार छब्बीस की सबसे बड़ी अपडेट आ गई है। पूरी जानकारी इस वीडियो में।"
   },
   "blocks": [
     {
       "type": "hook",
-      "text": "Final Merit sirf **200 Marks** se banti hai! || Final Merit sirf do sau marks se banti hai!",
-      "sub": "Stage 2 (150) + Stage 3 (50)",
-      "emoji": "🎯",
-      "say": "Kya aapko pata hai ki Allahabad High Court RO ARO mein final selection sirf Stage two aur Stage three ke do sau marks se hota hai?"
+      "text": "Allahabad High Court **ARO Exam** की बड़ी अपडेट!",
+      "sub": "Stage-I CBT पूरा, अब आगे क्या?",
+      "emoji": "⚖️",
+      "say": "इलाहाबाद हाईकोर्ट एआरओ भर्ती दो हज़ार छब्बीस की ताज़ा अपडेट आ गई है। स्टेज वन परीक्षा हो चुकी है, अब आगे क्या होगा, आइए जानते हैं।"
     },
     {
-      "type": "story",
-      "title": "Asli Game Changer",
-      "lines": [
-        {
-          "who": "Aspirant",
-          "text": "Prelims clear ho jayega, par Mains aur Typing ka darr hai. || Prelims clear ho jayega, par Mains aur Typing ka darr hai."
-        },
-        {
-          "who": "Mentor",
-          "text": "Prelims sirf qualifying hai! Final merit 150 + 50 marks se banegi. || Prelims sirf qualifying hai! Final merit ek sau pachaas plus pachaas marks se banegi."
-        }
-      ]
+      "type": "count",
+      "value": "543",
+      "label": "कुल पद (Advt. 02/2026)",
+      "say": "विज्ञापन संख्या दो बटा दो हज़ार छब्बीस के तहत कुल पाँच सौ तैंतालीस पदों पर यह भर्ती हो रही है।"
     },
     {
       "type": "level",
-      "name": "Exam Structure"
+      "name": "ताज़ा स्थिति और पद"
     },
     {
       "type": "table",
-      "title": "Merit Deciding Stages (200 Marks)",
-      "cols": ["Stage", "Mode & Time", "Marks"],
+      "title": "पदों का विवरण (कुल 543 पद)",
+      "say": "इसमें सबसे ज़्यादा तीन सौ अस्सी पद असिस्टेंट रिव्यू ऑफिसर के हैं, एक सौ अड़तीस पद रिव्यू ऑफिसर और पच्चीस पद कंप्यूटर असिस्टेंट के हैं।",
+      "cols": [
+        "पद का नाम",
+        "कुल पद",
+        "पे लेवल"
+      ],
       "rows": [
         {
-          "cells": ["Stage-II Mains", "Pen-Paper (2 Hrs)", "150 (Min 50)"],
-          "say": "Stage two Mains pen and paper mode mein do ghante ka hota hai, total ek sau pachaas marks aur minimum qualifying pachaas marks."
+          "cells": [
+            "Assistant Review Officer (ARO)",
+            "380",
+            "Level-7"
+          ],
+          "say": "असिस्टेंट रिव्यू ऑफिसर के तीन सौ अस्सी पद हैं, पे लेवल सात।"
         },
-        {
-          "cells": ["Stage-III Typing", "Computer (20 Min)", "50 (Min 25)"],
-          "say": "Stage three Computer Knowledge Test bees minute ka hota hai, total pachaas marks aur minimum qualifying pachees marks."
-        }
+        [
+          "Review Officer (RO)",
+          "138",
+          "Level-8"
+        ],
+        [
+          "Computer Assistant (CA)",
+          "25",
+          "Level-4"
+        ]
       ],
       "highlight": 0,
-      "note": "Source: AHC RO/ARO Official Notification 2026"
+      "note": "स्रोत: इलाहाबाद हाईकोर्ट विज्ञापन संख्या 02/2026"
+    },
+    {
+      "type": "points",
+      "title": "परीक्षा मोड में बड़ा बदलाव",
+      "icons": [
+        "💻",
+        "🏢",
+        "📍"
+      ],
+      "points": [
+        "OMR की जगह **CBT मोड** में परीक्षा || पहले यह परीक्षा ऑफलाइन ओएमआर पर होनी थी, लेकिन सत्ताईस नवंबर के नोटिस से इसे ऑनलाइन सीबीटी मोड में बदल दिया गया।",
+        "परीक्षा एजेंसी: **TCS** || विज्ञापन में एनटीए का नाम था, लेकिन अब टाटा कंसल्टेंसी सर्विसेज यानी टीसीएस यह परीक्षा करा रही है।",
+        "उत्तर प्रदेश के **14 शहरों** में केंद्र || प्रारंभिक परीक्षा उत्तर प्रदेश के चौदह शहरों में अलग-अलग शिफ्टों में आयोजित की गई है।"
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "भर्ती की मुख्य तारीख़ें",
+      "events": [
+        {
+          "year": "01 जून 2026",
+          "text": "आवेदन शुरू (अंतिम तिथि 21 जून)"
+        },
+        {
+          "year": "27 नवंबर",
+          "text": "CBT नोटिस और सिटी स्लिप जारी"
+        },
+        {
+          "year": "04 दिसंबर",
+          "text": "Stage-I एडमिट कार्ड जारी"
+        },
+        {
+          "year": "8-10 दिसंबर",
+          "text": "Stage-I CBT परीक्षा संपन्न"
+        }
+      ]
     },
     {
       "type": "mcq",
-      "q": "Stage-II Mains mein qualify karne ke liye minimum kitne marks chahiye? || Stage two Mains mein qualify karne ke liye minimum kitne marks chahiye?",
-      "options": ["35 Marks", "50 Marks", "60 Marks", "75 Marks"],
-      "answer": "B",
-      "why": "150 mein se minimum **50 Marks** laana zaroori hai. || Ek sau pachaas mein se minimum pachaas marks laana zaroori hai."
+      "q": "Allahabad HC भर्ती 2026 में ARO के कितने पद हैं?",
+      "options": [
+        "138 पद",
+        "250 पद",
+        "380 पद",
+        "543 पद"
+      ],
+      "answer": "C",
+      "why": "कुल 543 पदों में से **380 पद** ARO के हैं"
     },
     {
       "type": "level",
-      "name": "Stage-II Mains Strategy"
+      "name": "आगे की प्रक्रिया और पैटर्न"
+    },
+    {
+      "type": "points",
+      "title": "Answer Key और Result अपडेट",
+      "icons": [
+        "🔑",
+        "📊",
+        "📋"
+      ],
+      "points": [
+        "**Provisional Answer Key** जल्द || आठ से दस दिसंबर की परीक्षा के बाद अब आधिकारिक वेबसाइट allahabadhighcourt.in पर प्रोविजनल आंसर की जारी होगी।",
+        "**Objection Window** खुलेगी || आंसर की जारी होने के साथ ही गलत प्रश्नों पर आपत्ति दर्ज करने के लिए ऑब्जेक्शन लिंक भी सक्रिय किया जाएगा।",
+        "कई शिफ्ट होने से **Normalization** || परीक्षा तीन दिन और कई शिफ्टों में हुई है, इसलिए फाइनल स्कोर तय करने में नॉर्मलाइज़ेशन लागू होगा।"
+      ]
     },
     {
       "type": "table",
-      "title": "Stage-II: 4 Sections Breakdown",
-      "cols": ["Section", "Topic", "Marks"],
-      "rows": [
-        {
-          "cells": ["Section A", "English Essay (~200 words)", "30 Marks"],
-          "say": "Section A mein lagbhag do sau shabdon ka English Essay likhna hota hai, tees marks ka."
-        },
-        {
-          "cells": ["Section B", "English Precis Writing", "30 Marks"],
-          "say": "Section B mein English Precis Writing hoti hai, yeh bhi tees marks ki."
-        },
-        {
-          "cells": ["Section C", "Translation (Eng-Hin & Hin-Eng)", "25 + 25 Marks"],
-          "say": "Section C mein do translation hote hain, English se Hindi aur Hindi se English, pachees plus pachees marks."
-        },
-        {
-          "cells": ["Section D", "English Comprehension", "40 Marks"],
-          "say": "Section D mein English Comprehension hota hai, sabse zyada chaalis marks ka."
-        }
+      "title": "तीन चरणों की चयन प्रक्रिया",
+      "say": "चयन तीन चरणों में होगा। पहला चरण स्क्रीनिंग है, जबकि फाइनल मेरिट दूसरे और तीसरे चरण के अंकों से बनेगी।",
+      "cols": [
+        "चरण",
+        "परीक्षा का स्वरूप",
+        "कुल अंक"
       ],
-      "highlight": 3,
-      "note": "Total 150 Marks in 120 Minutes"
-    },
-    {
-      "type": "points",
-      "title": "Section A & B: Essay aur Precis",
-      "icons": ["✍️", "📏", "✂️", "🏛️"],
-      "points": [
-        "**Essay** limit: sirf ~200 words || Essay ki word limit lagbhag do sau words hoti hai, isliye har line to the point likhein.",
-        "Constitutional aur Legal topics par focus || Constitutional, social aur legal topics par khaas focus karein.",
-        "**Precis** mein passage ka one-third likhein || Precis writing mein original passage ka lagbhag ek tihai hissa apne shabdon mein likhein.",
-        "Precis ko ek crisp **Title** zaroor dein || Precis ko ek chhota aur sateek title dena bilkul na bhoolein."
-      ]
-    },
-    {
-      "type": "points",
-      "title": "Section C & D: Translation & Comprehension",
-      "icons": ["🔄", "📖", "⚖️", "⏱️"],
-      "points": [
-        "**Translation** (50 Marks): Legal aur Admin terms || Translation poore pachaas marks ka hai, iske liye legal aur administrative glossary yaad karein.",
-        "Tense aur Active-Passive structure sahi rakhein || Translation karte waqt tense aur sentence structure par poora dhyan dein.",
-        "**Comprehension** (40 Marks): Sabse bada section || Comprehension chaalis marks ka sabse bada section hai, ismein answers direct aur clear likhein.",
-        "Pehle questions padhein, phir passage || Passage padhne se pehle questions padh lein taaki time bache."
-      ]
-    },
-    {
-      "type": "mnemonic",
-      "title": "Mains Paper Time Split (120 Min)",
-      "trick": "E P T C = 25-25-35-35",
-      "parts": [
-        { "key": "E (25m)", "text": "Essay (30 Marks)" },
-        { "key": "P (25m)", "text": "Precis (30 Marks)" },
-        { "key": "T (35m)", "text": "Translation (50 Marks)" },
-        { "key": "C (35m)", "text": "Comprehension (40 Marks)" }
-      ]
-    },
-    {
-      "type": "blank",
-      "text": "Stage-II Mains mein sabse zyada ___ marks ka English Comprehension hota hai. || Stage two Mains mein sabse zyada dash marks ka English Comprehension hota hai.",
-      "answer": "40",
-      "why": "Comprehension **40 Marks** ka hota hai! || Comprehension chaalis marks ka hota hai!"
+      "rows": [
+        [
+          "Stage-I Prelims",
+          "200 MCQ (CBT, 3 घंटे)",
+          "200 अंक (क्वालिफाइंग)"
+        ],
+        {
+          "cells": [
+            "Stage-II Mains",
+            "वर्णनात्मक (Descriptive)",
+            "150 अंक (मेरिट में)"
+          ],
+          "say": "स्टेज टू मेंस परीक्षा एक सौ पचास अंकों की होगी, जिसके नंबर फाइनल मेरिट में जुड़ेंगे।"
+        },
+        [
+          "Stage-III Computer",
+          "कंप्यूटर नॉलेज टेस्ट",
+          "50 अंक (मेरिट में)"
+        ]
+      ],
+      "highlight": 1,
+      "note": "स्रोत: इलाहाबाद हाईकोर्ट आधिकारिक नियमावली 2026"
     },
     {
       "type": "compare",
-      "mode": "myth",
-      "title": "Stage-II Mains: Myth vs Reality",
+      "mode": "vs",
+      "title": "Prelims vs Mains मेरिट नियम",
       "left": {
-        "head": "Myth (Galatfahmi)",
+        "head": "Stage-I Prelims",
         "items": [
-          "Lamba Essay likhne se zyada marks || Lamba essay likhne se zyada marks milte hain",
-          "Sirf Grammar rules ratna kaafi hai || Sirf grammar rules ratna kaafi hai"
+          "कोई **Negative Marking** नहीं",
+          "7 गुना अभ्यर्थी पास होंगे",
+          "अंक फाइनल मेरिट में नहीं जुड़ेंगे"
         ]
       },
       "right": {
-        "head": "Reality (Sach)",
+        "head": "Stage-II व III",
         "items": [
-          "**200 words** mein clarity aur structure || Do sau words mein clarity aur structure dekha jata hai",
-          "Daily **written practice** aur legal vocab || Daily written practice aur legal vocabulary zaroori hai"
+          "मेंस में न्यूनतम **50/150** अंक जरूरी",
+          "कंप्यूटर में न्यूनतम **25/50** अंक जरूरी",
+          "दोनों के कुल 200 अंकों से मेरिट"
         ]
       }
     },
     {
-      "type": "level",
-      "name": "Stage-III Typing Strategy"
-    },
-    {
-      "type": "count",
-      "value": "500",
-      "label": "Words in 20 Minutes (English)",
-      "say": "Stage three mein aapko bees minute mein lagbhag paanch sau shabdon ka English passage type karna hota hai."
-    },
-    {
-      "type": "points",
-      "title": "Stage-III: Rules jo Merit Badalte Hain",
-      "icons": ["⌨️", "🎯", "⚠️", "🏆"],
-      "points": [
-        "Minimum speed **25 WPM** zaroori hai || Minimum speed pachees words per minute hona zaroori hai.",
-        "**0.1 mark** kat-ta hai har ek galti par || Har ek galti par point one mark kat-ta hai, isliye accuracy sabse zaroori hai.",
-        "Qualifying 25 hai, par target **42+ Marks** rakhein || Qualifying marks pachees hain, par merit mein aane ke liye bayaalis plus marks ka target rakhein.",
-        "Punctuation, Capital letters aur Spacing check karein || Punctuation, capital letters aur spacing ki galtiyon se bachein."
-      ]
-    },
-    {
       "type": "trap",
-      "title": "Typing Test ka Sabse Bada Trap",
-      "wrong": "25 WPM speed aate hi practice chhod dena || Pachees words per minute speed aate hi practice chhod dena",
-      "right": "Typing ke **50 Marks** final merit mein judte hain! || Typing ke pachaas marks final merit mein judte hain!"
+      "title": "यहाँ गलती मत करना",
+      "wrong": "Prelims के अंकों से फाइनल मेरिट बनेगी",
+      "right": "मेरिट **Mains (150) + Computer (50)** से बनेगी"
     },
     {
-      "type": "spot",
-      "wrong": "Stage-III Computer Knowledge Test sirf qualifying nature ka hota hai. || Stage three Computer Knowledge Test sirf qualifying nature ka hota hai.",
-      "wrong_word": "sirf qualifying",
-      "right": "merit mein judta || merit mein judta hai",
-      "why": "Stage 2 (150) + Stage 3 (50) = 200 se merit banti hai! || Stage two aur Stage three ke marks jodkar final merit banti hai!"
+      "type": "blank",
+      "text": "Stage-I से हर श्रेणी में ___ गुना अभ्यर्थी अगले चरण में जाएँगे",
+      "answer": "7",
+      "why": "आधिकारिक नोटिस के अनुसार **7 गुना** अभ्यर्थी शॉर्टलिस्ट होंगे"
     },
     {
       "type": "level",
-      "name": "Daily Action Plan"
+      "name": "अभी क्या करें?"
     },
     {
-      "type": "timeline",
-      "title": "Daily 4-Hour Combined Routine",
-      "events": [
-        { "year": "Hr 1", "text": "Essay + Precis Writing" },
-        { "year": "Hr 2", "text": "Translation + Legal Vocab" },
-        { "year": "Hr 3", "text": "Comprehension Practice" },
-        { "year": "Hr 4", "text": "2x 20-Min Typing Drills" }
+      "type": "mnemonic",
+      "title": "अगले चरण की तैयारी मंत्र",
+      "trick": "A R M C",
+      "parts": [
+        {
+          "key": "A",
+          "text": "Answer Key चेक करें"
+        },
+        {
+          "key": "R",
+          "text": "Response Sheet सेव करें"
+        },
+        {
+          "key": "M",
+          "text": "Mains की लिखने की प्रैक्टिस"
+        },
+        {
+          "key": "C",
+          "text": "Computer टेस्ट की तैयारी"
+        }
       ]
     },
     {
       "type": "checklist",
-      "title": "Aaj Se Follow Karein",
+      "title": "अभ्यर्थियों के लिए ज़रूरी काम",
       "items": [
-        "Roz ek 200-word Essay aur ek Precis likhein || Roz ek do sau word ka essay aur ek precis likhein",
-        "Court aur Admin glossary ke 20 words yaad karein || Court aur administrative glossary ke bees words yaad karein",
-        "Subah-shaam 20-20 minute English typing karein || Subah shaam bees bees minute English typing karein",
-        "Hafte mein 1 baar 2-hour pen-paper mock dein || Hafte mein ek baar do ghante ka pen paper mock test dein"
+        "रोज़ allahabadhighcourt.in का Recruitment सेक्शन चेक करें",
+        "आंसर की आते ही अपनी रिस्पॉन्स शीट का PDF सेव करें",
+        "कट-ऑफ का इंतज़ार किए बिना Stage-II Mains की तैयारी शुरू करें",
+        "कंप्यूटर नॉलेज टेस्ट के लिए रोज़ अभ्यास जारी रखें"
       ]
-    },
-    {
-      "type": "compare",
-      "mode": "dodont",
-      "title": "Exam Day: Do's & Don'ts",
-      "left": {
-        "head": "Don'ts (Mat Karein)",
-        "items": [
-          "Essay mein 200 words cross karna || Essay mein do sau words ki limit cross karna",
-          "Typing mein speed ke chakkar mein galtiyan || Typing mein speed ke chakkar mein zyada galtiyan karna"
-        ]
-      },
-      "right": {
-        "head": "Do's (Zaroor Karein)",
-        "items": [
-          "Saaf handwriting aur proper paragraphs || Saaf handwriting aur proper paragraphs mein likhein",
-          "Typing mein **95%+ accuracy** maintain karein || Typing mein pichaanve percent se zyada accuracy rakhein"
-        ]
-      }
-    },
-    {
-      "type": "pause",
-      "q": "Aapki abhi English typing speed aur accuracy kitni aa rahi hai? || Aapki abhi English typing speed aur accuracy kitni aa rahi hai?",
-      "reveal": "Target: 35+ WPM with 96%+ Accuracy! || Target rakhein thirty five plus words per minute aur ninety six percent accuracy!",
-      "reveal_say": "Apna target thirty five plus words per minute aur ninety six percent accuracy rakhein taaki pachaas mein se bayaalis plus marks aayein.",
-      "secs": 3
     },
     {
       "type": "poll",
-      "q": "Aapko kis stage mein zyada mehnat karni hai? || Aapko kis stage mein zyada mehnat karni hai?",
-      "a": "Stage-II Mains (Writing)",
-      "b": "Stage-III Typing (50 Marks)"
+      "q": "आपका Stage-I CBT पेपर कैसा हुआ?",
+      "a": "150+ सही हैं",
+      "b": "150 से कम सही हैं"
     },
     {
       "type": "recap",
-      "title": "Quick Recap",
+      "title": "पूरी अपडेट का सार",
       "items": [
-        "Merit = Stage 2 (150) + Stage 3 (50) || Final merit Stage two aur Stage three ke do sau marks se banti hai",
-        "Mains = Essay, Precis, Translation, Comprehension || Mains mein chaar sections hain: Essay, Precis, Translation aur Comprehension",
-        "Time Split = 25m + 25m + 35m + 35m || Time split rakhein pachees, pachees, paintees aur paintees minute",
-        "Typing = 500 words in 20 min (Target 42+) || Typing mein bees minute mein paanch sau words, target rakhein bayaalis plus marks"
+        "कुल 543 पद (ARO के 380 पद)",
+        "8 से 10 दिसंबर को TCS ने CBT कराया",
+        "Provisional Answer Key अब कभी भी जारी हो सकती है",
+        "Prelims में कोई नेगेटिव मार्किंग नहीं थी",
+        "7 गुना अभ्यर्थी Stage-II और III के लिए चुने जाएँगे"
       ]
+    },
+    {
+      "type": "cta",
+      "title": "मॉक टेस्ट और प्रैक्टिस के लिए",
+      "text": "prep.target1st.in पर अभी जुड़ें",
+      "link": "https://prep.target1st.in"
     }
   ]
 }
