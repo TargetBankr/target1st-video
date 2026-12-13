@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "इस प्रश्न का जवाब आता है? आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 16 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 17",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 25",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "इस प्रश्न का जवाब आता है?",
+  "intro_small": "जवाब सोचिए, फिर मिलाइए",
+  "promo": true,
+  "reel_of": "17/20",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "सरकार के विरुद्ध 'अविश्वास प्रस्ताव' लाने के लिए लोकसभा के कितने सदस्यों का समर्थन अनिवार्य है?",
+   "options": [
+    "20 सदस्य",
+    "30 सदस्य",
+    "50 सदस्य",
+    "100 सदस्य"
+   ],
+   "answer": "C",
+   "points": [
+    "अविश्वास प्रस्ताव स्वीकार होने के लिए न्यूनतम 50 लोकसभा सदस्यों का समर्थन जरूरी है।",
+    "यह प्रस्ताव केवल लोकसभा में प्रस्तुत किया जा सकता है, राज्यसभा में नहीं।",
+    "यदि यह प्रस्ताव पारित हो जाए तो संपूर्ण मंत्रिपरिषद को इस्तीफा देना पड़ता है।"
+   ],
+   "trick": "अविश्वास प्रस्ताव = 50 सदस्यों का समर्थन।"
+  }
+ ]
+}

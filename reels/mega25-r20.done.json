@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 16 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 25",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "'Tranquil' का सही अर्थ क्या है?",
+   "options": [
+    "अशांत",
+    "शोरगुल वाला",
+    "व्याकुल",
+    "शांत या निर्मल"
+   ],
+   "answer": "D",
+   "points": [
+    "Tranquil का अर्थ शांत, स्थिर या निर्मल होता है।",
+    "शांत वातावरण या मन के लिए यह शब्द आता है।",
+    "अशांत और व्याकुल इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Tranquil जगह पर शांति और सुकून मिलता है।"
+  },
+  {
+   "q": "Select the synonym of the word 'AUTHENTIC'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'ऑथेंटिक'।",
+   "options": [
+    "False || फॉल्स",
+    "Fake || फेक",
+    "Genuine || जेनुइन",
+    "Counterfeit || काउंर्टरफीट"
+   ],
+   "answer": "C",
+   "points": [
+    "Authentic means real or true, matching Genuine. || ऑथेंटिक मीन्स रियल ओर ट्रू, मैचिंग जेनुइन।",
+    "Fake and Counterfeit mean copied or forged. || फेक एंड काउंर्टरफीट मीन्स कॉपीड ओर फोर्ज्ड।",
+    "Authenticity indicates high reliability and trust. || ऑथेंटिसिटी इंडिकेट्स हाई रिलायबिलिटी एंड ट्रस्ट।"
+   ],
+   "trick": "Author writes authentic genuine books. || ऑथर राइट्स ऑथेंटिक जेनुइन बुक्स।"
+  },
+  {
+   "q": "'Reluctant' शब्द का सही अर्थ क्या है?",
+   "options": [
+    "अनिच्छुक या बेमन से",
+    "उत्साही",
+    "तैयार",
+    "इच्छुक"
+   ],
+   "answer": "A",
+   "points": [
+    "Reluctant का अर्थ किसी काम के लिए मन न होना या अनिच्छुक है।",
+    "बिना इच्छा के काम करने वाला रिलक्टेंट होता है।",
+    "उत्साही और इच्छुक इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Reluctant मन से काम करने में झिझक होती है।"
+  },
+  {
+   "q": "Select the synonym of the word 'DILIGENT'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'डिलिजेंट'।",
+   "options": [
+    "Careless || केयरलेस",
+    "Lazy || लेज़ी",
+    "Hardworking || हार्डवर्किंग",
+    "Idle || आइडल"
+   ],
+   "answer": "C",
+   "points": [
+    "Diligent means showing care and effort, matching Hardworking. || डिलिजेंट मीन्स शोइंग केयर एंड एफर्ट, मैचिंग हार्डवर्किंग।",
+    "Lazy and Idle are antonyms of Diligent. || लेज़ी एंड आइडल आर एंटोनिम्स ऑफ डिलिजेंट।",
+    "Industrious is another common synonym for Diligent. || इंडस्ट्रियस इज अनदर कॉमन सिनोनिम फॉर डिलिजेंट।"
+   ],
+   "trick": "Diligent students do hard work daily. || डिलिजेंट स्टूडेंट्स डू हार्ड वर्क डेली।"
+  },
+  {
+   "q": "'Optimum' शब्द का सही हिंदी अर्थ क्या है?",
+   "options": [
+    "अपूर्ण",
+    "सबसे खराब",
+    "सर्वोत्तम या सबसे उपयुक्त",
+    "न्यूनतम"
+   ],
+   "answer": "C",
+   "points": [
+    "Optimum का अर्थ किसी स्थिति के लिए सबसे अच्छा या अनुकूल है।",
+    "बेहतर परिणाम देने वाली मात्रा या स्तर ऑप्टिमम है।",
+    "सबसे खराब और अपूर्ण इसके विपरीत अर्थ हैं।"
+   ],
+   "trick": "Optimum स्थिति सबसे अनुकूल और बेहतर होती है।"
+  }
+ ]
+}

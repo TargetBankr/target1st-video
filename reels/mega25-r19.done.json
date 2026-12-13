@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 16 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 25",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "'Pardon' का पर्यायवाची शब्द कौन-सा है?",
+   "options": [
+    "दंड देना",
+    "क्षमा करना या माफ़ करना",
+    "सज़ा सुनाना",
+    "आरोप लगाना"
+   ],
+   "answer": "B",
+   "points": [
+    "Pardon का अर्थ गलती के लिए क्षमा या माफ़ी देना है।",
+    "क्षमा करने की क्रिया को पार्डन कहते हैं।",
+    "दंड देना इसका विपरीत अर्थ देता है।"
+   ],
+   "trick": "Pardon मांगने पर गलती माफ़ की जाती है।"
+  },
+  {
+   "q": "Select the synonym of the word 'ABUNDANT'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'अबंडेंट'।",
+   "options": [
+    "Plentiful || प्लेंटीफुल",
+    "Scarce || स्केयर्स",
+    "Meagre || मीगर",
+    "Rare || रेयर"
+   ],
+   "answer": "A",
+   "points": [
+    "Abundant means present in large quantities, matching Plentiful. || अबंडेंट मीन्स प्रेजेंट इन लार्ज क्वांटिटीज़, मैचिंग प्लेंटीफुल।",
+    "Scarce means insufficient or hard to find. || स्केयर्स मीन्स इनसफिशिएंट ओर हार्ड टू फाइंड।",
+    "Meagre means lacking in quantity or quality. || मीगर मीन्स लैकिंग इन क्वांटिटी ओर क्वालिटी।"
+   ],
+   "trick": "Abundant food means plenty of food. || अबंडेंट फूड मीन्स प्लेंटी ऑफ फूड।"
+  },
+  {
+   "q": "Select the synonym of the word 'FRUGAL'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'फ्रूगल'।",
+   "options": [
+    "Generous || जेनेरस",
+    "Extravagant || एक्स्ट्रावैगेंट",
+    "Wasteful || वेस्टफुल",
+    "Economical || इकोनॉमिकल"
+   ],
+   "answer": "D",
+   "points": [
+    "Frugal means careful in spending money, matching Economical. || फ्रूगल मीन्स केयरफुल इन स्पेंडिंग मनी, मैचिंग इकोनॉमिकल।",
+    "Extravagant means spending money excessively. || एक्स्ट्रावैगेंट मीन्स स्पेंडिंग मनी एक्सेसिवली।",
+    "Thrifty is also a synonym of Frugal. || थ्रिफ्टी इज ऑल्सो ए सिनोनिम ऑफ फ्रूगल।"
+   ],
+   "trick": "Frugal people manage money economically. || फ्रूगल पीपल मैनेज मनी इकोनॉमिकली।"
+  },
+  {
+   "q": "Select the synonym of the word 'CANDID'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'कैंडिड'।",
+   "options": [
+    "Secretive || सीक्रेटिव",
+    "Frank || फ्रैंक",
+    "Dishonest || डिसऑनेस्ट",
+    "Shy || शाई"
+   ],
+   "answer": "B",
+   "points": [
+    "Candid means truthful and straightforward, matching Frank. || कैंडिड मीन्स ट्रुथफुल एंड स्ट्रेटफॉरवर्ड, मैचिंग फ्रैंक।",
+    "Secretive is the opposite of candid. || सीक्रेटिव इज द ऑपोजिट ऑफ कैंडिड।",
+    "Candid photography means natural and unposed shots. || कैंडिड फोटोग्राफी मीन्स नेचुरल एंड अनपोज़्ड शॉट्स।"
+   ],
+   "trick": "Candid camera shows real and frank reactions. || कैंडिड कैमरा शोज़ रियल एंड फ्रैंक रिएक्शंस।"
+  },
+  {
+   "q": "Select the synonym of the word 'OBSTINATE'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'ऑब्स्टिनेट'।",
+   "options": [
+    "Polite || पोलाइट",
+    "Flexible || फ्लेक्सिबल",
+    "Stubborn || स्टबर्न",
+    "Yielding || यील्डिंग"
+   ],
+   "answer": "C",
+   "points": [
+    "Obstinate means refusing to change opinion, matching Stubborn. || ऑब्स्टिनेट मीन्स रिफ्यूजिंग टू चेंज ओपिनियन, मैचिंग स्टबर्न।",
+    "Flexible and Yielding are antonyms of Obstinate. || फ्लेक्सिबल एंड यील्डिंग आर एंटोनिम्स ऑफ ऑब्स्टिनेट।",
+    "Stubbornness is a key trait of an obstinate person. || स्टबर्ननेस इज ए की ट्रेट ऑफ एन ऑब्स्टिनेट पर्सन।"
+   ],
+   "trick": "Obstinate stands stubborn like an obstacle. || ऑब्स्टिनेट स्टैंड्स स्टबर्न लाइक एन ऑब्सटैकल।"
+  }
+ ]
+}

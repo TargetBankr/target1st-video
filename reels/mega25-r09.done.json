@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 16 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 9",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 25",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "9/20"
+ },
+ "questions": [
+  {
+   "q": "ऊष्मा चालकता गुणांक (Thermal Conductivity) का SI मात्रक क्या है?",
+   "options": [
+    "W/m·K",
+    "Joule/kg",
+    "Kelvin/m",
+    "Watt/second"
+   ],
+   "answer": "A",
+   "points": [
+    "ऊष्मा चालकता का मात्रक वॉट प्रति मीटर-कैल्विन (W/m·K) है।",
+    "धातुओं की ऊष्मा चालकता अत्यधिक उच्च होती है।",
+    "हीरा ऊष्मा का बहुत अच्छा चालक होता है।"
+   ],
+   "trick": "ऊष्मा चालकता = W/m·K"
+  },
+  {
+   "q": "ऊष्मा विकिरण का सबसे अच्छा अवशोषक (Absorber) और उत्सर्जक कौन सा तल होता है?",
+   "options": [
+    "सफेद और चमकदार",
+    "लाल और चिकना",
+    "काला और खुरदरा",
+    "नीला और चमकदार"
+   ],
+   "answer": "C",
+   "points": [
+    "काली और खुरदरी सतह ऊष्मा को सबसे अधिक अवशोषित और उत्सर्जित करती है।",
+    "किरचॉफ के नियमानुसार अच्छे अवशोषक ही अच्छे उत्सर्जक होते हैं।",
+    "सफेद सतह ऊष्मा की अच्छी परावर्तक होती है।"
+   ],
+   "trick": "काला-खुरदरा = बेस्ट अवशोषक"
+  },
+  {
+   "q": "नवीन अखिल भारतीय सेवाओं (All India Services) के सृजन का अधिकार किस सदन को है?",
+   "options": [
+    "केवल लोकसभा",
+    "केवल राज्यसभा",
+    "राष्ट्रपति",
+    "सर्वोच्च न्यायालय"
+   ],
+   "answer": "B",
+   "points": [
+    "अनुच्छेद 312 के तहत नई अखिल भारतीय सेवा बनाने का विशेष अधिकार राज्यसभा को है।",
+    "इसके लिए राज्यसभा को दो-तिहाई बहुमत से प्रस्ताव पारित करना होता है।",
+    "IAS, IPS और IFS भारत की मुख्य अखिल भारतीय सेवाएं हैं।"
+   ],
+   "trick": "All India सेवा का निर्णय राज्यों की सभा (राज्यसभा) करती है।"
+  },
+  {
+   "q": "हरियाणा में अनुसूचित जनजाति screen par || ST बोलने में के लिए कितनी लोकसभा सीटें आरक्षित हैं?",
+   "options": [
+    "1",
+    "0 (शून्य)",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "points": [
+    "हरियाणा में ST वर्ग के लिए 0 (शून्य) लोकसभा सीटें आरक्षित हैं।",
+    "हरियाणा में अनुसूचित जनजाति (ST) की अधिसूचित संख्या न होने से आरक्षण नहीं है।",
+    "केवल SC वर्ग के लिए 2 सीटें आरक्षित हैं।"
+   ],
+   "trick": "हरियाणा में ST लोकसभा आरक्षण = शून्य (0)।"
+  },
+  {
+   "q": "हरियाणा विधानसभा भवन कहाँ स्थित है?",
+   "options": [
+    "पंचकूला",
+    "चंडीगढ़",
+    "अंबाला",
+    "रोहतक"
+   ],
+   "answer": "B",
+   "points": [
+    "हरियाणा विधानसभा का भवन चंडीगढ़ में स्थित है।",
+    "यह भवन हरियाणा और पंजाब दोनों राज्यों की विधानसभाओं द्वारा साझा किया जाता है।",
+    "यह चंडीगढ़ के कैपिटल कॉम्प्लेक्स का हिस्सा है।"
+   ],
+   "trick": "विधानसभा भवन चंडीगढ़ में स्थित है।"
+  }
+ ]
+}

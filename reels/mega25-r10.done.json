@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 16 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 10",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 25",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "10/20"
+ },
+ "questions": [
+  {
+   "q": "संसद का कौन सा सदन 'जनता का सदन' (House of the People) कहलाता है?",
+   "options": [
+    "लोकसभा",
+    "राज्यसभा",
+    "विधान परिषद",
+    "केंद्रीय सचिवालय"
+   ],
+   "answer": "A",
+   "points": [
+    "वर्ष 1954 में 'House of the People' का नाम बदलकर 'लोकसभा' किया गया था।",
+    "लोकसभा के प्रतिनिधि सीधे जनता द्वारा चुने जाते हैं।",
+    "राज्यसभा को 'Council of States' कहा जाता है।"
+   ],
+   "trick": "लोक बराबर जनता, इसलिए लोकसभा बराबर जनता का सदन।"
+  },
+  {
+   "q": "तटीय क्षेत्रों में दिन के समय 'समुद्री समीर' (Sea Breeze) चलने का मुख्य कारण क्या है?",
+   "options": [
+    "संवहन (Convection)",
+    "चालन",
+    "विकिरण",
+    "वाष्पोत्सर्जन"
+   ],
+   "answer": "A",
+   "points": [
+    "दिन में स्थल जल की तुलना में जल्दी गर्म होता है, जिससे वहां की हवा ऊपर उठती है।",
+    "समुद्र की ठंडी हवा स्थल की ओर बहती है, जिसे समुद्री समीर कहते हैं।",
+    "यह ऊष्मा संवहन प्रक्रिया का उत्तम उदाहरण है।"
+   ],
+   "trick": "समुद्री समीर = संवहन"
+  },
+  {
+   "q": "अग्रोहा का संबंध मुख्य रूप से किस प्राचीन राजा से माना जाता है?",
+   "options": [
+    "राजा पृथ्वीराज",
+    "राजा हर्षवर्धन",
+    "सम्राट अशोक",
+    "महाराजा अग्रसेन"
+   ],
+   "answer": "D",
+   "points": [
+    "अग्रोहा को महाराजा अग्रसेन की राजधानी माना जाता है।",
+    "अग्रवाल समाज का उद्गम स्थल अग्रोहा को कहा जाता है।",
+    "यहाँ महाराजा अग्रसेन को समर्पित स्मारक है।"
+   ],
+   "trick": "अग्रसेन से अग्रोहा बना"
+  },
+  {
+   "q": "'सुख' शब्द का सही विलोम क्या है?",
+   "options": [
+    "आनंद",
+    "हर्ष",
+    "चैन",
+    "दुख"
+   ],
+   "answer": "D",
+   "points": [
+    "सुख का सीधा और सामान्य विलोम दुख है।",
+    "आनंद और हर्ष सुख से जुड़े शब्द हैं।",
+    "सुख-दुख जीवन के दो पहलू हैं।"
+   ],
+   "trick": "सुख का उल्टा दुख।"
+  },
+  {
+   "q": "अत्यन्त निम्न तापमानों के अध्ययन को विज्ञान की किस शाखा में रखा जाता है?",
+   "options": [
+    "पायरोमेट्री",
+    "क्रायोजेनिक्स (Cryogenics)",
+    "ऑप्टिक्स",
+    "एरोडायनामिक्स"
+   ],
+   "answer": "B",
+   "points": [
+    "क्रायोजेनिक्स में अत्यन्त निम्न ताप का अध्ययन होता है।",
+    "रॉकेट में क्रायोजेनिक ईंधन (द्रव हाइड्रोजन व ऑक्सीजन) प्रयुक्त होता है।",
+    "अतिचालकता अत्यंत निम्न ताप पर दिखाई देती है।"
+   ],
+   "trick": "निम्न ताप = क्रायोजेनिक्स"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 16 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 11",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 25",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "11/20"
+ },
+ "questions": [
+  {
+   "q": "डॉक्टरी (क्लिनिकल) थर्मोमीटर में किस द्रव का उपयोग किया जाता है?",
+   "options": [
+    "जल",
+    "अल्कोहल",
+    "पारा (Mercury)",
+    "बेंजीन"
+   ],
+   "answer": "C",
+   "points": [
+    "पारे का प्रसार एकसमान होता है और यह काँच से नहीं चिपकता।",
+    "पारे का क्वथनांक उच्च (357°C) होता है।",
+    "पारा एक द्रव धातु है।"
+   ],
+   "trick": "डॉक्टरी तापमापी = पारा (Mercury)"
+  },
+  {
+   "q": "संसद में किसी नियम के उल्लंघन होने पर कौन सा प्रस्ताव उठाया जाता है screen पर : बोलने में?",
+   "options": [
+    "औचित्य का प्रश्न",
+    "स्थगन प्रस्ताव",
+    "अविश्वास प्रस्ताव",
+    "ध्यानाकर्षण प्रस्ताव"
+   ],
+   "answer": "A",
+   "points": [
+    "सदन संचालन के नियमों का उल्लंघन होने पर औचित्य का प्रश्न (Point of Order) उठता है।",
+    "यह आमतौर पर विरोधी दल के सदस्यों द्वारा उठाया जाता है।",
+    "इस प्रश्न पर कोई बहस नहीं होती और पीठ का फैसला अंतिम होता है।"
+   ],
+   "trick": "नियम टूटा तो औचित्य का प्रश्न (Point of Order) उठा।"
+  },
+  {
+   "q": "स्वतंत्र भारत की पहली लोकसभा का पहला सत्र कब आयोजित किया गया था?",
+   "options": [
+    "26 जनवरी 1950",
+    "15 अगस्त 1951",
+    "13 मई 1952",
+    "26 नवंबर 1949"
+   ],
+   "answer": "C",
+   "points": [
+    "पहली लोकसभा का पहला सत्र 13 मई 1952 को आयोजित किया गया था।",
+    "प्रथम लोकसभा का गठन 17 अप्रैल 1952 को किया गया था।",
+    "इसका कार्यकाल अप्रैल 1952 से अप्रैल 1957 तक रहा।"
+   ],
+   "trick": "13 मई 1952 को संसद की पहली औपचारिक बैठक हुई।"
+  },
+  {
+   "q": "'जय' शब्द का सही विलोम क्या है?",
+   "options": [
+    "जीत",
+    "विजय",
+    "पराजय",
+    "सफलता"
+   ],
+   "answer": "C",
+   "points": [
+    "जय का अर्थ जीत और पराजय हार है।",
+    "जीत और विजय जय के समानार्थी शब्द हैं।",
+    "जय-पराजय सामान्य विलोम जोड़ा है।"
+   ],
+   "trick": "जय का उल्टा पराजय।"
+  },
+  {
+   "q": "भारतीय संसद के उच्च सदन (Upper House) को किस नाम से जाना जाता है?",
+   "options": [
+    "विधानसभा",
+    "लोकसभा",
+    "राज्यसभा",
+    "विधान परिषद"
+   ],
+   "answer": "C",
+   "points": [
+    "भारतीय संसद के उच्च सदन को राज्यसभा कहा जाता है।",
+    "लोकसभा को संसद का निम्न सदन (Lower House) कहा जाता है।",
+    "राज्यसभा संसद में भारत के राज्यों और केंद्र शासित प्रदेशों का प्रतिनिधित्व करती है।"
+   ],
+   "trick": "राज करने वाला बड़ा यानी उच्च सदन बराबर राज्यसभा।"
+  }
+ ]
+}

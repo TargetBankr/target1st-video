@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 16 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 25",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "1/20"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा गठन के समय 1966 में कुल कितनी सीटें अनुसूचित जाति के लिए आरक्षित थीं?",
+   "options": [
+    "15",
+    "12",
+    "10",
+    "17"
+   ],
+   "answer": "C",
+   "points": [
+    "1966 में कुल 54 सीटों में से 10 सीटें आरक्षित थीं।",
+    "1967 में आरक्षित सीटें बढ़ाकर 15 की गईं।",
+    "1977 में आरक्षित सीटों की संख्या 17 कर दी गई।"
+   ],
+   "trick": "1966 में आरक्षित सीटें थीं 10।"
+  },
+  {
+   "q": "'आँख' का सही पर्यायवाची शब्द कौन-सा है?",
+   "options": [
+    "हस्त",
+    "कपोल",
+    "अधर",
+    "लोचन"
+   ],
+   "answer": "D",
+   "points": [
+    "लोचन आँख का प्रसिद्ध पर्यायवाची शब्द है।",
+    "हस्त हाथ, कपोल गाल और अधर होंठ का पर्याय है।",
+    "आँख को नयन और नेत्र भी कहते हैं।"
+   ],
+   "trick": "लोचन से संसार देखते हैं।"
+  },
+  {
+   "q": "शुद्ध जल का क्वथनांक (Boiling Point) कैल्विन पैमाने पर कितना होता है?",
+   "options": [
+    "373.15 K",
+    "273.15 K",
+    "100 K",
+    "0 K"
+   ],
+   "answer": "A",
+   "points": [
+    "जल 100°C पर उबलता है, जो कैल्विन में 100 + 273.15 = 373.15 K होता है।",
+    "जल का हिमांक कैल्विन पर 273.15 K होता है।",
+    "कैल्विन पैमाने में डिग्री (°) का प्रयोग नहीं किया जाता।"
+   ],
+   "trick": "100°C + 273 = 373 K"
+  },
+  {
+   "q": "स्थाणुेश्वर महादेव मंदिर का पुनर्निर्माण किसने करवाया था?",
+   "options": [
+    "सदाशिव राव भाऊ",
+    "राजा हर्षवर्धन",
+    "महाराजा रणजीत सिंह",
+    "पृथ्वीराज चौहान"
+   ],
+   "answer": "A",
+   "points": [
+    "स्थाणुेश्वर महादेव मंदिर का पुनर्निर्माण मराठा सरदार सदाशिव राव भाऊ ने करवाया था।",
+    "यहीं पांडवों ने महाभारत युद्ध से पहले भगवान शिव की पूजा की थी।",
+    "यह मंदिर कुरुक्षेत्र के थानेसर में स्थित है।"
+   ],
+   "trick": "मराठा सदाशिव ने थानेसर शिव मंदिर सुधारा।"
+  },
+  {
+   "q": "बिना किसी भौतिक माध्यम के ऊष्मा स्थानांतरण की विधि क्या कहलाती है?",
+   "options": [
+    "चालन",
+    "संवहन",
+    "विसरण",
+    "विकिरण (Radiation)"
+   ],
+   "answer": "D",
+   "points": [
+    "विकिरण द्वारा ऊष्मा का संचरण निर्वात में भी हो सकता है।",
+    "सूर्य से पृथ्वी तक ऊष्मा विकिरण विधि द्वारा पहुँचती है।",
+    "विकिरण प्रकाश की चाल से गमन करता है।"
+   ],
+   "trick": "निर्वात में ऊष्मा = विकिरण"
+  }
+ ]
+}

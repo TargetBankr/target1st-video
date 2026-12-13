@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए, फिर मिलाइए! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 16 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 2",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 25",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए, फिर मिलाइए!",
+  "intro_small": "5 प्रश्न · आख़िर तक देखिए",
+  "promo": true,
+  "reel_of": "2/20"
+ },
+ "questions": [
+  {
+   "q": "जल का जमने का बिंदु (Freezing Point) फ़ारेनहाइट पैमाने पर कितना होता है?",
+   "options": [
+    "0°F",
+    "32°F",
+    "100°F",
+    "212°F"
+   ],
+   "answer": "B",
+   "points": [
+    "जल 0°C यानी 32°F पर जम जाता है।",
+    "जल का क्वथनांक फ़ारेनहाइट में 212°F होता है।",
+    "फ़ारेनहाइट पैमाना 32 से 212 के बीच 180 भागों में विभाजित होता है।"
+   ],
+   "trick": "जल जमे 32°F पर, उबले 212°F पर"
+  },
+  {
+   "q": "क्लिनिकल थर्मोमीटर की नली में बनी ऐंठन (Kink) का मुख्य कार्य क्या है?",
+   "options": [
+    "पारे का रंग बदलना",
+    "काँच की नली को मजबूती देना",
+    "तापमान को जल्दी बढ़ाना",
+    "पारे के तल को स्वतः गिरने से रोकना"
+   ],
+   "answer": "D",
+   "points": [
+    "किंक पारे को मुंह से बाहर निकालते ही तुरंत नीचे गिरने से रोकता है।",
+    "इससे डॉक्टर सही तापमान आसानी से पढ़ सकते हैं।",
+    "प्रयोगशाला थर्मोमीटर में किंक नहीं होता है।"
+   ],
+   "trick": "Kink = पारे को रोककर रखना"
+  },
+  {
+   "q": "हरियाणा की 10 लोकसभा सीटों में से कितनी सीटें अनुसूचित जाति screen par || SC बोलने में के लिए आरक्षित हैं?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "points": [
+    "हरियाणा में कुल 2 लोकसभा सीटें SC वर्ग के लिए आरक्षित हैं।",
+    "ये 2 आरक्षित सीटें अंबाला और सिरसा हैं।",
+    "शेष 8 सीटें सामान्य वर्ग के अंतर्गत आती हैं।"
+   ],
+   "trick": "अंबाला और सिरसा = 2 आरक्षित लोकसभा सीटें।"
+  },
+  {
+   "q": "'मित्र' का सही पर्यायवाची शब्द कौन-सा है?",
+   "options": [
+    "वैरी",
+    "शत्रु",
+    "अरि",
+    "सखा"
+   ],
+   "answer": "D",
+   "points": [
+    "सखा मित्र का प्रचलित पर्यायवाची शब्द है।",
+    "शत्रु, अरि और वैरी दुश्मन के पर्यायवाची हैं।",
+    "मित्र को दोस्त और मीत भी कहते हैं।"
+   ],
+   "trick": "सखा यानी सच्चा मित्र।"
+  },
+  {
+   "q": "हरियाणा की किस विधानसभा सीट से राज्य के पहले मुख्यमंत्री भगवत दयाल शर्मा चुने गए थे?",
+   "options": [
+    "मैहम",
+    "बेरी",
+    "रोहतक",
+    "झज्जर"
+   ],
+   "answer": "D",
+   "points": [
+    "भगवत दयाल शर्मा झज्जर विधानसभा क्षेत्र का प्रतिनिधित्व करते थे।",
+    "वह 1 नवंबर 1966 को हरियाणा के पहले मुख्यमंत्री बने थे।",
+    "वह बाद में ओडिशा और मध्य प्रदेश के राज्यपाल भी रहे।"
+   ],
+   "trick": "पहला सीएम भगवत दयाल शर्मा झज्जर से।"
+  }
+ ]
+}
