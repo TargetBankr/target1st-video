@@ -1581,7 +1581,7 @@ async def tts_all(steps, meta, work, fake, provider):
         # language mode is part of the key only when set, so old caches stay valid with "off"; the default "auto"
         # re-voices clips once so the whole video gets the same accent treatment
         lk = "" if str(meta.get("gemini_lang", "hi-IN")).lower() == "off" else "|lang" + str(meta.get("gemini_lang", "hi-IN"))
-        st = (s.get("gwrap") or "") + (g_style or "")   # block videos: optional voice mood wrapper (blocks.py)
+        st = (s.get("gwrap") or "") + (g_style or "")
         key = hashlib.md5(f"gemini|{g_voice}|{st}{lk}|{s.get('prep_key') or s['say']}".encode()).hexdigest()
         return work / "audio" / f"{key}.wav"
 
@@ -2086,12 +2086,8 @@ def main():
 
     data = json.loads(Path(a.json_file).read_text(encoding="utf-8"))
     meta = data["meta"]
-    if "blocks" in data:   # block video (any kind: topic, concept, update, strategy): see blocks.py + templates/README.md
-        import blocks
-        return blocks.build(sys.modules[__name__], data, a)
-    if "scenes" in data:   # topic video (drawing animation + side facts): see topic.py
-        import topic
-        return topic.build(sys.modules[__name__], data, a)
+    if "blocks" in data or "scenes" in data:
+        sys.exit("Block and topic videos were removed from this repo (14 Dec 2026). Only question videos (\"questions\") are built.")
     theme = pick(a.theme, meta.get("theme"), "classic", list(THEMES))
     layout = pick(a.layout, meta.get("layout"), "list", ["list", "grid"])
     if a.theme and a.theme != "auto":   # a theme chosen by hand for this run stays for the whole video
