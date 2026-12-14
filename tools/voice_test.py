@@ -39,13 +39,14 @@ def make(engine, voice, text, speed, key, out):
         model = "bulbul:v4-flash" if "_" in voice else "bulbul:v3"  # v4 ids look like name_hi_style
         build.sarvam_tts_once(text, model, voice, speed, raw, key)
     elif engine == "gemini":
-        for i, model in enumerate(build.GEMINI_MODELS):
+        models = sorted(build.GEMINI_MODELS, key=lambda m: not build.style_model(m))
+        for i, model in enumerate(models):
             try:
-                build.gemini_tts_once(text, voice, model, raw, key, "hi-IN")
+                build.gemini_tts_once(text, voice, model, raw, key, "hi-IN", build.GEMINI_STYLE)
                 break
             except Exception as e:
                 print(f"  {model} failed: {e}")
-                if i == len(build.GEMINI_MODELS) - 1:
+                if i == len(models) - 1:
                     raise
         tempo = speed
     else:

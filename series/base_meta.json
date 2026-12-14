@@ -54,7 +54,7 @@
     ],
     "speech_prep": true,
     "speech_prep_key_slot": 2,
-    "gemini_voice": "Kore",
+    "gemini_voice": "Puck",
     "gemini_speed": 1.15,
     "gemini_models": [
       "gemini-3.1-flash-tts-preview",

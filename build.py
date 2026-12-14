@@ -57,7 +57,7 @@ GEMINI VOICE
     Set meta "tts": "gemini" (or pass --tts gemini) and provide the GEMINI_API_KEY environment variable
     (GitHub: repository secret GEMINI_API_KEY, already wired in video.yml).
     Optional meta keys:
-      gemini_voice  prebuilt voice name, default "Kore" (also Puck, Sulafat, Charon, Fenrir, Zephyr...)
+      gemini_voice  prebuilt voice name, default "Puck" (also Kore, Sulafat, Charon, Fenrir, Zephyr...)
       gemini_models list of model names, tried in order. When one hits its daily limit the next one is used.
                     Default ["gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]. Add more by copying the
                     exact model name from AI Studio ("Get code"). A name that does not exist is skipped, not fatal.
@@ -66,8 +66,9 @@ GEMINI VOICE
                     the daily limit of your models; meta gemini_auto_batch false = never do that). One call reads a whole question (question, options, answer,
                     points, trick) and the audio is cut back into lines at the pauses. Free tier allows only about
                     10 calls a day per model, so this is what makes a 25-question video possible. 2 = even fewer calls.
-      gemini_style  optional style instruction put in front of the text, default none. Gemini sometimes READS it aloud,
-                    so leave it empty unless you really need it.
+      gemini_style  how the voice should sound. Empty = the built-in warm energetic narrator style, "off" = none.
+                    Sent in the separate speechMetadata.style field (never inside the spoken text, so it is not read
+                    aloud). Only 3.8 models follow it, so they are tried first and 3.1 is the backup.
       gemini_speed  default 1.3 (Gemini has no speed setting, FFmpeg speeds it up, pitch is kept; "rate" is Edge only)
       gemini_delay  seconds to wait between calls, default 21 (free tier allows 3 calls a minute per model)
     Calls run one at a time with retries. Every finished line is cached in <out>/work/audio, so a run stopped by
@@ -933,11 +934,15 @@ async def edge_save(text, voice, rate, pitch, path):
 
 
 GEMINI_MODELS = ["gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
-GEMINI_VOICE = "Kore"
-# No spoken instruction by default: Gemini TTS sometimes reads an instruction aloud ("Say in a clear Hindi teacher
-# voice...") instead of obeying it. The voice name and the Hindi text are enough. Set meta "gemini_style" only if you
-# accept that risk.
-GEMINI_STYLE = ""
+GEMINI_VOICE = "Puck"
+# Voice style. It is sent ONLY in the separate speechMetadata.style field, which Gemini 3.8 voice models follow but do
+# not read aloud. It is never put inside the spoken text (that is what made the voice read instructions out). Older
+# models (3.1) have no such field, so they get the plain text. meta "gemini_style": your own words, or "off".
+GEMINI_STYLE = "Energetic, warm, friendly Hindi narrator, clear pronunciation"
+
+
+def style_model(model):
+    return bool(re.match(r"gemini-(3\.[89]|[4-9])", model))
 
 
 def gemini_lang_code(text, meta):
@@ -957,13 +962,16 @@ def gemini_lang_code(text, meta):
     return "hi-IN" if dev >= lat * 0.3 else "en-IN"   # a few English words inside Hindi stay hi-IN
 
 
-def gemini_tts_once(prompt, voice, model, out_wav, api_key, lang=""):
+def gemini_tts_once(prompt, voice, model, out_wav, api_key, lang="", style=""):
     """One Gemini TTS call -> 24 kHz mono 16-bit WAV at out_wav. Raises on any failure."""
     speech = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}
     if lang:
         speech["languageCode"] = lang
+    part = {"text": prompt}
+    if style and style_model(model):
+        part["speechMetadata"] = {"style": style}
     body = {
-        "contents": [{"parts": [{"text": prompt}]}],
+        "contents": [{"parts": [part]}],
         "generationConfig": {
             "responseModalities": ["AUDIO"],
             "speechConfig": speech,
@@ -985,11 +993,14 @@ def gemini_tts_once(prompt, voice, model, out_wav, api_key, lang=""):
     if not pcm:
         raise RuntimeError(f"Gemini returned no audio: {json.dumps(j)[:300]}")
     tmp = out_wav.with_suffix(".part")
-    with wave.open(str(tmp), "wb") as w:
-        w.setnchannels(1)
-        w.setsampwidth(2)
-        w.setframerate(24000)
-        w.writeframes(pcm)
+    if pcm[:4] == b"RIFF":  # 3.8 models return a ready WAV file, older ones raw samples
+        tmp.write_bytes(pcm)
+    else:
+        with wave.open(str(tmp), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(24000)
+            w.writeframes(pcm)
     tmp.replace(out_wav)
 
 
@@ -1501,7 +1512,12 @@ async def tts_all(steps, meta, work, fake, provider):
     g_models = meta.get("gemini_models") or ([meta["gemini_model"]] if meta.get("gemini_model") else GEMINI_MODELS)
     if isinstance(g_models, str):
         g_models = [g_models]
-    g_style = meta.get("gemini_style", GEMINI_STYLE)
+    own_style = str(meta.get("gemini_style") or "").strip()
+    style_off = own_style.lower() == "off"
+    g_style = "" if style_off else own_style or GEMINI_STYLE
+    g_style_key = "" if style_off else own_style  # default style is not in the cache key: old saved clips stay valid
+    if g_style:  # models that can follow the style go first
+        g_models = sorted(g_models, key=lambda m: not style_model(m))
     g_delay = float(meta.get("gemini_delay", 21))  # free tier: 3 calls per minute per model
     g_batch = max(1, int(meta.get("gemini_batch", 1)))  # questions per Gemini call
     g_dead = set()  # models that hit their daily limit (or do not exist) in this run
@@ -1671,7 +1687,7 @@ async def tts_all(steps, meta, work, fake, provider):
         # language mode is part of the key only when set, so old caches stay valid with "off"; the default "auto"
         # re-voices clips once so the whole video gets the same accent treatment
         lk = "" if str(meta.get("gemini_lang", "hi-IN")).lower() == "off" else "|lang" + str(meta.get("gemini_lang", "hi-IN"))
-        st = (s.get("gwrap") or "") + (g_style or "")
+        st = (s.get("gwrap") or "") + g_style_key
         key = hashlib.md5(f"gemini|{g_voice}|{st}{lk}|{s.get('prep_key') or s['say']}".encode()).hexdigest()
         return work / "audio" / f"{key}.wav"
 
@@ -1682,9 +1698,10 @@ async def tts_all(steps, meta, work, fake, provider):
         text = "\n\n".join(l.get("vsay") or l["say"] for l in lines)  # one paragraph per line: Gemini pauses between paragraphs
         if lines[0].get("gwrap"):
             return lines[0]["gwrap"].replace("{t}", text)
-        return f"{g_style}: {text}" if g_style else text
+        return text
 
     lang_off = {"v": False}
+    style_off_run = {"v": False}
 
     async def gemini_call(prompt, out):
         """One TTS call. Tries the models in order; a per-day 429 moves on to the next model."""
@@ -1715,7 +1732,8 @@ async def tts_all(steps, meta, work, fake, provider):
             while True:
                 try:
                     lang = "" if lang_off["v"] else gemini_lang_code(prompt, meta)
-                    await asyncio.to_thread(gemini_tts_once, prompt, g_voice, model, out, kst["key"], lang)
+                    style = "" if style_off_run["v"] else g_style
+                    await asyncio.to_thread(gemini_tts_once, prompt, g_voice, model, out, kst["key"], lang, style)
                     busy_rounds["n"] = 0
                     await asyncio.sleep(g_delay)
                     return
@@ -1725,6 +1743,10 @@ async def tts_all(steps, meta, work, fake, provider):
                         # this model does not accept languageCode: carry on without it for the rest of the run
                         print(f"  {model}: languageCode not accepted, continuing without it ({body[:100]})", flush=True)
                         lang_off["v"] = True
+                        continue
+                    if code == 400 and style and re.search(r"speech_?metadata|style", body, re.I):
+                        print(f"  {model}: voice style not accepted, continuing without it ({body[:100]})", flush=True)
+                        style_off_run["v"] = True
                         continue
                 except Exception as e:  # network trouble, or the reply had no audio
                     code, body = 0, str(e)

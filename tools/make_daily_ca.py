@@ -52,7 +52,7 @@ MAX_HEADLINES = 90
 
 MODELS = ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]   # tried in order. Shared by make_series.py (JSON maker + checking pass) and make_mega.py (topic bank). Full Flash first for question quality, Lite as spare
 
-# Same look as your other videos. Voice: Gemini (speed 1.15, set by gemini_speed; "rate" is Edge only). Voice name defaults to Kore (meta "gemini_voice").
+# Same look as your other videos. Voice: Gemini (speed 1.15, set by gemini_speed; "rate" is Edge only). Voice name defaults to Puck (meta "gemini_voice").
 META = {
     "subtitle": "SSC, HSSC, हरियाणा पुलिस और सभी परीक्षाओं के लिए",
     "channel": "Target1st",
