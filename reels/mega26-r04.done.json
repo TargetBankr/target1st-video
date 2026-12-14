@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 17 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 4",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 26",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "4/20"
+ },
+ "questions": [
+  {
+   "q": "ऊष्मागतिकी का शून्यवाँ नियम (Zeroth Law of Thermodynamics) किसकी अवधारणा परिभाषित करता है?",
+   "options": [
+    "द्रव्यमान",
+    "कार्य",
+    "दाब",
+    "ताप (Temperature)"
+   ],
+   "answer": "D",
+   "points": [
+    "शून्यवाँ नियम तापीय साम्य (Thermal Equilibrium) पर आधारित है।",
+    "यह नियम ताप की मूल अवधारणा को परिभाषित करता है।",
+    "प्रथम नियम ऊर्जा संरक्षण को परिभाषित करता है।"
+   ],
+   "trick": "शून्यवाँ नियम = ताप की परिभाषा"
+  },
+  {
+   "q": "ऊष्मा विकिरण किस श्रेणी की तरंगें होती हैं?",
+   "options": [
+    "अनुदैर्ध्य तरंगें",
+    "विद्युत चुंबकीय अवरक्त तरंगें",
+    "पराश्रव्य तरंगें",
+    "यांत्रिक तरंगें"
+   ],
+   "answer": "B",
+   "points": [
+    "ऊष्मीय विकिरण अवरक्त (Infrared) विद्युत चुंबकीय तरंगें होती हैं।",
+    "इन्हें गमन के लिए किसी माध्यम की आवश्यकता नहीं होती।",
+    "इनकी तरंगदैर्ध्य दृश्य प्रकाश से अधिक होती है।"
+   ],
+   "trick": "ऊष्मीय विकिरण = इन्फ्रारेड (अवरक्त) तरंगें।"
+  },
+  {
+   "q": "'जो नया आया हो' के लिए एक शब्द है:",
+   "options": [
+    "पुरातन",
+    "नवागंतुक",
+    "प्राचीन",
+    "पूर्ववर्ती"
+   ],
+   "answer": "B",
+   "points": [
+    "नवागंतुक का अर्थ नया आया हुआ व्यक्ति है।",
+    "पुरातन और प्राचीन पुराने समय से जुड़े हैं।",
+    "नव + आगंतुक से नवागंतुक बनता है।"
+   ],
+   "trick": "नया आया हुआ नवागंतुक।"
+  },
+  {
+   "q": "ऊष्मीय विकिरण (Thermal Radiation) किस वेग से गमन करते हैं?",
+   "options": [
+    "प्रकाश के वेग से",
+    "ध्वनि के वेग से",
+    "हवा के वेग से",
+    "अतिसूक्ष्म वेग से"
+   ],
+   "answer": "A",
+   "points": [
+    "ऊष्मीय विकिरण विद्युत चुंबकीय तरंगें होती हैं जो प्रकाश के वेग (3 × 10⁸ m/s) से चलती हैं।",
+    "विकिरण सीधी रेखा में गमन करते हैं।",
+    "इन पर गुरुत्वाकर्षण या हवा की दिशा का प्रभाव नहीं पड़ता।"
+   ],
+   "trick": "विकिरण = प्रकाश की चाल (3 लाख किमी/सेकंड)।"
+  },
+  {
+   "q": "बनावली से प्राप्त मुहरों पर किस पशु का अंकन मिलता है?",
+   "options": [
+    "गैंडा",
+    "बाघ",
+    "यूनिकॉम",
+    "भैंसा"
+   ],
+   "answer": "C",
+   "points": [
+    "बनावली से एक सींग वाले जानवर यानी यूनिकॉम की मुहर मिली है।",
+    "यह सिंधु सभ्यता की धार्मिक मान्यताओं से जुड़ी है।",
+    "यहाँ से स्टेटाइट और तांबे की मुहरें भी मिली हैं।"
+   ],
+   "trick": "एक सींग वाला बनावली"
+  }
+ ]
+}

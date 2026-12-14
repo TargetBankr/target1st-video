@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 17 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 26",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Select the synonym of the word 'CORDIAL'. || सिलेक्ट द सिनोनिम ऑफ the word 'कार्डियल'।",
+   "options": [
+    "Friendly || फ्रेंडली",
+    "Hostile || हॉस्टाइल",
+    "Cold || कोल्ड",
+    "Rude || रूड"
+   ],
+   "answer": "A",
+   "points": [
+    "Cordial means warm and pleasant, matching Friendly. || कार्डियल मीन्स वार्म एंड प्लेजेंट, मैचिंग फ्रेंडली।",
+    "Hostile and Cold are antonyms of Cordial. || हॉस्टाइल एंड कोल्ड आर एंटोनिम्स ऑफ कार्डियल।",
+    "Amicable is also a synonym of Cordial. || एमीकेबल इज ऑल्सो ए सिनोनिम ऑफ कार्डियल।"
+   ],
+   "trick": "Cordial welcome is warm and friendly. || कार्डियल वेलकम इज वार्म एंड फ्रेंडली।"
+  },
+  {
+   "q": "Select the synonym of the word 'LETHARGIC'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'लेथार्जिक'।",
+   "options": [
+    "Energetic || एनर्जेटिक",
+    "Active || एक्टिव",
+    "Lazy || लेज़ी",
+    "Alert || अलर्ट"
+   ],
+   "answer": "C",
+   "points": [
+    "Lethargic means lacking energy, matching Lazy. || लेथार्जिक मीन्स लैकिंग एनर्जी, मैचिंग लेज़ी।",
+    "Active and Energetic are antonyms of Lethargic. || एक्टिव एंड एनर्जेटिक आर एंटोनिम्स ऑफ लेथार्जिक।",
+    "Sluggish is another common synonym for Lethargic. || स्लगिश इज अनदर कॉमन सिनोनिम फॉर लेथार्जिक।"
+   ],
+   "trick": "Lethargic feeling makes you lazy. || लेथार्जिक फीलिंग मेक्स यू लेज़ी।"
+  },
+  {
+   "q": "Choose the correct antonym of the word 'Abundant' || चूज़ द करेक्ट एंटोनिम ऑफ़ द वर्ड 'अबंडेंट'",
+   "options": [
+    "Scarcely || स्कार्सली",
+    "Scarce || स्कार्स",
+    "Scarcity || स्कार्सिटी",
+    "Scarse || स्कार्स"
+   ],
+   "answer": "B",
+   "points": [
+    "Scarce is the correct adjective form acting as the exact antonym of Abundant. || स्कार्स इज़ द करेक्ट एडजेक्टिव फॉर्म एक्टिंग एज़ द एग्जैक्ट एंटोनिम ऑफ़ अबंडेंट.",
+    "Abundant means existing or available in large quantities. || अबंडेंट मींस एक्जिस्टिंग ऑर अवेलेबल इन लार्ज क्वांटिटीज.",
+    "Scarce means insufficient for the demand. || स्कार्स मींस इनसफिशिएंट फॉर द डिमांड."
+   ],
+   "trick": "Abundant (lots) is opposite to Scarce (little). || अबंडेंट (लॉट्स) इज़ अपोजिट टू स्कार्स (लिटिल)."
+  },
+  {
+   "q": "Select the synonym of the word 'TRANSIENT'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'ट्रांजिएंट'।",
+   "options": [
+    "Temporary || टेंपरेरी",
+    "Permanent || परमानेंट",
+    "Everlasting || एवरलास्टिंग",
+    "Constant || कांस्टेंट"
+   ],
+   "answer": "A",
+   "points": [
+    "Transient means lasting for a short time, matching Temporary. || ट्रांजिएंट मीन्स लास्टिंग फॉर ए शॉर्ट टाइम, मैचिंग टेंपरेरी।",
+    "Permanent and Everlasting are antonyms of Transient. || परमानेंट एंड एवरलास्टिंग आर एंटोनिम्स ऑफ ट्रांजिएंट।",
+    "Fleeting is another synonym for Transient. || फ्लीटिंग इज अनदर सिनोनिम फॉर ट्रांजिएंट।"
+   ],
+   "trick": "Transit means moving fast, so transient is temporary. || ट्रांजिट मीन्स मूविंग फास्ट, सो ट्रांजिएंट इज टेंपरेरी।"
+  },
+  {
+   "q": "Select the synonym of the word 'RENOWN'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'रिनौन'।",
+   "options": [
+    "Fame || फेम",
+    "Obscurity || ऑब्स्क्यूरिटी",
+    "Ignorance || इग्नोरेंस",
+    "Anonymity || एनोनिमिटी"
+   ],
+   "answer": "A",
+   "points": [
+    "Renown means state of being famous, matching Fame. || रिनौन मीन्स स्टेट ऑफ बीइंग फेमस, मैचिंग फेम।",
+    "Obscurity and Anonymity are antonyms of Renown. || ऑब्स्क्यूरिटी एंड एनोनिमिटी आर एंटोनिम्स ऑफ रिनौन।",
+    "Renowned means well known or celebrated. || रिनौंड मीन्स वेल नोन ओर सेलिब्रेटेड।"
+   ],
+   "trick": "Renowned people earn huge fame. || रिनौंड पीपल अर्न ह्यूज फेम।"
+  }
+ ]
+}

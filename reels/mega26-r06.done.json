@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 17 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 6",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 26",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "6/20"
+ },
+ "questions": [
+  {
+   "q": "पानीपत का प्रथम युद्ध किसके बीच हुआ था?",
+   "options": [
+    "अकबर और हेमू",
+    "बाबर और इब्राहिम लोदी",
+    "अब्दाली और मराठा",
+    "बाबर और राणा सांगा"
+   ],
+   "answer": "B",
+   "points": [
+    "यह ऐतिहासिक युद्ध बाबर और इब्राहिम लोदी के मध्य हुआ।",
+    "इस युद्ध में तोपखाने का पहली बार बड़े पैमाने पर प्रयोग हुआ।",
+    "बाबर की युद्ध नीति तुलुग्मा पद्धति सफल रही।"
+   ],
+   "trick": "बाबर-लोदी का पहला मुकाबला।"
+  },
+  {
+   "q": "सर्वोच्च न्यायालय में 'विशेष अनुमति याचिका' (SLP) का प्रावधान किस अनुच्छेद में है?",
+   "options": [
+    "अनुच्छेद 134",
+    "अनुच्छेद 132",
+    "अनुच्छेद 133",
+    "अनुच्छेद 136"
+   ],
+   "answer": "D",
+   "points": [
+    "अनुच्छेद 136 में Special Leave Petition (SLP) का प्रावधान है।",
+    "यह सुप्रीम कोर्ट को किसी भी अदालत के फैसले पर अपील सुनने की छूट देता है।",
+    "सैन्य अदालत (Court Martial) पर यह नियम लागू नहीं होता।"
+   ],
+   "trick": "136 = Special Leave Petition।"
+  },
+  {
+   "q": "नारनौल के पास नसीबपुर का ऐतिहासिक युद्ध कब हुआ था?",
+   "options": [
+    "10 जनवरी 1858",
+    "20 अक्टूबर 1857",
+    "5 दिसंबर 1857",
+    "16 नवंबर 1857"
+   ],
+   "answer": "D",
+   "points": [
+    "नसीबपुर का युद्ध 16 नवंबर 1857 को लड़ा गया था।",
+    "यह अंग्रेजों और राव तुलाराम की सेना के बीच हुआ था।",
+    "इस युद्ध में कई क्रांतिकारी शहीद हुए थे।"
+   ],
+   "trick": "16 नवंबर को नसीबपुर की लड़ाई।"
+  },
+  {
+   "q": "भारत के सर्वोच्च न्यायालय के न्यायाधीशों की सेवानिवृत्ति आयु कितनी है?",
+   "options": [
+    "65 वर्ष",
+    "62 वर्ष",
+    "60 वर्ष",
+    "70 वर्ष"
+   ],
+   "answer": "A",
+   "points": [
+    "सर्वोच्च न्यायालय के न्यायाधीश 65 वर्ष की आयु में सेवानिवृत्त होते हैं।",
+    "उच्च न्यायालय के न्यायाधीशों की सेवानिवृत्ति आयु 62 वर्ष होती है।",
+    "न्यायाधीश अपना त्यागपत्र राष्ट्रपति को सौंपते हैं।"
+   ],
+   "trick": "SC = 65 वर्ष, HC = 62 वर्ष।"
+  },
+  {
+   "q": "'धनी' शब्द का सही विलोम क्या है?",
+   "options": [
+    "अमीर",
+    "संपन्न",
+    "धनवान",
+    "निर्धन"
+   ],
+   "answer": "D",
+   "points": [
+    "धनी का अर्थ धन वाला और निर्धन बिना धन का है।",
+    "अमीर, धनवान और संपन्न धनी के समानार्थी हैं।",
+    "निर्- उपसर्ग अभाव को दिखाता है।"
+   ],
+   "trick": "बिना धन वाला निर्धन।"
+  }
+ ]
+}

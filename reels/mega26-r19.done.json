@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Kore",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 17 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 26",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "Select the synonym of the word 'PLAUSIBLE'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'प्लाॉजिबल'।",
+   "options": [
+    "Unbelievable || अनबिलीवेबल",
+    "Improbable || इंप्रोबेबल",
+    "Credible || क्रेडिटबल",
+    "Impossible || इंपॉसिबल"
+   ],
+   "answer": "C",
+   "points": [
+    "Plausible means seeming reasonable, matching Credible. || प्लाॉजिबल मीन्स सीमिंग रीज़नेबल, मैचिंग क्रेडिटबल।",
+    "Unbelievable is the antonym of Plausible. || अनबिलीवेबल इज द एंटोनिम ऑफ प्लाॉजिबल।",
+    "Believable is another simple synonym for Plausible. || बिलीवेबल इज अनदर सिंपल सिनोनिम फॉर प्लाॉजिबल।"
+   ],
+   "trick": "Plausible statement is easily credible. || प्लाॉजिबल स्टेटमेंट इज ईज़िली क्रेडिटबल।"
+  },
+  {
+   "q": "Select the synonym of the word 'TIMID'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'टिमिड'।",
+   "options": [
+    "Bold || बोल्ड",
+    "Brave || ब्रेव",
+    "Shy || शाई",
+    "Confident || कॉन्फिडेंट"
+   ],
+   "answer": "C",
+   "points": [
+    "Timid means showing lack of courage, matching Shy. || टिमिड मीन्स शोइंग लैक ऑफ करेज, मैचिंग शाई।",
+    "Brave and Bold are antonyms of Timid. || ब्रेव एंड बोल्ड आर एंटोनिम्स ऑफ टिमिड।",
+    "Fearful is another synonym of Timid. || फियरफुल इज अनदर सिनोनिम ऑफ टिमिड।"
+   ],
+   "trick": "Timid person is easily shy and fearful. || टिमिड पर्सन इज ईज़िली शाई एंड फियरफुल।"
+  },
+  {
+   "q": "Select the synonym of the word 'IMPECCABLE'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'इम्पेकेबल'।",
+   "options": [
+    "Imperfect || इंपरफेक्ट",
+    "Defective || डिफेक्टिव",
+    "Flawed || फ्लॉड",
+    "Faultless || फॉल्टलेस"
+   ],
+   "answer": "D",
+   "points": [
+    "Impeccable means free from fault, matching Faultless. || इम्पेकेबल मीन्स फ्री फ्रॉम फॉल्ट, मैचिंग फॉल्टलेस।",
+    "Flawed and Imperfect are antonyms of Impeccable. || फ्लॉड एंड इंपरफेक्ट आर एंटोनिम्स ऑफ इम्पेकेबल।",
+    "Perfect performance is called impeccable performance. || परफेक्ट परफॉर्मेंस इज कॉल्ड इम्पेकेबल परफॉर्मेंस।"
+   ],
+   "trick": "Impeccable has zero faults. || इम्पेकेबल हैज़ ज़ीरो फॉल्ट्स।"
+  },
+  {
+   "q": "Select the synonym of the word 'ADVERSITY'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'एडवर्सिटी'।",
+   "options": [
+    "Fortune || फॉर्च्यून",
+    "Prosperity || प्रोस्पेरिटी",
+    "Success || सक्सेस",
+    "Hardship || हार्डशिप"
+   ],
+   "answer": "D",
+   "points": [
+    "Adversity means difficult situation, matching Hardship. || एडवर्सिटी मीन्स डिफिकल्ट सिचुएशन, मैचिंग हार्डशिप।",
+    "Prosperity and Fortune are antonyms of Adversity. || प्रोस्पेरिटी एंड फॉर्च्यून आर एंटोनिम्स ऑफ एडवर्सिटी।",
+    "Misfortune is another synonym of Adversity. || मिसफॉर्च्यून इज अनदर सिनोनिम ऑफ एडवर्सिटी।"
+   ],
+   "trick": "Adverse events bring hardship. || एडवर्स इवेंट्स ब्रिंग हार्डशिप।"
+  },
+  {
+   "q": "Select the synonym of the word 'PRUDENT'. || सिलेक्ट द सिनोनिम ऑफ द वर्ड 'प्रूडेंट'।",
+   "options": [
+    "Careless || केयरलेस",
+    "Reckless || रेकलेस",
+    "Foolish || फूलिश",
+    "Wise || वाइज"
+   ],
+   "answer": "D",
+   "points": [
+    "Prudent means acting with care and thought, matching Wise. || प्रूडेंट मीन्स एक्टिंग विद केयर एंड थॉट, मैचिंग वाइज।",
+    "Reckless and Foolish are antonyms of Prudent. || रेकलेस एंड फूलिश आर एंटोनिम्स ऑफ प्रूडेंट।",
+    "Cautious and Sensible are synonyms of Prudent. || कॉशस एंड सेंसिबल आर सिनोनिम्स ऑफ प्रूडेंट।"
+   ],
+   "trick": "Prudent students make wise decisions. || प्रूडेंट स्टूडेंट्स मेक वाइज डिसीजन।"
+  }
+ ]
+}
