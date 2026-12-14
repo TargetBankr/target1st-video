@@ -50,14 +50,14 @@ TEMPLATES = {
 # Voice mood per block type. NEVER send an English instruction in front of the Hindi text ("say this like a teacher:"):
 # Gemini reads it aloud and switches to an English accent. Two safer ways, both OFF by default, choose with meta
 # "voice_mood": "tags" (one short English tag like [cheerfully] before the line, the way Gemini 3.1 TTS documents it) or
-# "structured" (direction block above a "#### TEXT" marker, the default: it sounded right in the 12 Dec 2026 listening
-# test). Meta "voice_mood": "off" turns moods off. If a clip ever sounds like the instruction is read aloud, set "voice_mood": "off".
+# "structured" (direction block above a "#### TEXT" marker; it sounded right in a listening test but later leaked into the
+# audio). Default is now "off" (plain text, nothing in front of the script). If a clip ever sounds like the instruction is read aloud, use "off".
 # Soft clip edges: Gemini clips end abruptly, which made a "computer disconnecting" click at every cut. Trim with a lower threshold
 # (keeps quiet word endings), fade in 0.04 s, add 0.15 s of silence and fade the end out over 0.25 s (areverse trick, no duration needed).
 TRIM_SOFT = ("silenceremove=start_periods=1:start_threshold=-60dB,areverse,"
              "silenceremove=start_periods=1:start_threshold=-60dB,areverse")
 FADES = ",afade=t=in:d=0.04,apad=pad_dur=0.15,areverse,afade=t=in:d=0.25,areverse"
-DEFAULT_MOOD = "structured"   # chosen (12 Dec 2026); "off" in meta turns moods off
+DEFAULT_MOOD = "off"   # 14 Dec 2026: "structured" made Gemini speak part of the English direction/marker before the script. Plain text only now; "tags"/"structured" in meta stay opt-in.
 MOODS = {   # name: (tag, style words, pace words)
     "excited": ("cheerfully", "energetic, warm and excited", "brisk"),
     "calm": ("warmly", "clear, warm and patient, like a good teacher", "steady"),
@@ -194,7 +194,7 @@ class Intro(Block):
 
     def html(self):
         m, st = self.ctx["meta"], self.ctx["stats"]
-        title = split_pair(m.get("title", ""))[0]
+        title = split_pair(m.get("title", ""))[0].replace("**", "")   # words are split one by one, so **bold** would show as literal stars
         words = title.split()
         ws = "".join(el("span", "w", rich(w, False), 0.25 + i * 0.12, "drop") for i, w in enumerate(words))
         chips = []
