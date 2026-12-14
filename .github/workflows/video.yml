@@ -64,7 +64,7 @@ on:
         description: "Colours and font"
         type: choice
         default: "auto"
-        options: [auto, classic, night, royal]
+        options: [auto, classic, royal, sapphire, card, paper, sunrise, split, bold, omr, night]
       layout:
         description: "Options on question slide"
         type: choice

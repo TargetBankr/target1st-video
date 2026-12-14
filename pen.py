@@ -6,7 +6,10 @@ import math
 import random
 import re
 
-ROTATE = ["royal", "classic", "sapphire"]   # first, middle, last third
+ROTATE = ["royal", "classic", "sapphire"]   # the old fixed order: first, middle, last third
+# Looks a long video may use. Night is left out (dark page: the pen would not show). Each video gets 3 different ones,
+# picked from its title, so a rebuild looks the same but different videos look different.
+POOL = ["classic", "royal", "sapphire", "card", "paper", "sunrise", "split", "bold", "omr"]
 SHARE = (0.30, 0.50)   # part of the text one stroke covers
 DRAW = 0.45    # seconds one pen stroke takes
 LAG = 0.20     # pen starts this long after the word is heard
@@ -68,15 +71,28 @@ def head_line(meta):
     return f"MEGA REVISION PRACTICE SET - {m.group(1)}" if m else ""
 
 
+def looks(meta):
+    """The three looks of a long video. meta "themes": ["card", "paper", "omr"] sets them by hand (1 to 3 names);
+    meta "look": "classic" = the old royal, classic, sapphire; otherwise 3 different looks from POOL, picked by title."""
+    named = [str(x).strip().lower() for x in (meta.get("themes") or []) if str(x).strip().lower() in POOL]
+    if named:
+        return (named * 3)[:3]
+    if str(meta.get("look", "random")).strip().lower() in ("classic", "fixed", "old"):
+        return ROTATE
+    rnd = random.Random("look|" + str(meta.get("title", "")) + "|" + str(meta.get("subtitle", "")))
+    return rnd.sample(POOL, 3)
+
+
 def themes_for(meta, steps, n_questions):
-    """Theme of every step: the three thirds of the video are royal, classic, sapphire."""
-    out, last = [], ROTATE[0]
+    """Theme of every step: the three thirds of the video use the three looks of looks(meta)."""
+    seq = looks(meta)
+    out, last = [], seq[0]
     for s in steps:
         st = s["state"]
         if st["mode"] == "outro":
-            last = ROTATE[-1]
+            last = seq[-1]
         elif st["mode"] not in ("hook", "intro") and st.get("i"):
-            last = ROTATE[min(2, (st["i"] - 1) * 3 // max(1, n_questions))]
+            last = seq[min(2, (st["i"] - 1) * 3 // max(1, n_questions))]
         out.append(last)
     return out
 

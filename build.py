@@ -7,7 +7,7 @@ Usage:
     python build.py questions.json --out output [--limit 2] [--theme night] [--layout grid]
                                     [--format revision] [--tts gemini] [--fake-tts]
 
-theme:  classic | night | royal
+theme:  classic | night | royal | sapphire | card | paper | sunrise | split | bold | omr
 layout: list | grid        (how the 4 options look on the question slide)
 aspect: wide | reel        (wide = 1920x1080 YouTube; reel = 1080x1920 for Instagram, text kept inside Instagram's safe zone,
                             options always stacked, a slide that is too tall is shrunk by itself. Set meta "aspect": "reel"
@@ -175,6 +175,93 @@ THEMES = {
                  "ansfg": "#ffffff", "pt": "#101a33", "wm": "rgba(23,51,107,.08)", "badgebg": "#17336b",
                  "badgefg": "#f1f5fd", "cd": "#17336b", "trickbg": "#dbe6fb", "trickfg": "#14264d",
                  "num": "#17336b", "font": SERIF},
+    # --- 14 Dec 2026: six more looks. Each also has a layout in SKIN below (not only colours). All light, because the
+    # pen strokes of the long videos are drawn with multiply blending and would vanish on a dark page.
+    "card": {"bg": "#eef2f7", "fg": "#0f1b2d", "q": "#14397a", "rule": "#14397a", "ans": "#15803d",
+             "ansfg": "#ffffff", "pt": "#0f1b2d", "wm": "rgba(20,57,122,.06)", "badgebg": "#14397a",
+             "badgefg": "#ffffff", "cd": "#14397a", "trickbg": "#fff8d6", "trickfg": "#4a3b00",
+             "num": "#14397a", "font": SANS, "pen": "#d80000"},
+    "paper": {"bg": "#fffdf5", "fg": "#1b1b3a", "q": "#b3261e", "rule": "#3b4a8a", "ans": "#1f6d3f",
+              "ansfg": "#ffffff", "pt": "#1b1b3a", "wm": "rgba(59,74,138,.07)", "badgebg": "#3b4a8a",
+              "badgefg": "#ffffff", "cd": "#b3261e", "trickbg": "#fff0b8", "trickfg": "#3b2f00",
+              "num": "#b3261e", "font": SERIF, "pen": "#1d4ed8"},
+    "sunrise": {"bg": "#fff3e0", "fg": "#3a1f0b", "q": "#c2410c", "rule": "#c2410c", "ans": "#166534",
+                "ansfg": "#ffffff", "pt": "#3a1f0b", "wm": "rgba(194,65,12,.07)", "badgebg": "#c2410c",
+                "badgefg": "#ffffff", "cd": "#c2410c", "trickbg": "#ffe0a3", "trickfg": "#4a2a00",
+                "num": "#c2410c", "font": SANS, "pen": "#1d4ed8"},
+    "split": {"bg": "#effaf4", "fg": "#0b2e22", "q": "#0f5f45", "rule": "#0f5f45", "ans": "#15803d",
+              "ansfg": "#ffffff", "pt": "#0b2e22", "wm": "rgba(15,95,69,.07)", "badgebg": "#0f5f45",
+              "badgefg": "#ffffff", "cd": "#0f5f45", "trickbg": "#d1f2e1", "trickfg": "#0b3d2c",
+              "num": "#0f5f45", "font": SANS, "pen": "#d80000"},
+    "bold": {"bg": "#ffffff", "fg": "#111827", "q": "#0f766e", "rule": "#0f766e", "ans": "#15803d",
+             "ansfg": "#ffffff", "pt": "#111827", "wm": "rgba(15,118,110,.06)", "badgebg": "#0f766e",
+             "badgefg": "#ffffff", "cd": "#0f766e", "trickbg": "#ccfbf1", "trickfg": "#134e4a",
+             "num": "#0f766e", "font": SANS, "pen": "#d80000"},
+    "omr": {"bg": "#fffef8", "fg": "#1a1a1a", "q": "#7c2d12", "rule": "#1e3a8a", "ans": "#166534",
+            "ansfg": "#ffffff", "pt": "#1a1a1a", "wm": "rgba(30,58,138,.06)", "badgebg": "#1e3a8a",
+            "badgefg": "#ffffff", "cd": "#1e3a8a", "trickbg": "#fef3c7", "trickfg": "#451a03",
+            "num": "#1e3a8a", "font": SERIF, "pen": "#d80000"},
+}
+
+# Layout of the six new looks. "css" applies to wide and reel slides (only looks, no positions); "wide" only to the
+# 1920x1080 slides. Added after every other style so it wins.
+SKIN = {
+    "card": {"css": """
+.head{border:none;background:var(--rule);color:#fff;border-radius:22px}
+.q{background:#fff;border-radius:26px;padding:26px 40px;box-shadow:0 10px 30px rgba(15,30,70,.13)}
+.opt{background:#fff;border:none;border-radius:60px;padding:14px 40px;margin-bottom:16px;box-shadow:0 6px 18px rgba(15,30,70,.12)}
+.opts.grid{gap:20px 26px}.opts.grid .opt{border:none;border-radius:60px;padding:22px 40px;margin:0}
+.ans{border-radius:60px;padding:16px 44px}.pt{background:#fff;border-radius:18px;padding:8px 26px;margin-bottom:10px}
+.opts:not(.grid){width:80%}
+"""},
+    "paper": {"css": """
+body{background:repeating-linear-gradient(to bottom,var(--bg) 0,var(--bg) 71px,#cfe3f5 72px)}
+.head{border:none;border-bottom:6px dashed var(--rule);text-align:left;padding-left:6px}
+.opt{border:none;border-bottom:3px dotted #9aa3c7;border-radius:0;padding:12px 6px}
+.opts.grid .opt{border:none;border-bottom:3px dotted #9aa3c7;border-radius:0;padding:20px 8px}
+.q{text-decoration:none}.trick{border:4px dashed var(--rule)}
+""", "wide": """
+body:before{content:'';position:absolute;left:100px;top:0;bottom:0;width:5px;background:#e0707a;z-index:0}
+"""},
+    "sunrise": {"css": """
+body{background:linear-gradient(135deg,#fff3e0,#ffd9a8)}
+.head{border:none;background:rgba(255,255,255,.7);border-radius:14px;border-left:20px solid var(--rule);text-align:left;padding-left:34px}
+.q{border-left:18px solid var(--q);padding-left:34px}
+.opt{background:rgba(255,255,255,.8);border:none;border-left:16px solid var(--rule);border-radius:12px;padding:14px 30px;margin-bottom:16px}
+.opts.grid .opt{border:none;border-left:16px solid var(--rule);border-radius:12px;padding:22px 30px;margin:0}
+.ans{border-radius:12px}
+.opts:not(.grid){width:80%}
+"""},
+    "split": {"css": """
+.head{border:none;background:var(--rule);color:#fff;border-radius:16px}
+.opt{background:#fff;border:5px solid var(--rule);border-radius:18px;padding:14px 30px;margin-bottom:18px}
+.opts.grid .opt{padding:22px 30px;margin:0}
+""", "wide": """
+.wrap.m-q{display:grid;grid-template-columns:48% 1fr;column-gap:56px;align-items:start}
+.wrap.m-q .head{grid-column:1/-1}
+.wrap.m-q .qn{grid-column:1;grid-row:2}
+.wrap.m-q .q{grid-column:1;grid-row:3;margin-top:28px;font-size:64px;line-height:1.35}
+.wrap.m-q .opts,.wrap.m-q .opts.grid{grid-column:2;grid-row:2/span 3;display:block;margin-top:40px}
+.wrap.m-q .opts.grid .opt{margin-bottom:22px}
+.ringbox.lg{right:auto;left:150px}
+.wrap.m-q .cd,.wrap.m-q .cd.g{left:150px;right:auto;top:790px;width:200px;height:200px;font-size:110px;line-height:168px}
+"""},
+    "bold": {"css": """
+.head{border:none;background:var(--rule);color:#fff}
+.opt{background:#f1f5f9;border:none;border-left:24px solid var(--q);border-radius:6px;padding:14px 32px;margin-bottom:14px}
+.opts.grid .opt{border:none;border-left:24px solid var(--q);border-radius:6px;padding:22px 32px;margin:0}
+.q{font-weight:800}.badge{border-radius:6px}.ans{border-radius:6px}
+.opts:not(.grid){width:80%}
+""", "wide": """
+.head{margin:-40px -150px 0;padding:30px 150px 26px;border-radius:0 0 34px 34px}
+"""},
+    "omr": {"css": """
+body{border:16px double var(--rule)}
+.head{border-left:none;border-right:none;border-top:6px dashed var(--rule);border-bottom:6px dashed var(--rule)}
+.opt{border:none;border-radius:0;padding:12px 4px}
+.opt:before{content:'';display:inline-block;width:.62em;height:.62em;border:6px solid var(--rule);border-radius:50%;margin-right:.45em;vertical-align:-.02em}
+.opts.grid .opt{border:none;border-radius:0;padding:20px 8px;margin:0}
+"""},
 }
 
 CSS = """
@@ -457,7 +544,10 @@ def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
         layout = "list"
     penned = fxm == "long" and bool(meta.get("pen", True))
     theme = st.get("theme") or theme
-    th = dict(THEMES[theme], pen="#1d4ed8" if theme in ("classic", "royal") else "#d80000")
+    th = dict(THEMES[theme])
+    th.setdefault("pen", "#1d4ed8" if theme in ("classic", "royal") else "#d80000")
+    sk = SKIN.get(theme, {})
+    skin_css = sk.get("css", "") + ("" if reel else sk.get("wide", ""))
     vars_css = ":root{" + "".join(f"--{k}:{v};" for k, v in th.items()) + "}"
     sub = f' — {esc(meta["subtitle"])}' if meta.get("subtitle") else ""
     head = f'<div class="head">{esc(meta["title"])}{sub}</div>'
@@ -565,10 +655,10 @@ def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
                     f'<div class="trick"><span class="lbl">ट्रिक</span>{esc(ttxt)}</div>')
     if reel:
         # "fit" is shrunk (CSS zoom) by render_images only when a slide would run into the bottom safe zone
-        return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS_REEL}{CSS_REEL_FX if fx else ""}</style></head>'
-                f'<body><div class="wm">Target1st</div><div class="wrap"><div id="fit">{head}{body}</div></div></body></html>')
-    return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS}{CSS_CHECK}{CSS_QRCTA}{CSS_REEL_FX + CSS_LONG_FX if fx else ""}{pen.CSS_PEN if penned else ""}</style></head>'
-            f'<body><div class="wm">Target1st</div><div class="wrap">{head}{body}</div></body></html>')
+        return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS_REEL}{CSS_REEL_FX if fx else ""}{skin_css}</style></head>'
+                f'<body><div class="wm">Target1st</div><div class="wrap m-{mode}"><div id="fit">{head}{body}</div></div></body></html>')
+    return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS}{CSS_CHECK}{CSS_QRCTA}{CSS_REEL_FX + CSS_LONG_FX if fx else ""}{pen.CSS_PEN if penned else ""}{skin_css}</style></head>'
+            f'<body><div class="wm">Target1st</div><div class="wrap m-{mode}">{head}{body}</div></body></html>')
 
 
 def plan_fillers(meta, n_questions):
