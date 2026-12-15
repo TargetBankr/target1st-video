@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 18 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 27",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "Select the antonym of 'Dull' || सिलेक्ट द एंटोनिम ऑफ़ 'डल'",
+   "options": [
+    "Active || एक्टिव",
+    "Smart || स्मार्ट",
+    "Bright || ब्राइट",
+    "Sharp || शार्प"
+   ],
+   "answer": "C",
+   "points": [
+    "Bright is the standard antonym of dull regarding color or light. || ब्राइट इज़ द स्टैंडर्ड एंटोनिम ऑफ़ डल रिगार्डिंग कलर ऑर लाइट.",
+    "Dull means lacking brightness, vibrancy, or shine. || डल मींस लैकिंग ब्राइटनेस, वाइब्रेंसी, ऑर शाइन.",
+    "Bright means emitting or reflecting much light. || ब्राइट मींस एमिटिंग ऑर रिफ्लेक्टिंग मच लाइट."
+   ],
+   "trick": "Dull light vs Bright light. || डल लाइट वर्सेस ब्राइट लाइट."
+  },
+  {
+   "q": "What is the correct antonym of 'Captive' || वॉट इज़ द करेक्ट एंटोनिम ऑफ़ 'कैप्टिव'",
+   "options": [
+    "Release || रिलीज",
+    "Liberty || लिबर्टी",
+    "Free || फ्री",
+    "Freedom || फ्रीडम"
+   ],
+   "answer": "C",
+   "points": [
+    "Free is an adjective matching the grammatical category of captive. || फ्री इज़ एन एडजेक्टिव मैचिंग द ग्रामेटिकल कैटेगरी ऑफ़ कैप्टिव.",
+    "Captive means imprisoned or confined. || कैप्टिव मींस इम्प्रिजंड ऑर कन्फाइंड.",
+    "Freedom is a noun, so Free is preferred here. || फ्रीडम इज़ ए नाउन, सो फ्री इज़ प्रेफर्ड हियर."
+   ],
+   "trick": "Captive bird vs Free bird. || कैप्टिव बर्ड वर्सेस फ्री बर्ड."
+  },
+  {
+   "q": "Choose the antonym for 'Deep' || चूज़ द एंटोनिम फॉर 'दीप'",
+   "options": [
+    "High || हाई",
+    "Low || लो",
+    "Shallow || शैलो",
+    "Height || हाइट"
+   ],
+   "answer": "C",
+   "points": [
+    "Shallow is the exact antonym for deep water or physical depth. || शैलो इज़ द एग्जैक्ट एंटोनिम फॉर दीप वॉटर ऑर फिजिकल डेप्थ.",
+    "Deep extends far down from the surface. || दीप एक्सटेंड्स फार डाउन फ्रॉम द सरफेस.",
+    "Shallow measures a small distance from top to bottom. || शैलो मेजर्स ए स्मॉल डिस्टेंस फ्रॉम टॉप टू बॉटम."
+   ],
+   "trick": "Deep well vs Shallow well. || दीप वेल वर्सेस शैलो वेल."
+  },
+  {
+   "q": "Find the antonym for 'Famous' || फाइंड द एंटोनिम फॉर 'फेमस'",
+   "options": [
+    "Unknown || अननोन",
+    "Obscure || ऑब्सक्योर",
+    "Noted || नोटेड",
+    "Hidden || हिडन"
+   ],
+   "answer": "B",
+   "points": [
+    "Obscure is the literary antonym for famous, meaning not well known. || ऑब्सक्योर इज़ द लिटररी एंटोनिम फॉर फेमस, मीनिंग नॉट वेल नोन.",
+    "Famous means known about by many people. || फेमस मींस नोन अबाउट बाई मेनी पीपल.",
+    "Obscure means kept from public awareness. || ऑब्सक्योर मींस केप्ट फ्रॉम पब्लिक अवेयरनेस."
+   ],
+   "trick": "Famous actor vs Obscure person. || फेमस एक्टर वर्सेस ऑब्सक्योर पर्सन."
+  },
+  {
+   "q": "Select the antonym of 'Generous' || सिलेक्ट द एंटोनिम ऑफ़ 'जेनेरस'",
+   "options": [
+    "Miserly || माइजरली",
+    "Greedy || ग्रीडी",
+    "Poor || पुअर",
+    "Selfish || सेल्फिश"
+   ],
+   "answer": "A",
+   "points": [
+    "Miserly is the standard antonym for generous in giving resources. || माइजरली इज़ द स्टैंडर्ड एंटोनिम फॉर जेनेरस इन गिविंग रिसोर्सेज.",
+    "Generous means showing a readiness to give more of something. || जेनेरस मींस शोइंग ए रेडीनेस टू गिव मोर ऑफ़ समथिंग.",
+    "Miserly means characteristic of a miser hoarding money. || माइजरली मींस कैरेक्टरिस्टिक ऑफ़ ए माइजर होर्डिंग मनी."
+   ],
+   "trick": "Generous donor vs Miserly person. || जेनेरस डोनर वर्सेस माइजरली पर्सन."
+  }
+ ]
+}

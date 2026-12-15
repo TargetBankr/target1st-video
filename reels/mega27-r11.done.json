@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 18 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 11",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 27",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "11/20"
+ },
+ "questions": [
+  {
+   "q": "ध्वनि की तीव्रता (Loudness) मुख्य रूप से किस पर निर्भर करती है?",
+   "options": [
+    "आयाम (Amplitude)",
+    "आवृत्ति (Frequency)",
+    "तरंगदैर्ध्य (Wavelength)",
+    "चाल (Speed)"
+   ],
+   "answer": "A",
+   "points": [
+    "ध्वनि की प्रबलता या तीव्रता तरंग के आयाम के वर्ग के समानुपाती होती है।",
+    "आयाम जितना अधिक होगा, ध्वनि उतनी ही तेज़ (तेज़ आवाज़) होगी।",
+    "ध्वनि की तीव्रता को डेसिबल इकाई में मापा जाता है।"
+   ],
+   "trick": "तीव्रता/तेज़ आवाज़ = आयाम (Amplitude)।"
+  },
+  {
+   "q": "'प्रशंसा' का सही पर्यायवाची शब्द कौन-सा है?",
+   "options": [
+    "बड़ाई",
+    "निंदा",
+    "बुराई",
+    "अपमान"
+   ],
+   "answer": "A",
+   "points": [
+    "बड़ाई प्रशंसा का सामान्य पर्यायवाची शब्द है।",
+    "निंदा, बुराई और अपमान उल्टे भाव देते हैं।",
+    "प्रशंसा को तारीफ़ और सराहना भी कहते हैं।"
+   ],
+   "trick": "प्रशंसा यानी बढ़ाई।"
+  },
+  {
+   "q": "सम्राट हर्षवर्धन का संबंध हरियाणा के किस स्थान से था?",
+   "options": [
+    "पानीपत",
+    "थानेसर",
+    "कुरुक्षेत्र",
+    "अम्बाला"
+   ],
+   "answer": "B",
+   "points": [
+    "पुष्यभूति वंश के राजा हर्षवर्धन की राजधानी थानेसर थी।",
+    "थानेसर वर्तमान कुरुक्षेत्र जिले में स्थित है।",
+    "बाणभट्ट उनके दरबारी कवि थे।"
+   ],
+   "trick": "वर्धन वंश की शान, थानेसर महान।"
+  },
+  {
+   "q": "ध्वनि की तीव्रता मापने की मानक इकाई क्या है?",
+   "options": [
+    "मीटर (m)",
+    "हर्ट्ज़ (Hz)",
+    "डेसिबल (dB)",
+    "पास्कल (Pa)"
+   ],
+   "answer": "C",
+   "points": [
+    "ध्वनि की तीव्रता का स्तर मापने के लिए डेसिबल (dB) इकाई का उपयोग किया जाता है।",
+    "85 dB से अधिक की ध्वनि लगातार सुनने पर सुनने की क्षमता प्रभावित हो सकती है।",
+    "सामान्य बातचीत का स्तर 30 से 60 dB के बीच होता है।"
+   ],
+   "trick": "ध्वनि स्तर = डेसिबल (dB)।"
+  },
+  {
+   "q": "जल महल हरियाणा के किस जिले में स्थित है?",
+   "options": [
+    "गुरुग्राम",
+    "महेंद्रगढ़",
+    "रीवाड़ी",
+    "नारनौल"
+   ],
+   "answer": "D",
+   "points": [
+    "जल महल नारनौल (महेंद्रगढ़) में स्थित है।",
+    "इसका निर्माण शाहकुली खान ने करवाया था।",
+    "यह एक तालाब के बीच में बनी ऐतिहासिक इमारत है।"
+   ],
+   "trick": "नारनौल का जल महल शाहकुली की देन।"
+  }
+ ]
+}

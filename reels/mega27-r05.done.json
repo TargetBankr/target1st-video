@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 18 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 5",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 27",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "5/20"
+ },
+ "questions": [
+  {
+   "q": "सामान्य ताप और शुष्क वायु में ध्वनि की चाल लगभग कितनी होती है?",
+   "options": [
+    "3 x 10^8 मीटर/सेकंड",
+    "1480 मीटर/सेकंड",
+    "5130 मीटर/सेकंड",
+    "332 मीटर/सेकंड"
+   ],
+   "answer": "D",
+   "points": [
+    "0 डिग्री सेल्सियस पर वायु में ध्वनि की चाल लगभग 331 या 332 मीटर/सेकंड होती है।",
+    "20 डिग्री सेल्सियस पर वायु में ध्वनि की चाल लगभग 343 मीटर/सेकंड होती है।",
+    "जल में ध्वनि की चाल लगभग 1480 मीटर/सेकंड होती है।"
+   ],
+   "trick": "वायु में ध्वनि = 332 मीटर प्रति सेकंड।"
+  },
+  {
+   "q": "मानव कान के लिए श्रव्य ध्वनि (Audible Sound) की आवृत्ति सीमा कितनी होती है?",
+   "options": [
+    "20,000 Hz से अधिक",
+    "20 Hz से कम",
+    "20 Hz से 20,000 Hz",
+    "200 Hz से 50,000 Hz"
+   ],
+   "answer": "C",
+   "points": [
+    "सामान्य मानव कान 20 Hz से 20,000 Hz (20 kHz) तक की आवृत्ति सुन सकते हैं।",
+    "20 Hz से कम आवृत्ति को अवश्रव्य (Infrasonic) कहते हैं।",
+    "20,000 Hz से अधिक आवृत्ति को पराश्रव्य (Ultrasonic) कहते हैं।"
+   ],
+   "trick": "मानव कान की रेंज = 20 से 20 हज़ार हर्ट्ज़।"
+  },
+  {
+   "q": "यदि कोई पंचायत समय से पहले भंग हो जाती है, तो कितने समय में चुनाव अनिवार्य हैं?",
+   "options": [
+    "2 माह",
+    "3 माह",
+    "1 वर्ष",
+    "6 माह"
+   ],
+   "answer": "D",
+   "points": [
+    "विघटन की तिथि से 6 माह के भीतर चुनाव कराने आवश्यक हैं।",
+    "नयी चुनी गई पंचायत केवल बचे हुए समय के लिए काम करती है।",
+    "यदि 6 माह से कम समय शेष हो, तो चुनाव नहीं होते।"
+   ],
+   "trick": "पुनः चुनाव = 6 महीने के भीतर।"
+  },
+  {
+   "q": "'जिसका वर्णन न हो सके' के लिए शब्द है:",
+   "options": [
+    "वर्णनीय",
+    "कथनीय",
+    "स्पष्ट",
+    "अवर्णनीय"
+   ],
+   "answer": "D",
+   "points": [
+    "अवर्णनीय का अर्थ है जिसका वर्णन न किया जा सके।",
+    "वर्णनीय का अर्थ वर्णन करने योग्य होता है।",
+    "अ- उपसर्ग से अर्थ उल्टा हो जाता है।"
+   ],
+   "trick": "न वर्णन होने योग्य अवर्णनीय।"
+  },
+  {
+   "q": "पलवल से 1857 के विद्रोह के मुख्य नेता कौन थे?",
+   "options": [
+    "गणेश सिंह",
+    "धोकल सिंह",
+    "राव तुलाराम",
+    "अहर सिंह"
+   ],
+   "answer": "A",
+   "points": [
+    "पलवल क्षेत्र में 1857 की क्रांति का नेतृत्व गणेश सिंह ने किया था।",
+    "उन्होंने अंग्रेजों के विरुद्ध जनसमर्थन जुटाया था।",
+    "यह पलवल का प्रमुख ऐतिहासिक तथ्य है।"
+   ],
+   "trick": "पलवल के गणेश सिंह नेता।"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 18 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 27",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "What is the antonym of 'Ancient' || वॉट इज़ द एंटोनिम ऑफ़ 'एंशिएंट'",
+   "options": [
+    "Recent || रीसेंट",
+    "Old || ओल्ड",
+    "Past || पास्ट",
+    "Modern || मॉडर्न"
+   ],
+   "answer": "D",
+   "points": [
+    "Modern directly opposes Ancient in terms of historical eras. || मॉडर्न डायरेक्टली अपोजेस एंशिएंट इन टर्म्स ऑफ़ हिस्टोरिकल एराज़.",
+    "Ancient refers to things from the distant past. || एंशिएंट रेफर्स टू थिंग्स फ्रॉम द डिस्टेंट पास्ट.",
+    "Modern refers to contemporary or recent times. || मॉडर्न रेफर्स टू कंटेंपरेरी ऑर रीसेंट टाइम्स."
+   ],
+   "trick": "Ancient history vs Modern age. || एंशिएंट हिस्ट्री वर्सेस मॉडर्न एज."
+  },
+  {
+   "q": "What is the antonym of 'Expand' || वॉट इज़ द एंटोनिम ऑफ़ 'एक्सपैंड'",
+   "options": [
+    "Contract || कॉन्ट्रैक्ट",
+    "Decrease || डिक्रीज",
+    "Compress || कॉम्प्रेस",
+    "Reduce || रिड्यूस"
+   ],
+   "answer": "A",
+   "points": [
+    "Contract is the precise antonym meaning to become smaller. || कॉन्ट्रैक्ट इज़ द प्रसाइज एंटोनिम मीनिंग टू बिकम स्मॉलर.",
+    "Expand means to become larger in size or amount. || एक्सपैंड मींस टू बिकम लार्जर इन साइज ऑर अमाउंट.",
+    "Metals expand when heated and contract when cooled. || मेटल्स एक्सपैंड व्हेन हीटेड एंड कॉन्ट्रैक्ट व्हेन कूल्ड."
+   ],
+   "trick": "Expand means grow, Contract means shrink. || एक्सपैंड मींस ग्रो, कॉन्ट्रैक्ट मींस श्रिंक."
+  },
+  {
+   "q": "Find the exact antonym of 'Brave' || फाइंड द एग्जैक्ट एंटोनिम ऑफ़ 'ब्रेव'",
+   "options": [
+    "Fearful || फियरफुल",
+    "Coward || कावर्ड",
+    "Timid || टिमिड",
+    "Cowardly || कावर्डली"
+   ],
+   "answer": "D",
+   "points": [
+    "Cowardly is an adjective just like brave, making it the best antonym. || कावर्डली इज़ एन एडजेक्टिव जस्ट लाइक ब्रेव, मेकिंग इट द बेस्ट एंटोनिम.",
+    "Brave describes someone ready to face danger. || ब्रेव डिस्क्राइब्स समवन रेडी टू फेस डेंजर.",
+    "Cowardly describes a lack of courage. || कावर्डली डिस्क्राइब्स ए लैक ऑफ़ करेज."
+   ],
+   "trick": "Brave soldier vs Cowardly person. || ब्रेव सोल्जर वर्सेस कावर्डली पर्सन."
+  },
+  {
+   "q": "Choose the correct antonym of 'Folly' || चूज़ द करेक्ट एंटोनिम ऑफ़ 'फॉली'",
+   "options": [
+    "Wisdom || विजडम",
+    "Wit || विट",
+    "Sense || सेंस",
+    "Intelligence || इंटेलिजेंस"
+   ],
+   "answer": "A",
+   "points": [
+    "Wisdom is the exact noun antonym for folly. || विजडम इज़ द एग्जैक्ट नाउन एंटोनिम फॉर फॉली.",
+    "Folly means lack of good sense or foolishness. || फॉली मींस लैक ऑफ़ गुड सेंस ऑर फूलिशनेस.",
+    "Wisdom means the quality of having experience and good judgment. || विजडम मींस द क्वालिटी ऑफ़ हेविंग एक्सपीरियंस एंड गुड जजमेंट."
+   ],
+   "trick": "Folly of youth leads to Wisdom in age. || फॉली ऑफ़ यूथ लीड्स टू विजडम इन एज."
+  },
+  {
+   "q": "Select the antonym for 'Artificial' || सिलेक्ट द एंटोनिम फॉर 'आर्टिफिशियल'",
+   "options": [
+    "False || फॉल्स",
+    "True || ट्रू",
+    "Real || रियल",
+    "Natural || नेचुरल"
+   ],
+   "answer": "D",
+   "points": [
+    "Natural is the direct antonym of Artificial as it means made by nature. || नेचुरल इज़ द डायरेक्ट एंटोनिम ऑफ़ आर्टिफिशियल एज़ इट मींस मेड बाई नेचर.",
+    "Artificial means made or produced by human beings. || आर्टिफिशियल मींस मेड ऑर प्रोड्यूस्ड बाई ह्यूमन बीइंग्स.",
+    "Real and true are opposites of false, not artificial. || रियल एंड ट्रू आर अपोजिट्स ऑफ़ फॉल्स, नॉट आर्टिफिशियल."
+   ],
+   "trick": "Artificial flower vs Natural flower. || आर्टिफिशियल फ्लावर वर्सेस नेचुरल फ्लावर."
+  }
+ ]
+}
