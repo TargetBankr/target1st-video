@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 20 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 29",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Find the antonym for 'Victory' || फाइंड द एंटोनिम फॉर 'विक्ट्री'",
+   "options": [
+    "Defeat || डिफीट",
+    "Loss || लॉस",
+    "Failure || फेलियर",
+    "Surrender || सरेंडर"
+   ],
+   "answer": "A",
+   "points": [
+    "Defeat is the exact noun antonym corresponding to victory. || डिफीट इज़ द एग्जैक्ट नाउन एंटोनिम कॉरेस्पॉन्डिंग टू विक्ट्री.",
+    "Victory means an act of defeating an enemy or opponent. || विक्ट्री मींस एन एक्ट ऑफ़ डिफीटिंग एन एनिमी ऑर अपोनेंट.",
+    "Defeat means an instance of losing something. || डिफीट मींस एन इंस्टेंस ऑफ़ लूजिंग समथिंग."
+   ],
+   "trick": "Victory in war, Defeat in battle. || विक्ट्री इन वॉर, डिफीट इन बैटल."
+  },
+  {
+   "q": "Select the antonym for 'Optimist' || सिलेक्ट द एंटोनिम फॉर 'ऑप्टिमिस्ट'",
+   "options": [
+    "Pessimist || पैसिमिस्ट",
+    "Realist || रियलिस्ट",
+    "Skeptic || स्केप्टिक",
+    "Cynic || सिनिक"
+   ],
+   "answer": "A",
+   "points": [
+    "Pessimist is the direct antonym referring to a negative outlook. || पैसिमिस्ट इज़ द डायरेक्ट एंटोनिम रेफरिंग टू ए नेगेटिव आउटलुक.",
+    "Optimist means a person tends to be hopeful and confident. || ऑप्टिमिस्ट मींस ए पर्सन टेंड्स टू बी होपफुल एंड कॉन्फिडेंट.",
+    "Pessimist means a person tends to see the worst aspect of things. || पैसिमिस्ट मींस ए पर्सन टेंड्स टू सी द वर्स्ट आस्पेक्ट ऑफ़ थिंग्स."
+   ],
+   "trick": "Opti (up) vs Pessi (down). || ऑप्टि (अप) वर्सेस पेस्सी (डाउन)."
+  },
+  {
+   "q": "Choose the antonym of 'Transparent' || चूज़ द एंटोनिम ऑफ़ 'ट्रांसपेरेंट'",
+   "options": [
+    "Cloudy || क्लाउडी",
+    "Opaque || ओपेक",
+    "Dark || डार्क",
+    "Blurry || ब्लरी"
+   ],
+   "answer": "B",
+   "points": [
+    "Opaque is the scientific and exact antonym of transparent. || ओपेक इज़ द साइंटिफिक एंड एग्जैक्ट एंटोनिम ऑफ़ ट्रांसपेरेंट.",
+    "Transparent means allowing light to pass through so objects behind can be distinctly seen. || ट्रांसपेरेंट मींस अलाउइंग लाइट टू पास थ्रू सो ऑब्जेक्ट्स बिहाइंड कैन बी डिस्टिंक्टली सीन.",
+    "Opaque means not able to be seen through; not transparent. || ओपेक मींस नॉट एबल टू बी सीन थ्रू; नॉट ट्रांसपेरेंट."
+   ],
+   "trick": "Transparent glass vs Opaque wall. || ट्रांसपेरेंट ग्लास वर्सेस ओपेक वॉल."
+  },
+  {
+   "q": "Choose the correctly spelt word. || चूज़ द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Receivee || रिसीव",
+    "Recieve || रिसीव",
+    "Receeve || रिसीव",
+    "Receive || रिसीव"
+   ],
+   "answer": "D",
+   "points": [
+    "'Receive' is correct with 'ei' after 'c'. || 'रिसीव' में 'सी' के बाद 'ई-आई' आता है।",
+    "Rule: 'I' before 'E' except after 'C'. || नियम: 'सी' के बाद 'ई' पहले और 'आई' बाद में आता है।",
+    "Deceive and Conceive follow this same rule. || डिसीव और कंसीव भी इसी नियम का पालन करते हैं।"
+   ],
+   "trick": "Remember 'c' takes 'ei' (c + ei). || याद रखें 'सी' के बाद 'ई-आई' आता है।"
+  },
+  {
+   "q": "Choose the antonym for 'Rapid' || चूज़ द एंटोनिम फॉर 'रैपिड'",
+   "options": [
+    "Gradual || ग्रेजुअल",
+    "Sluggish || स्लगीश",
+    "Slow || स्लो",
+    "Late || लेट"
+   ],
+   "answer": "C",
+   "points": [
+    "Slow is the direct and most common antonym of rapid. || स्लो इज़ द डायरेक्ट एंड मोस्ट कॉमन एंटोनिम ऑफ़ रैपिड.",
+    "Rapid means happening in a short time or at a great rate. || रैपिड मींस हैपनिंग इन ए शॉर्ट टाइम ऑर अट ए ग्रेट रेट.",
+    "Slow means moving or operating at a low speed. || स्लो मींस मूविंग ऑर ऑपरेटिंग अट ए लो स्पीड."
+   ],
+   "trick": "Rapid fire vs Slow motion. || रैपिड फायर वर्सेस स्लो मोशन."
+  }
+ ]
+}

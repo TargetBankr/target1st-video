@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 20 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 29",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "What is the antonym of 'Poverty' || वॉट इज़ द एंटोनिम ऑफ़ 'पावर्टी'",
+   "options": [
+    "Luxury || लग्जरी",
+    "Richness || रिचनेस",
+    "Prosperity || प्रॉस्पेरिटी",
+    "Wealth || वेल्थ"
+   ],
+   "answer": "D",
+   "points": [
+    "Wealth is the direct noun antonym for poverty. || वेल्थ इज़ द डायरेक्ट नाउन एंटोनिम फॉर पावर्टी.",
+    "Poverty means the state of being extremely poor. || पावर्टी मींस द स्टेट ऑफ़ बीइंग एक्सट्रीमली पुअर.",
+    "Wealth means an abundance of valuable possessions or money. || वेल्थ मींस एन एबंडेंस ऑफ़ वैल्युएबल पोजेसशंस ऑर मनी."
+   ],
+   "trick": "Poverty line vs Wealth accumulation. || पावर्टी लाइन वर्सेस वेल्थ एक्युमलेशन."
+  },
+  {
+   "q": "Find the antonym of 'Quiet' || फाइंड द एंटोनिम ऑफ़ 'क्वाइट'",
+   "options": [
+    "Loud || लाउड",
+    "Rough || रफ",
+    "Active || एक्टिव",
+    "Noisy || नॉइजी"
+   ],
+   "answer": "D",
+   "points": [
+    "Noisy is the exact adjective antonym for quiet. || नॉइजी इज़ द एग्जैक्ट एडजेक्टिव एंटोनिम फॉर क्वाइट.",
+    "Quiet means making little or no noise. || क्वाइट मींस मेकिंग लिटिल ऑर नो नॉइज.",
+    "Noisy means making a lot of noise or clamor. || नॉइजी मींस मेकिंग ए लॉट ऑफ़ नॉइज ऑर क्लेमोर."
+   ],
+   "trick": "Quiet room vs Noisy street. || क्वाइट रूम वर्सेस नॉइजी स्ट्रीट."
+  },
+  {
+   "q": "Choose the antonym of 'Nadir' || चूज़ द एंटोनिम ऑफ़ 'नादिर'",
+   "options": [
+    "Apex || एपिक्स",
+    "Peak || पीक",
+    "Top || टॉप",
+    "Zenith || ज़ेनित"
+   ],
+   "answer": "D",
+   "points": [
+    "Zenith is the technical exact antonym of nadir. || ज़ेनित इज़ द टेक्निकल एग्जैक्ट एंटोनिम ऑफ़ नादिर.",
+    "Nadir means the lowest point in the fortunes of a person or organization. || नादिर मींस द लोवेस्ट पॉइंट इन द फॉर्च्यून्स ऑफ़ ए पर्सन ऑर ऑर्गेनाइजेशन.",
+    "Zenith means the time at which something is most powerful or successful. || ज़ेनित मींस द टाइम अट व्हिच समथिंग इज़ मोस्ट पावरफुल ऑर सक्सेसफुल."
+   ],
+   "trick": "Nadir is bottom, Zenith is top. || नादिर इज़ बॉटम, ज़ेनित इज़ टॉप."
+  },
+  {
+   "q": "What is the antonym of 'Temporary' || वॉट इज़ द एंटोनिम ऑफ़ 'टेम्परेरी'",
+   "options": [
+    "Eternal || इटरनल",
+    "Everlasting || एवरलास्टिंग",
+    "Permanent || परमानेंट",
+    "Fixed || फिक्सड"
+   ],
+   "answer": "C",
+   "points": [
+    "Permanent is the standard direct antonym of temporary. || परमानेंट इज़ द स्टैंडर्ड डायरेक्ट एंटोनिम ऑफ़ टेम्परेरी.",
+    "Temporary means lasting for only a limited period of time. || टेम्परेरी मींस लास्टिंग फॉर ओनली ए लिमिटेड पीरियड ऑफ़ टाइम.",
+    "Permanent means lasting or intended to last indefinitely. || परमानेंट मींस लास्टिंग ऑर इंटेंडेड टू लास्ट इंडेफिनिटली."
+   ],
+   "trick": "Temporary job vs Permanent job. || टेम्परेरी जॉब वर्सेस परमानेंट जॉब."
+  },
+  {
+   "q": "Select the antonym of 'Sincere' || सिलेक्ट द एंटोनिम ऑफ़ 'सिंसियर'",
+   "options": [
+    "Insincere || इन्सिंसियर",
+    "False || फॉल्स",
+    "Fake || फेक",
+    "Dishonest || डिसऑनेस्ट"
+   ],
+   "answer": "A",
+   "points": [
+    "Insincere uses the prefix in- to form the exact antonym. || इन्सिंसियर यूज़ेज द प्रिफिक्स इन- टू फॉर्म द एग्जैक्ट एंटोनिम.",
+    "Sincere means free from pretense or deceit. || सिंसियर मींस फ्री फ्रॉम प्रिटेंस ऑर डिसीट.",
+    "Insincere means not expressing genuine feelings. || इन्सिंसियर मींस नॉट एक्सप्रेसिंग जेन्युइन फीलिंग्स."
+   ],
+   "trick": "Sincere add prefix in- to make Insincere. || सिंसियर ऐड प्रिफिक्स इन- टू मेक इन्सिंसियर."
+  }
+ ]
+}
