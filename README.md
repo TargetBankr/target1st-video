@@ -18,6 +18,8 @@ Uploading a `.done.json` file starts **2 · Build video + reels + stories** by i
 
 The reel/story promo (QR slide, voice line, caption line, hashtags) follows the video's exam: HARTRON, SSC, current affairs or Haryana Group D, read from the title (or set meta `exam`, e.g. `"exam": "HARTRON DEO"`). The QR codes come from the video's own QR links; the built-in Group D QR pictures are only used on Group D videos. No QR link for another exam = the promo is skipped (the log says so).
 
+Hindi questions show a small English line under the question and options. The build translates them with the Gemini keys (screen only, the voice stays Hindi); if Gemini fails the video is built in Hindi only. To turn it off for a video set meta `"english": false`. You can also write your own with `"q_en"` and `"options_en"` (4 texts) on a question.
+
 Old JSONs that don't have the switch only make the YouTube video. If you want reels from an old JSON, use Actions > **Extra · Make reels from an old JSON**.
 
 ## 3 · Post to Instagram

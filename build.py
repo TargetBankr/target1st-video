@@ -363,6 +363,38 @@ CSS_LONG_FX = """
 """
 
 
+# Small English line under the Hindi question and options (fields "q_en" / "options_en", filled by add_english()).
+CSS_EN = """
+.en{display:block;font-family:'Noto Sans','FreeSans',sans-serif;font-weight:500;font-style:normal;color:var(--fg);opacity:.72;text-decoration:none}
+.q .en{font-size:.6em;line-height:1.3;margin-top:8px}
+.opt .en,.ans .en{font-size:.6em;line-height:1.25;margin-top:3px}
+.ans .en{color:var(--ansfg);opacity:.85}
+.opts:not(.grid) .opt .en.in{display:inline;margin-left:.6em;font-size:.56em}
+body.tight .q .en{font-size:.5em;margin-top:4px}
+body.tight .opt .en{font-size:.5em;margin-top:0}
+body.tight .opts:not(.grid) .opt{padding-top:7px;padding-bottom:7px;margin-bottom:8px}
+body.tight .q{margin-top:10px !important}
+body.tighter .opt .en{display:none}
+"""
+# if the English makes a wide slide too tall it gets smaller first, and the option English goes last
+FIT_EN_JS = """<script>(function(){var w=document.querySelector('.wrap');
+function tall(){return w.offsetTop+w.offsetHeight>1072}
+if(tall())document.body.classList.add('tight');
+if(tall())document.body.classList.add('tighter');})()</script>"""
+
+
+def en_html(text, inline=False):
+    return f'<span class="en{" in" if inline else ""}">{esc(text)}</span>' if text else ""
+
+
+def opt_en(q, k):
+    o = q.get("options_en") or []
+    if len(o) != 4:
+        return ""
+    t = split_pipes(o[k])[0].strip()
+    return "" if t.casefold() == str(q["options"][k]).strip().casefold() else t   # "1857" needs no second copy
+
+
 def ring_html(show, num="", cls=""):
     """Countdown ring (SVG arc that fx.py shrinks frame by frame). show=False keeps its space but hides it."""
     c = 2 * 3.141592653589793 * RING_R
@@ -613,18 +645,19 @@ def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
                 f'<div class="rc">{rows}</div>')
     elif mode == "q":
         q = qs[st["i"] - 1]
+        qen = en_html(q.get("q_en"))
         if fxm == "reel":
             body = (f'<div class="q kw" style="--hl:var(--q)"><div class="qn">प्रश्न {st["i"]} / {len(qs)}</div>'
-                    f'<br>{st["i"]}. {kw(q["q"], "q")}</div>')
+                    f'<br>{st["i"]}. {kw(q["q"], "q")}{qen}</div>')
         elif fxm == "long":
             body = (f'<div class="qn">प्रश्न {st["i"]} / {len(qs)}</div>'
-                    f'<div class="q" style="margin-top:14px">{st["i"]}. {kw(q["q"], "q") if penned else esc(q["q"])}</div>')
+                    f'<div class="q" style="margin-top:14px">{st["i"]}. {kw(q["q"], "q") if penned else esc(q["q"])}{qen}</div>')
         else:
-            body = f'<div class="q">{st["i"]}. {esc(q["q"])}</div>'
+            body = f'<div class="q">{st["i"]}. {esc(q["q"])}{qen}</div>'
         if st.get("opts"):
             cls = "opts grid" if layout == "grid" else "opts"
             body += f'<div class="{cls}">' + "".join(
-                f'<div class="opt" data-o="{k}"{_plain_mark(q, st, k, fx)}>{l}) {esc(t)}</div>'
+                f'<div class="opt" data-o="{k}"{_plain_mark(q, st, k, fx)}>{l}) {esc(t)}{en_html(opt_en(q, k), layout != "grid" and not reel)}</div>'
                 for k, (l, t) in enumerate(zip("ABCD", q["options"]))
             ) + "</div>"
         if fx and st.get("rb"):
@@ -636,7 +669,7 @@ def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
         ans = q["answer"].strip().upper()
         idx = "ABCD".index(ans)
         body = (f'<div class="badge">प्रश्न {st["i"]}</div>'
-                f'<div class="ans">{CHECK}<span>सही उत्तर: {ans}) {esc(q["options"][idx])}</span></div>'
+                f'<div class="ans">{CHECK}<span>सही उत्तर: {ans}) {esc(q["options"][idx])}{en_html(opt_en(q, idx))}</span></div>'
                 '<div class="pts">')
         for k, p in enumerate(q["points"][: st["pts"]], 1):
             txt = norm_point(p)["show"]
@@ -656,10 +689,10 @@ def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
                     f'<div class="trick"><span class="lbl">ट्रिक</span>{esc(ttxt)}</div>')
     if reel:
         # "fit" is shrunk (CSS zoom) by render_images only when a slide would run into the bottom safe zone
-        return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS_REEL}{CSS_REEL_FX if fx else ""}{skin_css}</style></head>'
+        return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS_REEL}{CSS_REEL_FX if fx else ""}{skin_css}{CSS_EN}</style></head>'
                 f'<body><div class="wm">Target1st</div><div class="wrap m-{mode}"><div id="fit">{head}{body}</div></div></body></html>')
-    return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS}{CSS_CHECK}{CSS_QRCTA}{CSS_REEL_FX + CSS_LONG_FX if fx else ""}{pen.CSS_PEN if penned else ""}{skin_css}</style></head>'
-            f'<body><div class="wm">Target1st</div><div class="wrap m-{mode}">{head}{body}</div></body></html>')
+    return (f'<html><head><meta charset="utf-8"><style>{vars_css}{CSS}{CSS_CHECK}{CSS_QRCTA}{CSS_REEL_FX + CSS_LONG_FX if fx else ""}{pen.CSS_PEN if penned else ""}{skin_css}{CSS_EN}</style></head>'
+            f'<body><div class="wm">Target1st</div><div class="wrap m-{mode}">{head}{body}</div>{FIT_EN_JS if 'class="en' in body else ""}</body></html>')
 
 
 def plan_fillers(meta, n_questions):
@@ -1270,6 +1303,80 @@ def speech_prep(steps, meta, work, api_key, call=None):
         if out != src and shown < 40:
             print(f"    prep: {src[:60]}  ->  {out[:80]}", flush=True)
             shown += 1
+
+
+# ---- English under the Hindi ---------------------------------------------------------------------------------------
+# Every Hindi question that has no "q_en" / "options_en" yet is translated here by a Gemini TEXT model, so it works
+# the same for PDF-tool, series and mega JSONs. Screen only, the voice never reads it. meta "english": false = off.
+# Any failure: the video is built in Hindi only, as before.
+def _en_ok(out):
+    if not isinstance(out, dict):
+        return False
+    qe, oe = out.get("q"), out.get("o")
+    if not (isinstance(qe, str) and qe.strip() and isinstance(oe, list) and len(oe) == 4):
+        return False
+    return all(isinstance(x, str) and x.strip() and not _DEV.search(x) for x in [qe] + oe)
+
+
+def add_english(qs, meta, work, call=None):
+    if not meta.get("english", True):
+        for q in qs:
+            q.pop("q_en", None), q.pop("options_en", None)
+        return
+    call = call or gemini_text_once
+    cache_f = work / "audio" / "_en_cache.json"
+    try:
+        cache = json.loads(cache_f.read_text(encoding="utf-8"))
+    except Exception:
+        cache = {}
+    ck = lambda q: hashlib.md5(json.dumps([q["q"], q["options"]], ensure_ascii=False).encode()).hexdigest()
+    need = [q for q in qs if _DEV.search(str(q["q"])) and not q.get("q_en")]
+    if not need:
+        return
+    keys = list(dict.fromkeys(v for v in (os.environ.get("GEMINI_API_KEY" + (f"_{n}" if n > 1 else ""), "").strip()
+                                          for n in range(1, 6)) if v))
+    todo = [q for q in need if ck(q) not in cache] if keys else []
+    if not keys:
+        print("English line: no Gemini key, only translations already in the cache are used", flush=True)
+    models = list(SPEECH_PREP_MODELS)
+    t0 = time.time()
+    for a in range(0, len(todo), 25):
+        chunk = todo[a:a + 25]
+        prompt = ("Translate these Indian government-exam MCQs from Hindi into short, natural exam English (the way "
+                  "a bilingual HSSC/SSC paper prints them). Use standard English spellings of names and places. "
+                  "Keep the order of the options. Numbers and abbreviations stay as they are. If the question is about "
+                  "a Hindi word or Hindi grammar, keep that word in Roman letters. No Devanagari in the answer.\n"
+                  "Input is a JSON object id -> {q, o}. Return a JSON object with the same ids -> {\"q\": \"...\", "
+                  "\"o\": [4 strings]}.\n\n"
+                  + json.dumps({str(i): {"q": q["q"], "o": q["options"]} for i, q in enumerate(chunk)}, ensure_ascii=False))
+        res = None
+        for model, key in [(m, k) for m in models for k in keys]:
+            if time.time() - t0 > 300:
+                break
+            try:
+                res = call(prompt, model, key)
+                if isinstance(res, dict):
+                    print(f"English line: {len(chunk)} question(s) translated by {model}", flush=True)
+                    break
+                res = None
+            except Exception as e:
+                res = None
+                print(f"English line: {model} failed ({str(e)[:120]})", flush=True)
+        for i, q in enumerate(chunk):
+            out = (res or {}).get(str(i))
+            if _en_ok(out):
+                cache[ck(q)] = out
+    try:
+        cache_f.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+    except OSError:
+        pass
+    done = 0
+    for q in need:
+        out = cache.get(ck(q))
+        if out:
+            q["q_en"], q["options_en"] = out["q"].strip(), [x.strip() for x in out["o"]]
+            done += 1
+    print(f"English line: {done} of {len(need)} Hindi question(s) have English", flush=True)
 
 
 def line_weight(text):
@@ -2239,6 +2346,10 @@ def main():
         (work / d).mkdir(parents=True, exist_ok=True)
 
     print(f"{len(qs)} questions, {len(steps)} steps | theme={theme} layout={'list (reel)' if aspect == 'reel' else layout} format={fmt} aspect={aspect} tts={provider}")
+    try:
+        add_english(qs, meta, work)
+    except Exception as e:
+        print(f"WARNING: English line skipped ({str(e)[:160]})", flush=True)
     asyncio.run(tts_all(steps, meta, work, a.fake_tts, provider))
     # Gemini has no speed setting: speed it up here (pitch is preserved by atempo, valid range 0.5-2.0)
     speed = float(meta.get("gemini_speed", 1.3)) if provider == "gemini" and not a.fake_tts else 1.0
