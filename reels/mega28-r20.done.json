@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 19 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 28",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Choose the antonym for 'Joyful' || चूज़ द एंटोनिम फॉर 'जॉयफुल'",
+   "options": [
+    "Sad || सैड",
+    "Sorrowful || सॉरोफुल",
+    "Gloomy || ग्लूमी",
+    "Depressed || डिप्रेस्ड"
+   ],
+   "answer": "B",
+   "points": [
+    "Sorrowful matches the exact suffix adjective form of joyful. || सॉरोफुल मैचेस द एग्जैक्ट सफिक्स एडजेक्टिव फॉर्म ऑफ़ जॉयफुल.",
+    "Joyful means feeling, expressing, or causing great pleasure. || जॉयफुल मींस फीलिंग, एक्सप्रेसिंग, ऑर कॉजिंग ग्रेट प्लेजर.",
+    "Sorrowful means feeling or showing grief. || सॉरोफुल मींस फीलिंग ऑर शोइंग ग्रीफ."
+   ],
+   "trick": "Joyful ends with -ful, Sorrowful also ends with -ful. || जॉयफुल एंड्स विद -फुल, सॉरोफुल ऑल्सो एंड्स विद -फुल."
+  },
+  {
+   "q": "What is the antonym of 'Legal' || वॉट इज़ द एंटोनिम ऑफ़ 'लीगल'",
+   "options": [
+    "Unlawful || अनलॉफुल",
+    "Illegitimate || इलेजिमेट",
+    "Illegal || इललीगल",
+    "Improper || इम्प्रॉपर"
+   ],
+   "answer": "C",
+   "points": [
+    "Illegal is formed with the prefix il- matching legal directly. || इललीगल इज़ फॉर्मड विद द प्रिफिक्स इल- मैचिंग लीगल डायरेक्टली.",
+    "Legal means permitted by law. || लीगल मींस परमिटेड बाई लॉ.",
+    "Illegal means contrary to or forbidden by law. || इललीगल मींस कॉन्ट्ररी टू ऑर फॉरबिडन बाई लॉ."
+   ],
+   "trick": "Legal add prefix il- to make Illegal. || लीगल ऐड प्रिफिक्स इल- टू मेक इललीगल."
+  },
+  {
+   "q": "Find the antonym for 'Major' || फाइंड द एंटोनिम फॉर 'मेजर'",
+   "options": [
+    "Small || स्मॉल",
+    "Little || लिटिल",
+    "Low || लो",
+    "Minor || माइनर"
+   ],
+   "answer": "D",
+   "points": [
+    "Minor is the exact antonym of major in importance or size. || माइनर इज़ द एग्जैक्ट एंटोनिम ऑफ़ मेजर इन इम्पोर्टेंस ऑर साइज.",
+    "Major means important, serious, or significant. || मेजर मींस इम्पोर्टेंस, सीरियस, ऑर सिग्निफिकेंट.",
+    "Minor means lesser in importance, seriousness, or significance. || माइनर मींस लेसर इन इम्पोर्टेंस, सीरियसनेस, ऑर सिग्निफिकेंस."
+   ],
+   "trick": "Major degree vs Minor degree. || मेजर डिग्री वर्सेस माइनर डिग्री."
+  },
+  {
+   "q": "Find the antonym for 'Guilty' || फाइंड द एंटोनिम फॉर 'गिल्टी'",
+   "options": [
+    "Clear || क्लियर",
+    "Clean || क्लीन",
+    "Innocent || इनोसेंट",
+    "Right || राइट"
+   ],
+   "answer": "C",
+   "points": [
+    "Innocent is the legal and direct antonym of guilty. || इनोसेंट इज़ द लीगल एंड डायरेक्ट एंटोनिम ऑफ़ गिल्टी.",
+    "Guilty means responsible for a specified wrongdoing. || गिल्टी मींस रिस्पांसिबल फॉर ए स्पेसिफाइड रॉन्गडoing.",
+    "Innocent means not guilty of a crime or offense. || इनोसेंट मींस नॉट गिल्टी ऑफ़ ए क्राइम ऑर ऑफेंस."
+   ],
+   "trick": "Guilty verdict vs Innocent verdict. || गिल्टी वर्डिक्ट वर्सेस इनोसेंट वर्डिक्ट."
+  },
+  {
+   "q": "What is the antonym of 'Grief' || वॉट इज़ द एंटोनिम ऑफ़ 'ग्रीफ'",
+   "options": [
+    "Joy || जॉय",
+    "Happiness || हैप्पीनेस",
+    "Pleasure || प्लेजर",
+    "Delight || डिलाइट"
+   ],
+   "answer": "A",
+   "points": [
+    "Joy is the direct and most common antonym of grief. || जॉय इज़ द डायरेक्ट एंड मोस्ट कॉमन एंटोनिम ऑफ़ ग्रीफ.",
+    "Grief is deep sorrow, especially caused by someone's death. || ग्रीफ इज़ दीप सॉरो, स्पेशली कॉज्ड बाई समवनस डेथ.",
+    "Joy is a feeling of great pleasure and happiness. || जॉय इज़ ए फीलिंग ऑफ़ ग्रेट प्लेजर एंड हैप्पीनेस."
+   ],
+   "trick": "Grief brings tears, Joy brings smiles. || ग्रीफ ब्रिंग्स टियर्स, जॉय ब्रिंग्स स्माइल्स."
+  }
+ ]
+}

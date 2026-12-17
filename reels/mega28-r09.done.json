@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 19 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 9",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 28",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "9/20"
+ },
+ "questions": [
+  {
+   "q": "पराध्वनिक विमानों (Supersonic Aircraft) की चाल मापने के लिए किस संख्या का प्रयोग किया जाता है?",
+   "options": [
+    "एवोगैड्रो संख्या (Avogadro Number)",
+    "रेनॉल्ड संख्या (Reynolds Number)",
+    "मैक संख्या (Mach Number)",
+    "ऑक्टेन संख्या (Octane Number)"
+   ],
+   "answer": "C",
+   "points": [
+    "मैक संख्या वस्तु की चाल और ध्वनि की चाल का अनुपात होती है।",
+    "यदि मैक संख्या 1 से अधिक हो तो चाल पराध्वनिक (Supersonic) कहलाती है।",
+    "यदि मैक संख्या 5 से अधिक हो तो चाल अतिपराध्वनिक (Hypersonic) कहलाती है।"
+   ],
+   "trick": "ध्वनि से तेज़ उड़ना = मैक संख्या (Mach Number)।"
+  },
+  {
+   "q": "राष्ट्रीय अनुसूचित जाति आयोग (NCSC) का गठन किस अनुच्छेद के तहत किया गया है?",
+   "options": [
+    "अनुच्छेद 340",
+    "अनुच्छेद 338A",
+    "अनुच्छेद 338B",
+    "अनुच्छेद 338"
+   ],
+   "answer": "D",
+   "points": [
+    "अनुच्छेद 338 राष्ट्रीय अनुसूचित जाति आयोग का प्रावधान करता है।",
+    "89वें संशोधन 2003 द्वारा SC और ST के लिए अलग आयोग बनाए गए।",
+    "यह आयोग सामाजिक न्याय और अधिकारिता मंत्रालय के तहत काम करता है।"
+   ],
+   "trick": "338 = अनुसूचित जाति (SC) आयोग।"
+  },
+  {
+   "q": "संघ लोक सेवा आयोग (UPSC) का प्रावधान संविधान के किस अनुच्छेद में है?",
+   "options": [
+    "अनुच्छेद 320",
+    "अनुच्छेद 315",
+    "अनुच्छेद 324",
+    "अनुच्छेद 148"
+   ],
+   "answer": "B",
+   "points": [
+    "अनुच्छेद 315 केंद्र के लिए UPSC और राज्यों के लिए SPSC का प्रावधान करता है।",
+    "अनुच्छेद 320 में लोक सेवा आयोगों के कार्यों का वर्णन है।",
+    "UPSC संविधान के भाग 14 में शामिल है।"
+   ],
+   "trick": "315 = 315 पर अफसर बनाने का आयोग।"
+  },
+  {
+   "q": "ब्रिटिश भारत में 1926 में स्थापित लोक सेवा आयोग के प्रथम अध्यक्ष कौन थे?",
+   "options": [
+    "सर रॉस बार्कर",
+    "डेविड पेट्री",
+    "एफ. डब्लू. रॉबर्टसन",
+    "एच. के. कृपलानी"
+   ],
+   "answer": "A",
+   "points": [
+    "सर रॉस बार्कर वर्ष 1926 में बने लोक सेवा आयोग के प्रथम अध्यक्ष थे।",
+    "इस आयोग की स्थापना ली आयोग (Lee Commission) की सिफारिश पर हुई थी।",
+    "1935 के अधिनियम के तहत इसे 'संघीय लोक सेवा आयोग' नाम दिया गया।"
+   ],
+   "trick": "बार्कर = शुरुआत करने वाले पहले ब्रिटिश अध्यक्ष।"
+  },
+  {
+   "q": "नगर निगम के प्रमुख या अध्यक्ष को सामान्यतः क्या कहा जाता है?",
+   "options": [
+    "चेयरमैन",
+    "सरपंच",
+    "महापौर (मेयर)",
+    "कमिशनर"
+   ],
+   "answer": "C",
+   "points": [
+    "बड़े शहरों के नगर निगम प्रमुख को महापौर या मेयर कहते हैं।",
+    "मेयर शहर का प्रथम नागरिक माना जाता है।",
+    "नगरपालिका परिषद के प्रमुख को अध्यक्ष कहते हैं।"
+   ],
+   "trick": "नगर निगम प्रमुख = महापौर (मेयर)।"
+  }
+ ]
+}

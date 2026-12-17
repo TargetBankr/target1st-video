@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 19 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 28",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "Select the antonym of 'Knowledge' || सिलेक्ट द एंटोनिम ऑफ़ 'नॉलेज'",
+   "options": [
+    "Dullness || डलनेस",
+    "Foolishness || फूलिशनेस",
+    "Ignorance || इग्नोरेंस",
+    "Darkness || डार्कनेस"
+   ],
+   "answer": "C",
+   "points": [
+    "Ignorance is the exact noun antonym for knowledge. || इग्नोरेंस इज़ द एग्जैक्ट नाउन एंटोनिम फॉर नॉलेज.",
+    "Knowledge means facts, information, and skills acquired. || नॉलेज मींस फैक्ट्स, इंफॉर्मेशन, एंड स्किल्स एक्वायर्ड.",
+    "Ignorance means lack of knowledge or information. || इग्नोरेंस मींस लैक ऑफ़ नॉलेज ऑर इंफॉर्मेशन."
+   ],
+   "trick": "Knowledge cures Ignorance. || नॉलेज क्योरस इग्नोरेंस."
+  },
+  {
+   "q": "Choose the antonym of 'Hostile' || चूज़ द एंटोनिम ऑफ़ 'हॉस्टाइल'",
+   "options": [
+    "Affectionate || अफेक्शनट",
+    "Kind || काइंड",
+    "Friendly || फ्रेंडली",
+    "Gentle || जेंटल"
+   ],
+   "answer": "C",
+   "points": [
+    "Friendly is the precise antonym meaning showing benevolent feelings. || फ्रेंडली इज़ द प्रसाइज एंटोनिम मीनिंग शोइंग बेनेवोलेंट फीलिंग्स.",
+    "Hostile means unfriendly or antagonistic. || हॉस्टाइल मींस अनफ्रेंडली ऑर एंटागोनिस्टिक.",
+    "Friendly describes a kind and pleasant disposition. || फ्रेंडली डिस्क्राइब्स ए काइंड एंड प्लीजेंट डिस्पोजिशन."
+   ],
+   "trick": "Hostile army vs Friendly nation. || हॉस्टाइल आर्मी वर्सेस फ्रेंडली नेशन."
+  },
+  {
+   "q": "Find the antonym of 'Inferior' || फाइंड द एंटोनिम ऑफ़ 'इन्फीरियर'",
+   "options": [
+    "Superior || सुपीरियर",
+    "Upper || अपर",
+    "Senior || सीनियर",
+    "Major || मेजर"
+   ],
+   "answer": "A",
+   "points": [
+    "Superior is the exact antonym of inferior in rank or quality. || सुपीरियर इज़ द एग्जैक्ट एंटोनिम ऑफ़ इन्फीरियर इन रैंक ऑर क्वालिटी.",
+    "Inferior means lower in rank, status, or quality. || इन्फीरियर मींस लोअर इन रैंक, स्टेटस, ऑर क्वालिटी.",
+    "Superior means higher in rank, status, or quality. || सुपीरियर मींस हायर इन रैंक, स्टेटस, ऑर क्वालिटी."
+   ],
+   "trick": "Inferior quality vs Superior quality. || इन्फीरियर क्वालिटी वर्सेस सुपीरियर क्वालिटी."
+  },
+  {
+   "q": "Select the antonym for 'Humble' || सिलेक्ट द एंटोनिम फॉर 'हंबल'",
+   "options": [
+    "Proud || प्राउड",
+    "Arrogant || एरोगेंट",
+    "Brave || ब्रेव",
+    "Boastful || बोस्टफुल"
+   ],
+   "answer": "B",
+   "points": [
+    "Arrogant is the exact antonym representing excessive pride. || एरोगेंट इज़ द एग्जैक्ट एंटोनिम रिप्रेजेंटिंग एक्सेसिव प्राइड.",
+    "Humble means having or showing a modest estimate of one's importance. || हंबल मींस हेविंग ऑर शोइंग ए मॉडस्ट एस्टीमेट ऑफ़ वंस इम्पोर्टेंस.",
+    "Arrogant means having an exaggerated sense of one's importance. || एरोगेंट मींस हेविंग एन एक्सएजेरेटेड सेंस ऑफ़ वंस इम्पोर्टेंस."
+   ],
+   "trick": "Humble servant vs Arrogant master. || हंबल सर्वेंट वर्सेस एरोगेंट मास्टर."
+  },
+  {
+   "q": "What is the antonym of 'Ignorant' || वॉट इज़ द एंटोनिम ऑफ़ 'इग्नोरेंट'",
+   "options": [
+    "Wise || वाइज",
+    "Intelligent || इंटेलिजेंस",
+    "Smart || स्मार्ट",
+    "Learned || लर्नड"
+   ],
+   "answer": "D",
+   "points": [
+    "Learned is the formal antonym for ignorant regarding knowledge. || लर्नड इज़ द फॉर्मल एंटोनिम फॉर इग्नोरेंट रिगार्डिंग नॉलेज.",
+    "Ignorant means lacking knowledge or awareness. || इग्नोरेंट मींस लैकिंग नॉलेज ऑर अवेयरनेस.",
+    "Learned means having much knowledge acquired through study. || लर्नड मींस हेविंग मच नॉलेज एक्वायर्ड थ्रू स्टडी."
+   ],
+   "trick": "Ignorant person vs Learned scholar. || इग्नोरेंट पर्सन वर्सेस लर्नड स्कॉलर."
+  }
+ ]
+}
