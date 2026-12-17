@@ -5,7 +5,7 @@ GitHub's "schedule" is best effort: runs come 2-3 hours late or not at all. So p
 this script. A post is DUE when the latest slot of that kind (India time) has passed and nothing of that kind was posted since.
 "Posted" is read from the git history of ig/posted.json (commit messages "Instagram: mark reel/story as posted").
 
-    reel slots  08:00  13:00  19:30 IST
+    reel slots  08:00  13:00  14:30  19:30  21:00 IST
     story slots 09:30  14:30  21:00 IST
 
     python tools/due_kinds.py [--now 2026-11-19T21:15]    # --now is for testing (India time)
@@ -17,7 +17,7 @@ import datetime as dt
 import subprocess
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-SLOTS = {"reel": [(8, 0), (13, 0), (19, 30)], "story": [(9, 30), (14, 30), (21, 0)]}
+SLOTS = {"reel": [(8, 0), (13, 0), (14, 30), (19, 30), (21, 0)], "story": [(9, 30), (14, 30), (21, 0)]}
 
 
 def last_post(kind, platform="ig"):

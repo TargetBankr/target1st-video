@@ -23,7 +23,7 @@ Old JSONs that don't have the switch only make the YouTube video. If you want re
 ## 3 · Post to Instagram
 
 **3 · Post to Instagram** runs every hour and posts finished reels and stories in these slots (India time):
-- Reels: 8:00, 13:00, 19:30
+- Reels: 8:00, 13:00, 14:30, 19:30, 21:00
 - Stories: 9:30, 14:30, 21:00
 
 Repo variables (Settings > Secrets and variables > Actions > Variables):
