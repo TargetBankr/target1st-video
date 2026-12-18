@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 22 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 31",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Find the correctly spelt word. || फाइंड द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Guarantee || गारंटी",
+    "Garantee || गारंटी",
+    "Garanty || गारंटी",
+    "Garuantee || गारंटी"
+   ],
+   "answer": "A",
+   "points": [
+    "Starts with 'G-U-A'. || यह 'G-U-A' से शुरू होता है।",
+    "Ends with double 'e' (ee). || इसके अंत में डबल 'e' आता है।",
+    "Means a formal assurance. || इसका अर्थ वारंटी या औपचारिक आश्वासन है।"
+   ],
+   "trick": "Gua + ran + tee. || गुआ + रन + टी।"
+  },
+  {
+   "q": "Select the correctly spelt word. || सिलेक्ट द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Beureaucracy || ब्यूरोक्रेसी",
+    "Burocracy || ब्यूरोक्रेसी",
+    "Bureaucracey || ब्यूरोक्रेसी",
+    "Bureaucracy || ब्यूरोक्रेसी"
+   ],
+   "answer": "D",
+   "points": [
+    "'Bureau' is spelled B-U-R-E-A-U. || 'ब्यूरो' की स्पेलिंग B-U-R-E-A-U होती है।",
+    "Added with '-cracy' suffix. || इसके साथ '-cracy' प्रत्यय जुड़ता है।",
+    "Means government by officials. || इसका अर्थ नौकरशाही या अधिकारी तंत्र है।"
+   ],
+   "trick": "Bureau + cracy. || ब्यूरो + क्रेसी।"
+  },
+  {
+   "q": "Select the correctly spelt word. || सिलेक्ट द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Buisness || बिजनेस",
+    "Business || बिजनेस",
+    "Busines || बिजनेस",
+    "Bisness || बिजनेस"
+   ],
+   "answer": "B",
+   "points": [
+    "Derived from 'Busy' + 'ness'. || यह 'Busy' + 'ness' से बना है।",
+    "Spelled as B-U-S-I-N-E-S-S. || इसकी स्पेलिंग B-U-S-I-N-E-S-S है।",
+    "Contains double 's' at the end. || इसके अंत में डबल 's' आता है।"
+   ],
+   "trick": "Busy + ness = Business. || बिज़ी + नेस = बिजनेस।"
+  },
+  {
+   "q": "Choose the correctly spelt word. || चूज़ द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Millenium || मिलेनियम",
+    "Millennium || मिलेनियम",
+    "Milennium || मिलेनियम",
+    "Millenniam || मिलेनियम"
+   ],
+   "answer": "B",
+   "points": [
+    "'Millennium' has double 'l' and double 'n'. || 'मिलेनियम' में डबल 'l' और डबल 'n' होता है।",
+    "Refers to a period of 1000 years. || इसका अर्थ 1000 वर्षों की अवधि है।",
+    "Latin root 'mille' (thousand) + 'annus' (year). || लैटिन मूल शब्द हजार + वर्ष से बना है।"
+   ],
+   "trick": "Double L and Double N in Millennium. || मिलेनियम में डबल L और डबल N।"
+  },
+  {
+   "q": "Identify the correct spelling. || आइडेंटिफाई द करेक्ट स्पेलिंग।",
+   "options": [
+    "Tommoriw || टुमारो",
+    "Tomorow || टुमारो",
+    "Tommorrow || टुमारो",
+    "Tomorrow || टुमारो"
+   ],
+   "answer": "D",
+   "points": [
+    "Single 'm' and double 'r'. || इसमें एक 'm' और डबल 'r' होता है।",
+    "Often mistaken with double 'm'. || अक्सर लोग इसमें डबल 'm' की गलती करते हैं।",
+    "Means the day after today. || इसका अर्थ आने वाला कल है।"
+   ],
+   "trick": "1 M, 2 R's in Tomorrow. || टुमारो में 1 एम, 2 आर।"
+  }
+ ]
+}
