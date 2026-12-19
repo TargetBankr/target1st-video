@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 21 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 30",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "Choose the correctly spelt word. || चूज़ द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Lieutenant || लेफ्टिनेंट",
+    "Leftenant || लेफ्टिनेंट",
+    "Lieutenent || लेफ्टिनेंट",
+    "Luetenant || लेफ्टिनेंट"
+   ],
+   "answer": "A",
+   "points": [
+    "'Lieutenant' starts with 'L-I-E-U'. || 'लेफ्टिनेंट' की शुरुआत L-I-E-U से होती है।",
+    "Pronounced as 'leftenant' in British English. || ब्रिटिश अंग्रेजी में इसका उच्चारण 'लेफ्टिनेंट' होता है।",
+    "It is an official military rank. || यह एक सैन्य पद है।"
+   ],
+   "trick": "Break as LIEU - TEN - ANT. || इसे LIEU - TEN - ANT में तोड़कर याद रखें।"
+  },
+  {
+   "q": "Which word is correctly spelt? || विच वर्ड इज़ करेक्टली स्पेल्ट?",
+   "options": [
+    "Commitee || कमेटी",
+    "Comittee || कमेटी",
+    "Committee || कमेटी",
+    "Committie || कमेटी"
+   ],
+   "answer": "C",
+   "points": [
+    "'Committee' has double m, double t, and double e. || 'कमेटी' में डबल m, डबल t, और डबल e होता है।",
+    "Total letters count is 9. || कुल अक्षरों की संख्या 9 है।",
+    "It is a collective noun. || यह एक समूहवाचक संज्ञा है।"
+   ],
+   "trick": "2 m's, 2 t's, 2 e's (double everything). || 2 एम, 2 टी, 2 ई (सब कुछ डबल)।"
+  },
+  {
+   "q": "Find the correctly spelt word. || फाइंड द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Acommodation || अकोमोडेशन",
+    "Acommodetion || अकोमोडेशन",
+    "Accomodation || अकोमोडेशन",
+    "Accommodation || अकोमोडेशन"
+   ],
+   "answer": "D",
+   "points": [
+    "'Accommodation' has double 'c' and double 'm'. || 'अकोमोडेशन' में डबल 'c' और डबल 'm' होता है।",
+    "It ends with suffix '-tion'. || इसका अंत '-tion' प्रत्यय से होता है।",
+    "It refers to a room or building to live in. || इसका अर्थ आवास या रहने की जगह है।"
+   ],
+   "trick": "Accommodate has 2 c's and 2 m's. || इसमें 2 c और 2 m होते हैं।"
+  },
+  {
+   "q": "Select the correctly spelt word. || सिलेक्ट द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Seperate || सेपरेट",
+    "Separate || सेपरेट",
+    "Saparate || सेपरेट",
+    "Seperat || सेपरेट"
+   ],
+   "answer": "B",
+   "points": [
+    "'Separate' contains 'par' in the middle. || 'सेपरेट' के बीच में 'पार' (p-a-r) आता है।",
+    "It is often misspelled with an 'e' as seperate. || इसमें अक्सर 'ई' लिखकर गलती की जाती है।",
+    "Verb and adjective forms have the same spelling. || क्रिया और विशेषण दोनों रूपों की स्पेलिंग समान है।"
+   ],
+   "trick": "There is 'a rat' in sep-a-rat-e. || सेपरेट में 'ए रैट' (a rat) छिपा है।"
+  },
+  {
+   "q": "Identify the correct spelling. || आइडेंटिफाई द करेक्ट स्पेलिंग।",
+   "options": [
+    "Grammer || ग्रामर",
+    "Grammar || ग्रामर",
+    "Gramar || ग्रामर",
+    "Graamar || ग्रामर"
+   ],
+   "answer": "B",
+   "points": [
+    "'Grammar' ends with 'mar', not 'mer'. || 'ग्रामर' का अंत 'एम-ए-आर' से होता है, 'एम-ई-आर' से नहीं।",
+    "It contains double 'm'. || इसमें डबल 'एम' (mm) आता है।",
+    "Noun referring to language rules. || यह भाषा के नियमों को दर्शाने वाली संज्ञा है।"
+   ],
+   "trick": "Grammar has 'mar' at the end. || ग्रामर के आखिर में 'मार' (mar) है।"
+  }
+ ]
+}

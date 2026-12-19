@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 21 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 30",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Select the word with correct spelling. || सिलेक्ट द वर्ड विद करेक्ट स्पेलिंग।",
+   "options": [
+    "Vaccum || वैक्यूम",
+    "Vacuume || वैक्यूम",
+    "Vacum || वैक्यूम",
+    "Vacuum || वैक्यूम"
+   ],
+   "answer": "D",
+   "points": [
+    "'Vacuum' has one 'c' and double 'u'. || 'वैक्यूम' में एक 'c' और डबल 'u' होता है।",
+    "People often incorrectly write double 'c'. || लोग अक्सर गलत तरीके से डबल 'c' लिख देते हैं।",
+    "Means a space entirely devoid of matter. || इसका अर्थ है द्रव्यमान रहित स्थान या शून्य।"
+   ],
+   "trick": "One C, Two U's (Vac-u-um). || एक C, दो U (वैक-यू-यू-एम)।"
+  },
+  {
+   "q": "Choose the correctly spelt word. || चूज़ द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Occured || अकर्ड",
+    "Occurrad || अकर्ड",
+    "Ocurred || अकर्ड",
+    "Occurred || अकर्ड"
+   ],
+   "answer": "D",
+   "points": [
+    "'Occurred' doubles both 'c' and 'r'. || 'अकर्ड' में 'c' और 'r' दोनों डबल होते हैं।",
+    "Past tense of 'occur' doubles final consonant. || 'occur' के भूतकाल में अंतिम व्यंजन डबल हो जाता है।",
+    "It means happened or took place. || इसका अर्थ है घटित हुआ।"
+   ],
+   "trick": "Oc-cur-red (Double C, Double R). || डबल C, डबल R।"
+  },
+  {
+   "q": "Identify the correct spelling. || आइडेंटिफाई द करेक्ट स्पेलिंग।",
+   "options": [
+    "Priviledge || प्रिविलेज",
+    "Privelege || प्रिविलेज",
+    "Privilege || प्रिविलेज",
+    "Prevelege || प्रिविलेज"
+   ],
+   "answer": "C",
+   "points": [
+    "'Privilege' has 'i-i-e-e' vowel pattern. || 'प्रिविलेज' में i-i-e-e स्वर पैटर्न होता है।",
+    "It does not contain a 'd'. || इसमें कोई 'd' अक्षर नहीं होता है।",
+    "Means a special right or advantage. || इसका अर्थ विशेष अधिकार या सुविधा है।"
+   ],
+   "trick": "No 'd' in privilege! || प्रिविलेज में 'd' नहीं होता!"
+  },
+  {
+   "q": "Which is the correct spelling for 40? || 40 की सही स्पेलिंग कौन सी है?",
+   "options": [
+    "Fourty || फोर्टी",
+    "Forty || फोर्टी",
+    "Fortie || फोर्टी",
+    "Fourti || फोर्टी"
+   ],
+   "answer": "B",
+   "points": [
+    "'Forty' does not have a 'u' unlike 'Four'. || 'फोर' की तरह 'फोर्टी' में 'u' नहीं होता।",
+    "Four has 'u', but Forty drops 'u'. || फोर में 'u' है, लेकिन फोर्टी में 'u' हट जाता है।",
+    "Fourteenth retains 'u', but Forty doesn't. || 14th में 'u' रहता है, पर 40 में नहीं।"
+   ],
+   "trick": "40 drops the 'U'. || 40 में से 'U' गायब हो जाता है।"
+  },
+  {
+   "q": "Choose the correct spelling. || चूज़ द करेक्ट स्पेलिंग।",
+   "options": [
+    "Until || अंतिल",
+    "Untill || अंतिल",
+    "Untel || अंतिल",
+    "Untle || अंतिल"
+   ],
+   "answer": "A",
+   "points": [
+    "'Until' has only a single 'l' at the end. || 'अंतिल' के अंत में केवल एक 'एल' होता है।",
+    "'Till' has double 'l', but 'Until' has one. || 'टिल' में डबल 'एल' होता है, पर 'अंतिल' में एक।",
+    "It is used as a preposition and conjunction. || इसका प्रयोग संबंधबोधक और समुच्चयबोधक के रूप में होता है।"
+   ],
+   "trick": "Un + til (only one 'l'). || अन + तिल (केवल एक 'एल')।"
+  }
+ ]
+}
