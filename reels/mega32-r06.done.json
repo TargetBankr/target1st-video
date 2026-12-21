@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 23 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 6",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 32",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "6/20"
+ },
+ "questions": [
+  {
+   "q": "वह शुद्ध पदार्थ जिसे रासायनिक अभिक्रिया द्वारा और सरल पदार्थों में नहीं तोड़ा जा सकता, क्या कहलाता है?",
+   "options": [
+    "यौगिक",
+    "मिश्रण",
+    "तत्व",
+    "विलयन"
+   ],
+   "answer": "C",
+   "points": [
+    "तत्व एक ही प्रकार के परमाणुओं से मिलकर बने होते हैं।",
+    "रॉबर्ट बॉयल ने 1661 में सबसे पहले तत्व शब्द का प्रयोग किया था।",
+    "अब तक ज्ञात तत्वों की कुल संख्या 118 है।"
+   ],
+   "trick": "तत्व = सबसे मौलिक और अविभाज्य शुद्ध इकाई।"
+  },
+  {
+   "q": "हर्षवर्धन की प्रारंभिक राजधानी कौन सी थी?",
+   "options": [
+    "कन्नौज",
+    "थानेश्वर",
+    "दिल्ली",
+    "पानीपत"
+   ],
+   "answer": "B",
+   "points": [
+    "हर्षवर्धन की मूल राजधानी थानेश्वर थी",
+    "बाद में उन्होंने कन्नौज को चुना",
+    "थानेश्वर को स्थावीश्वर भी कहते थे"
+   ],
+   "trick": "थानेश्वर से ही हर्षवर्धन की शुरुआत"
+  },
+  {
+   "q": "सिंधु सभ्यता का स्थल 'दौलतपुर' कहाँ है?",
+   "options": [
+    "कुरुक्षेत्र",
+    "अंबाला",
+    "पंचकूला",
+    "यमुनानगर"
+   ],
+   "answer": "A",
+   "points": [
+    "दौलतपुर से मिट्टी की मोहरें मिली हैं।",
+    "यह कुरुक्षेत्र जिले के अंतर्गत आता है।",
+    "यहाँ से प्राचीन बस्तियों के प्रमाण हैं।"
+   ],
+   "trick": "दौलत कुरुक्षेत्र के पास।"
+  },
+  {
+   "q": "सूफी संत निजामुद्दीन औलिया की दरगाह कहाँ स्थित है?",
+   "options": [
+    "आगरा",
+    "अजमेर",
+    "लखनऊ",
+    "दिल्ली"
+   ],
+   "answer": "D",
+   "points": [
+    "निजामुद्दीन औलिया चिश्ती सिलसिले के महान संत थे।",
+    "इनका दरगाह दिल्ली में स्थित है।",
+    "अमीर खुसरो इनके प्रमुख शिष्य थे।"
+   ],
+   "trick": "दिल्ली में 'औलिया' का डेरा || दिल्ली में दरगाह।"
+  },
+  {
+   "q": "बालू नामक पुरातात्विक स्थल किस जिले में है?",
+   "options": [
+    "कैथल",
+    "महेंद्रगढ़",
+    "रेवाड़ी",
+    "मेवात"
+   ],
+   "answer": "A",
+   "points": [
+    "बालू से लहसुन और मटर के साक्ष्य मिले।",
+    "यह स्थल कैथल जिले में स्थित है।",
+    "यहाँ की खुदाई में प्राचीन साक्ष्य मिले।"
+   ],
+   "trick": "कैथल में बालू के ढेर।"
+  }
+ ]
+}

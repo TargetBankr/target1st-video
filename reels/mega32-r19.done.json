@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 23 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 32",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "Find the correctly spelt word. || फाइंड द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Heirarchy || हायरार्की",
+    "Hierarcy || हायरार्की",
+    "Hierarchy || हायरार्की",
+    "Heirarcy || हायरार्की"
+   ],
+   "answer": "C",
+   "points": [
+    "Starts with 'H-I-E', not 'H-E-I'. || यह 'H-I-E' से शुरू होता है, 'H-E-I' से नहीं।",
+    "Ends with '-archy'. || इसका अंत '-archy' से होता है।",
+    "Means ranking system. || इसका अर्थ पदानुक्रम या श्रेणीबद्ध व्यवस्था है।"
+   ],
+   "trick": "Hier (H-I-E-R) + archy. || हाएरा (H-I-E-R) + आर्की।"
+  },
+  {
+   "q": "He ______ to school every day. || ही ______ टू स्कूल एव्री डे.",
+   "options": [
+    "went || वेंट",
+    "goes || गोज़",
+    "is going || इज़ गोइंग",
+    "has gone || हैज़ गॉन"
+   ],
+   "answer": "B",
+   "points": [
+    "Habitual action indicated by every day takes Simple Present. || हैबिट्युअल एक्शन इंडिकेटेड बाइ एव्री डे टेक्स सिंपल प्रेजेंट.",
+    "Subject 'He' is third-person singular. || सब्जेक्ट 'ही' इज़ थर्ड-पर्सन सिंगुलर.",
+    "Words like daily and usually indicate routine. || वर्ड्स लाइक डेली एंड यूज़ुअली इंडिकेट रूटीन."
+   ],
+   "trick": "Every day/daily = Simple Present. || एव्री डे/डेली इक्वल्स सिंपल प्रेजेंट."
+  },
+  {
+   "q": "She ______ here since 2018. || शी ______ हियर सिंस 2018.",
+   "options": [
+    "lived || लिव्ड",
+    "lives || लिव्स",
+    "is living || इज़ लिविंग",
+    "has been living || हैज़ बीन लिविंग"
+   ],
+   "answer": "D",
+   "points": [
+    "Action starting in past and continuing takes Present Perfect Continuous. || एक्शन स्टार्टिंग इन पास्ट एंड कंटीन्यूइंग टेक्स प्रेजेंट परफेक्ट कंटीन्यूअस.",
+    "'Since' shows point of time in the past. || 'सिंस' शोज़ पॉइंट ऑफ टाइम इन द पास्ट.",
+    "Subject she takes has been + V-ing. || सब्जेक्ट शी टेक्स हैज़ बीन प्लस वी-आईएनजी."
+   ],
+   "trick": "Since/For + time = Perfect Continuous. || सिंस/फॉर प्लस टाइम इक्वल्स परफेक्ट कंटीन्यूअस."
+  },
+  {
+   "q": "Look! The baby ______. || लुक! द बेबी ______.",
+   "options": [
+    "slept || स्लेप्ट",
+    "sleeps || स्लीप्स",
+    "is sleeping || इज़ स्लीपिंग",
+    "has slept || हैज़ स्लेप्ट"
+   ],
+   "answer": "C",
+   "points": [
+    "Look! indicates an action happening right now. || लुक! इंडिकेट्स ऐन एक्शन हैपनिंग राइट नाउ.",
+    "Ongoing actions use Present Continuous Tense. || ऑनगोइंग एक्शंस यूज़ प्रेजेंट कंटीन्यूअस टेंस.",
+    "Singular baby takes is + V-ing. || सिंगुलर बेबी टेक्स इज़ प्लस वी-आईएनजी."
+   ],
+   "trick": "Imperative like Look!/Listen! = Present Continuous. || इमपेरेटिव लाइक लुक!/लिसन! इक्वल्स प्रेजेंट कंटीन्यूअस."
+  },
+  {
+   "q": "The train ______ before we reached the station. || द ट्रेन ______ बिफोर वी रीच्ड द स्टेशन.",
+   "options": [
+    "had left || हैड लेफ्ट",
+    "left || लेफ्ट",
+    "has left || हैज़ लेफ्ट",
+    "leaves || लीव्स"
+   ],
+   "answer": "A",
+   "points": [
+    "The earlier of two past actions takes Past Perfect Tense. || द अर्लियर ऑफ टू पास्ट एक्शंस टेक्स पास्ट परफेक्ट टेंस.",
+    "The later past action takes Simple Past (reached). || द लेटर पास्ट एक्शन टेक्स सिंपल पास्ट (रीच्ड).",
+    "Past perfect structure is had + V3. || पास्ट परफेक्ट स्ट्रक्चर इज़ हैड प्लस वी3."
+   ],
+   "trick": "Earlier past = had + V3; Later past = V2. || अर्लियर पास्ट इक्वल्स हैड प्लस वी3; लेटर पास्ट इक्वल्स वी2."
+  }
+ ]
+}

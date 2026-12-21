@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए, फिर मिलाइए! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 23 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 12",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 32",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए, फिर मिलाइए!",
+  "intro_small": "5 प्रश्न · आख़िर तक देखिए",
+  "promo": true,
+  "reel_of": "12/20"
+ },
+ "questions": [
+  {
+   "q": "निम्नलिखित में से कौन-सा एक उपधातु (Metalloid) है?",
+   "options": [
+    "सिलिकॉन",
+    "लोहा",
+    "सल्फर",
+    "सोडियम"
+   ],
+   "answer": "A",
+   "points": [
+    "सिलिकॉन में धातु और अधातु दोनों के मध्यवर्ती गुण पाए जाते हैं।",
+    "जर्मेनियम, आर्सेनिक और बोरॉन भी प्रमुख उपधातुएं हैं।",
+    "उपधातुओं का उपयोग अर्धचालक (Semiconductor) बनाने में होता है।"
+   ],
+   "trick": "कंप्यूटर चिप सिलिकॉन से बनती है और वह अर्धचालक/उपधातु है।"
+  },
+  {
+   "q": "फ्रांसीसी ईस्ट इंडिया कंपनी की स्थापना किस फ्रांसीसी मंत्री के काल में हुई?",
+   "options": [
+    "माज़ारिन",
+    "कार्डिनल रिशेल्यू",
+    "लुई चौदहवें",
+    "कोल्बर्ट"
+   ],
+   "answer": "D",
+   "points": [
+    "इसकी स्थापना 1664 में लुई चौदहवें के शासन में हुई थी।",
+    "कोल्बर्ट इसके संस्थापक मंत्री थे।",
+    "इनकी पहली फैक्ट्री सूरत में 1668 में बनी थी।"
+   ],
+   "trick": "फ्रांसीसी कंपनी कोल्बर्ट ने बनाई।"
+  },
+  {
+   "q": "डच ईस्ट इंडिया कंपनी की स्थापना किस वर्ष हुई थी?",
+   "options": [
+    "1602",
+    "1600",
+    "1664",
+    "1616"
+   ],
+   "answer": "A",
+   "points": [
+    "डच कंपनी की स्थापना 1602 ईस्वी में हुई थी।",
+    "इन्हें नीदरलैंड या हॉलैंड का निवासी कहा जाता है।",
+    "इनका मुख्य ध्यान दक्षिण-पूर्व एशिया के मसालों पर था।"
+   ],
+   "trick": "डच लोग 1602 में आए।"
+  },
+  {
+   "q": "सिख धर्म के संस्थापक गुरु नानक देव का जन्म कहाँ हुआ था?",
+   "options": [
+    "आनंदपुर",
+    "अमृतसर",
+    "लाहौर",
+    "तलवंडी"
+   ],
+   "answer": "D",
+   "points": [
+    "गुरु नानक देव का जन्म 1469 में हुआ था।",
+    "तलवंडी को अब ननकाना साहिब कहा जाता है।",
+    "इन्होंने लंगर प्रथा की शुरुआत की थी।"
+   ],
+   "trick": "नानक का जन्म 'तल' (स्थान) पर || तलवंडी।"
+  },
+  {
+   "q": "बनावली से किस प्रकार के हल का खिलौना मिला है?",
+   "options": [
+    "मिट्टी का हल",
+    "पत्थर का हल",
+    "लोहे का हल",
+    "तांबे का हल"
+   ],
+   "answer": "A",
+   "points": [
+    "मिट्टी से बना हल का मॉडल मिला है।",
+    "यह खेती के साक्ष्य को दर्शाता है।",
+    "यह टेराकोटा (पकी हुई मिट्टी) का है।"
+   ],
+   "trick": "मिट्टी का हल, बनावली का फल"
+  }
+ ]
+}

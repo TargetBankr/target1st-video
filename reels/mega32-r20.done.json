@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 23 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 32",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Choose the correctly spelt word. || चूज़ द करेक्टली स्पेल्ट वर्ड।",
+   "options": [
+    "Questionaire || क्वेश्चनर",
+    "Questionnair || क्वेश्चनर",
+    "Questionnaire || क्वेश्चनर",
+    "Questionair || क्वेश्चनर"
+   ],
+   "answer": "C",
+   "points": [
+    "Has double 'n' and ends with '-aire'. || इसमें डबल 'n' होता है और अंत '-aire' से होता है।",
+    "Root word is 'Question'. || इसका मूल शब्द 'Question' है।",
+    "Means a set of printed questions. || इसका अर्थ प्रश्नावली है।"
+   ],
+   "trick": "Question + n + aire (double n). || क्वेश्चन + n + एयर (डबल n)।"
+  },
+  {
+   "q": "I ______ a letter yesterday. || आइ ______ अ लेटर येस्टरडे.",
+   "options": [
+    "have written || हैव रिटन",
+    "write || राइट",
+    "wrote || रोट",
+    "am writing || ऐम राइटिंग"
+   ],
+   "answer": "C",
+   "points": [
+    "Past time marker yesterday requires Simple Past Tense. || पास्ट टाइम मार्कर येस्टरडे रिक्वायर्स सिंपल पास्ट टेंस.",
+    "V2 form of write is wrote. || वी2 फॉर्म ऑफ राइट इज़ रोट.",
+    "Do not use present perfect with past time words. || डू नॉट यूज़ प्रेजेंट परफेक्ट विथ पास्ट टाइम वर्ड्स."
+   ],
+   "trick": "Yesterday/ago = V2 (Past Simple). || येस्टरडे/अगो इक्वल्स वी2 (पास्ट सिंपल)."
+  },
+  {
+   "q": "The Sun ______ in the east. || द सन ______ इन द ईस्ट.",
+   "options": [
+    "is rising || इज़ राइज़िंग",
+    "rose || रोज़",
+    "rises || राइज़ेस",
+    "has risen || हैज़ रिज़न"
+   ],
+   "answer": "C",
+   "points": [
+    "Universal truths take Simple Present Tense. || यूनिवर्सल ट्रुथ्स टेक सिंपल प्रेजेंट टेंस.",
+    "The Sun is singular so verb takes -s/-es. || द सन इज़ सिंगुलर सो वर्ब टेक्स -एस/-ईएस.",
+    "Scientific facts also use Simple Present. || साइंटिफिक फैक्ट्स ऑल्सो यूज़ सिंपल प्रेजेंट."
+   ],
+   "trick": "Universal truth = V1 or V1+s/es. || यूनिवर्सल ट्रुथ इक्वल्स वी1 ऑर वी1 प्लस एस/ईएस."
+  },
+  {
+   "q": "Select the correct spelling. || सिलेक्ट द करेक्ट स्पेलिंग।",
+   "options": [
+    "Chauffer || शॉफर",
+    "Chaufer || शॉफर",
+    "Chauffeur || शॉफर",
+    "Chofer || शॉफर"
+   ],
+   "answer": "C",
+   "points": [
+    "French origin word ending with '-eur'. || यह फ्रेंच मूल का शब्द है जिसका अंत '-eur' से होता है।",
+    "Contains double 'f'. || इसमें डबल 'f' आता है।",
+    "Refers to an employed car driver. || इसका अर्थ निजी कार चालक है।"
+   ],
+   "trick": "Chauff + eur. || शॉफ + यर।"
+  },
+  {
+   "q": "Which word is correctly spelt? || विच वर्ड इज़ करेक्टली स्पेल्ट?",
+   "options": [
+    "Neccessary || नेसेसरी",
+    "Necessary || नेसेसरी",
+    "Necesary || नेसेसरी",
+    "Neccesary || नेसेसरी"
+   ],
+   "answer": "B",
+   "points": [
+    "Contains one 'c' and double 's'. || इसमें एक 'c' और डबल 's' होता है।",
+    "Often incorrectly written with double 'c'. || लोग इसमें गलती से डबल 'c' लगा देते हैं।",
+    "Means required or essential. || इसका अर्थ आवश्यक या जरूरी है।"
+   ],
+   "trick": "1 Collar (c), 2 Sleeves (s). || 1 कॉलर (c), 2 आस्तीन (s)।"
+  }
+ ]
+}

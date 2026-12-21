@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 23 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 5",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 32",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "5/20"
+ },
+ "questions": [
+  {
+   "q": "कमरे के तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र अधातु कौन-सी है?",
+   "options": [
+    "पारा",
+    "आयोडीन",
+    "क्लोरीन",
+    "ब्रोमीन"
+   ],
+   "answer": "D",
+   "points": [
+    "ब्रोमीन एकमात्र अधातु है जो सामान्य ताप पर द्रव रूप में रहती है।",
+    "पारा एकमात्र ऐसी धातु है जो कमरे के ताप पर द्रव होती है।",
+    "आयोडीन एक चमकदार अधातु होती है।"
+   ],
+   "trick": "अधातु में ब से ब्रोमीन, धातु में प से पारा।"
+  },
+  {
+   "q": "तत्सम शब्द 'गर्दभ' का तद्भव रूप क्या है?",
+   "options": [
+    "गाय",
+    "गोधा",
+    "गधा",
+    "गिलहरी"
+   ],
+   "answer": "C",
+   "points": [
+    "'गर्दभ' तत्सम शब्द है जिसका तद्भव रूप 'गधा' है।",
+    "गाय का तत्सम रूप 'गो' होता है।",
+    "यह HSSC की पुरानी परीक्षाओं में कई बार पूछा गया है।"
+   ],
+   "trick": "गर्दभ = गधा | गो = गाय"
+  },
+  {
+   "q": "चैतन्य महाप्रभु का संबंध मुख्य रूप से किस राज्य से था?",
+   "options": [
+    "बंगाल",
+    "ओडिशा",
+    "बिहार",
+    "महाराष्ट्र"
+   ],
+   "answer": "A",
+   "points": [
+    "चैतन्य महाप्रभु कीर्तन परंपरा के जनक थे।",
+    "वे कृष्ण भक्ति के बड़े प्रचारक थे।",
+    "उनका जन्म बंगाल के नदिया जिले में हुआ था।"
+   ],
+   "trick": "चैतन्य का 'बंगाल' || बंगाल से संबंधित।"
+  },
+  {
+   "q": "हरित क्रांति का मुख्य उद्देश्य क्या था?",
+   "options": [
+    "मछلي पालन",
+    "वनारोपण बढ़ाना",
+    "कृषि का आधुनिकीकरण",
+    "औद्योगीकरण"
+   ],
+   "answer": "C",
+   "points": [
+    "हरित क्रांति का मुख्य उद्देश्य आधुनिक तकनीकों और बीजों से कृषि उत्पादकता बढ़ाना था।",
+    "इसमें रासायनिक उर्वरकों और कीटनाशकों का प्रयोग भी शामिल था।",
+    "इसका उद्देश्य देश को खाद्य संकट से बाहर निकालना था।"
+   ],
+   "trick": "क्रांति का उद्देश्य कृषि को आधुनिक बनाना था।"
+  },
+  {
+   "q": "बनावली से कौन सा कीमती पत्थर प्राप्त हुआ है?",
+   "options": [
+    "संगमरमर",
+    "हीरा",
+    "नीलम",
+    "लैपिस लाजुली"
+   ],
+   "answer": "D",
+   "points": [
+    "यहाँ से कीमती लैपिस लाजुली मिला है।",
+    "इसे लाजवर्त मणि भी कहा जाता है।",
+    "यह व्यापार के संकेत देता है।"
+   ],
+   "trick": "बनावली में मिली लाजुली"
+  }
+ ]
+}

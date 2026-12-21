@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 23 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 14",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 32",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "14/20"
+ },
+ "questions": [
+  {
+   "q": "कुणाल किस जिले में स्थित सिंधु स्थल है?",
+   "options": [
+    "नूंह",
+    "रोहतक",
+    "झज्जर",
+    "फतेहाबाद"
+   ],
+   "answer": "D",
+   "points": [
+    "कुणाल से चांदी के दो मुकुट मिले हैं।",
+    "यहाँ से हड़प्पा पूर्व काल के साक्ष्य मिले।",
+    "यह सरस्वती नदी के किनारे बसा था।"
+   ],
+   "trick": "फतेह की कुणाल में ताज।"
+  },
+  {
+   "q": "कुरुक्षेत्र में 'अमीन' गाँव का संबंध किस वीर से है?",
+   "options": [
+    "भीम",
+    "अभिमन्यु",
+    "अर्जुन",
+    "करण"
+   ],
+   "answer": "B",
+   "points": [
+    "अमीन का नाम अभिमन्यु के नाम पर है",
+    "यहाँ चक्रव्यूह का अवशेष माना जाता है",
+    "इसे अभिमन्युपुर भी कहते हैं"
+   ],
+   "trick": "अमीन यानी अभिमन्यु का स्थान"
+  },
+  {
+   "q": "राखीगढ़ी की खुदाई का कार्य कब शुरू हुआ?",
+   "options": [
+    "1970",
+    "1963",
+    "1980",
+    "1990"
+   ],
+   "answer": "B",
+   "points": [
+    "सूरजभान ने 1963 में खुदाई शुरू की।",
+    "यह स्थल घग्घर नदी घाटी में आता है।",
+    "यहाँ से खुदाई में सात टीले मिले हैं।"
+   ],
+   "trick": "राखी 63 में बंधी।"
+  },
+  {
+   "q": "हृदय और फेफड़ों की आवाज सुनने के लिए डॉक्टर किस यंत्र का उपयोग करते हैं?",
+   "options": [
+    "स्फिग्मोमैनोमीटर",
+    "स्टेथोसकोप",
+    "एंडोस्कोप",
+    "ईसीजी"
+   ],
+   "answer": "B",
+   "points": [
+    "स्टेथोसकोप से दिल की धड़कन और फेफड़ों की ध्वनि सुनते हैं।",
+    "यह ध्वनि के बहुल परावर्तन के सिद्धांत पर कार्य करता है।",
+    "इसका आविष्कार रेने लैनक (Rene Laennec) ने किया था।"
+   ],
+   "trick": "डॉक्टर का आला = स्टेथोसकोप।"
+  },
+  {
+   "q": "राखीगढ़ी में पुरातत्व संग्रहालय कहाँ बनाया जा रहा है?",
+   "options": [
+    "राखीगढ़ी",
+    "हिसार शहर",
+    "चंडीगढ़",
+    "दिल्ली"
+   ],
+   "answer": "A",
+   "points": [
+    "यह स्थल के संरक्षण के लिए बनाया गया।",
+    "केंद्र सरकार द्वारा विकसित किया गया।",
+    "यहाँ पुरानी सभ्यता की झलक है।"
+   ],
+   "trick": "राखी का म्यूजियम राखी में ही है।"
+  }
+ ]
+}
