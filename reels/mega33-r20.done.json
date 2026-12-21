@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 24 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 33",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "I ______ him just now. || आइ ______ हिम जस्ट नाउ.",
+   "options": [
+    "see || सी",
+    "saw || सॉ",
+    "have seen || हैव सीन",
+    "had seen || हैड सीन"
+   ],
+   "answer": "C",
+   "points": [
+    "'Just now' or 'just' indicates Present Perfect Tense. || 'जस्ट नाउ' ऑर 'जस्ट' इंडिकेट्स प्रेजेंट परफेक्ट टेंस.",
+    "Present Perfect connects past action with present. || प्रेजेंट परफेक्ट कनेक्ट्स पास्ट एक्शन विथ प्रेजेंट.",
+    "Subject 'I' takes have + V3 (seen). || सब्जेक्ट 'आइ' टेक्स हैव प्लस वी3 (सीन)."
+   ],
+   "trick": "Just/Already/Yet = Present Perfect. || जस्ट/ऑलरेडी/येट इक्वल्स प्रेजेंट परफेक्ट."
+  },
+  {
+   "q": "If you had studied hard, you ______ the test. || इफ यू हैड स्टडीड हार्ड, यू ______ द टेस्ट.",
+   "options": [
+    "passed || पास्ड",
+    "would pass || वुड पास",
+    "would have passed || वुड हैव पास्ड",
+    "will pass || विल पास"
+   ],
+   "answer": "C",
+   "points": [
+    "Third conditional: If + Past Perfect, would have + V3. || थर्ड कंडीशनल: इफ प्लस पास्ट परफेक्ट, वुड हैव प्लस वी3.",
+    "It expresses an impossible past condition. || इट एक्सप्रेसेज़ ऐन इमपॉसिबल पास्ट कंडीशन.",
+    "Main clause requires would have + passed. || मेन क्लॉज़ रिक्वायर्स वुड हैव प्लस पास्ड."
+   ],
+   "trick": "If + had + V3 ---> would have + V3. || इफ प्लस हैड प्लस वी3 ---> वुड हैव प्लस वी3."
+  },
+  {
+   "q": "By this time tomorrow, she ______ her exam. || बाइ दिस टाइम टुमॉरो, शी ______ हर एग्ज़ाम.",
+   "options": [
+    "will have finished || विल हैव फिनिश्ड",
+    "will finish || विल फिनिश",
+    "finishes || फिनिशेज़",
+    "finished || फिनिश्ड"
+   ],
+   "answer": "A",
+   "points": [
+    "'By + future time' requires Future Perfect Tense. || 'बाइ प्लस फ्यूचर टाइम' रिक्वायर्स फ्यूचर परफेक्ट टेंस.",
+    "Future Perfect structure is will/shall have + V3. || फ्यूचर परफेक्ट स्ट्रक्चर इज़ विल/शैल हैव प्लस वी3.",
+    "It shows completion of action before a future point. || इट शोज़ कंप्लीशन ऑफ एक्शन बिफोर अ फ्यूचर पॉइंट."
+   ],
+   "trick": "By + future time = will have + V3. || बाइ प्लस फ्यूचर टाइम इक्वल्स विल हैव प्लस वी3."
+  },
+  {
+   "q": "Water ______ at 100 degrees Celsius. || वॉटर ______ ऐट 100 डिग्रीज़ सेल्सियस.",
+   "options": [
+    "has boiled || हैज़ बॉइल्ड",
+    "boiled || बॉइल्ड",
+    "is boiling || इज़ बॉइलिंग",
+    "boils || बॉइल्स"
+   ],
+   "answer": "D",
+   "points": [
+    "Boiling point of water is a scientific law. || बॉइलिंग पॉइंट ऑफ वॉटर इज़ अ साइंटिफिक लॉ.",
+    "Scientific facts take Simple Present Tense. || साइंटिफिक फैक्ट्स टेक सिंपल प्रेजेंट टेंस.",
+    "Water is uncountable, taking singular verb boils. || वॉटर इज़ अनकाउंटेबल, टेकिंग सिंगुलर वर्ब बॉइल्स."
+   ],
+   "trick": "Scientific law = V1 + s/es. || साइंटिफिक लॉ इक्वल्स वी1 प्लस एस/ईएस."
+  },
+  {
+   "q": "It is high time you ______ working hard. || इट इज़ हाई टाइम यू ______ वर्किंग हार्ड.",
+   "options": [
+    "had started || हैड स्टार्टेड",
+    "start || स्टार्ट",
+    "have started || हैव स्टार्टेड",
+    "started || स्टार्टेड"
+   ],
+   "answer": "D",
+   "points": [
+    "Phrase 'It is high time' takes Simple Past (V2). || फ्रेज़ 'इट इज़ हाई टाइम' टेक्स सिंपल पास्ट (वी2).",
+    "It shows that an action should have been done already. || इट शोज़ दैट ऐन एक्शन शुड हैव बीन डन ऑलरेडी.",
+    "Do not use present or perfect tense here. || डू नॉट यूज़ प्रेजेंट ऑर परफेक्ट टेंस हियर."
+   ],
+   "trick": "It is high time + subject = V2. || इट इज़ हाई टाइम प्लस सब्जेक्ट इक्वल्स वी2."
+  }
+ ]
+}

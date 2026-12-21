@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 24 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 33",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "If I ______ a bird, I would fly to you. || इफ आइ ______ अ बर्ड, आइ वुड फ्लाई टू यू.",
+   "options": [
+    "am || ऐम",
+    "was || वॉज़",
+    "were || वर",
+    "had been || हैड बीन"
+   ],
+   "answer": "C",
+   "points": [
+    "Unreal past / subjunctive mood uses were for all subjects. || अनरियल पास्ट / सब्जंक्टिव मूड यूज़ेस वर फॉर ऑल सब्जेक्ट्स.",
+    "Even singular subjects like I/he/she take were. || ईवन सिंगुलर सब्जेक्ट्स लाइक आइ/ही/शी टेक वर.",
+    "Second conditional takes would + V1 in main clause. || सेकंड कंडीशनल टेक्स वुड प्लस वी1 इन मेन क्लॉज़."
+   ],
+   "trick": "Unreal wish/imagination = were. || अनरियल विश/इमेजिनेशन इक्वल्स वर."
+  },
+  {
+   "q": "Two years have passed since my uncle ______. || टू ईयर्स हैव पास्ड सिंस माइ अंकल ______.",
+   "options": [
+    "died || डाइड",
+    "dies || डाइज़",
+    "has died || हैज़ डाइड",
+    "had died || हैड डाइड"
+   ],
+   "answer": "A",
+   "points": [
+    "Since as conjunction takes Simple Past after it. || सिंस ऐज़ कंजंक्शन टेक्स सिंपल पास्ट आफ्टर इट.",
+    "Preceding main clause takes Present Perfect Tense. || प्रीसीडिंग मेन क्लॉज़ टेक्स प्रेजेंट परफेक्ट टेंस.",
+    "Died is the V2 form of die. || डाइड इज़ द वी2 फॉर्म ऑफ डाई."
+   ],
+   "trick": "Present Perfect + since + Simple Past (V2). || प्रेजेंट परफेक्ट प्लस सिंस प्लस सिंपल पास्ट (वी2)."
+  },
+  {
+   "q": "While mother was cooking, the phone ______. || व्हाइल मदर वॉज़ कुकिंग, द फोन ______.",
+   "options": [
+    "rang || रैंग",
+    "was ringing || वॉज़ रिंगिंग",
+    "rings || रिंग्स",
+    "had rung || हैड रंग"
+   ],
+   "answer": "A",
+   "points": [
+    "A shorter action interrupting a longer past action takes V2. || अ शॉर्टर एक्शन इंटरप्टिंग अ लॉन्गर पास्ट एक्शन टेक्स वी2.",
+    "Longer background action takes Past Continuous. || लॉन्गर बैकग्राउंड एक्शन टेक्स पास्ट कंटीन्यूअस.",
+    "Rang is the simple past form of ring. || रैंग इज़ द सिंपल पास्ट फॉर्म ऑफ रिंग."
+   ],
+   "trick": "While + Past Continuous, Simple Past (V2). || व्हाइल प्लस पास्ट कंटीन्यूअस, सिंपल पास्ट (वी2)."
+  },
+  {
+   "q": "If it rains, we ______ the match. || इफ इट रेन्स, वी ______ द मैच.",
+   "options": [
+    "cancelled || कैंसल्ड",
+    "would cancel || वुड कैंसल",
+    "will cancel || विल कैंसल",
+    "had cancelled || हैड कैंसल्ड"
+   ],
+   "answer": "C",
+   "points": [
+    "First conditional: If + Simple Present, Future Simple. || फर्स्ट कंडीशनल: इफ प्लस सिंपल प्रेजेंट, फ्यूचर सिंपल.",
+    "Main clause takes will/shall + V1. || मेन क्लॉज़ टेक्स विल/शैल प्लस वी1.",
+    "Used for real future possibilities. || यूज़्ड फॉर रियल फ्यूचर पॉसिबिलिटीज़."
+   ],
+   "trick": "If + V1/V1(s) ---> will + V1. || इफ प्लस वी1/वी1(एस) ---> विल प्लस वी1."
+  },
+  {
+   "q": "He ______ this car for five years now. || ही ______ दिस कार फॉर फाइव ईयर्स नाउ.",
+   "options": [
+    "owns || ओन्स",
+    "is owning || इज़ ओनिंग",
+    "has owned || हैज़ ओन्ड",
+    "has been owning || हैज़ बीन ओनिंग"
+   ],
+   "answer": "C",
+   "points": [
+    "'Own' is a stative verb and not used in continuous forms. || 'ओन' इज़ अ स्टेटिव वर्ब एंड नॉट यूज़्ड इन कंटीन्यूअस फॉर्म्स.",
+    "With 'for five years', use Present Perfect instead. || विथ 'फॉर फाइव ईयर्स', यूज़ प्रेजेंट परफेक्ट इनस्टेड.",
+    "Has owned correctly denotes state up to now. || हैज़ ओन्ड करेक्टली डिनोट्स स्टेट अप टू नाउ."
+   ],
+   "trick": "Stative verbs do not take -ing. || स्टेटिव वर्ब्स डू नॉट टेक -आईएनजी."
+  }
+ ]
+}
