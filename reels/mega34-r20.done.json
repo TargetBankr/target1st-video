@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 25 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 34",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "No sooner did the bell ring ______ the boys ran out. || नो सूनर डिड द बेल रिंग ______ द बॉयज़ रैन आउट.",
+   "options": [
+    "than || दैन",
+    "then || देन",
+    "when || व्हेन",
+    "before || बिफोर"
+   ],
+   "answer": "A",
+   "points": [
+    "'No sooner' is always paired with 'than'. || 'नो सूनर' इज़ ऑलवेज़ पेयर्ड विथ 'दैन'.",
+    "Auxiliary verb comes before the subject (inversion). || ऑक्सिलियरी वर्ब कम्स बिफोर द सब्जेक्ट (इनवर्जन).",
+    "Do not confuse 'than' with 'then'. || डू नॉट कन्फ्यूज़ 'दैन' विथ 'देन'."
+   ],
+   "trick": "No sooner ... than. || नो सूनर ... दैन."
+  },
+  {
+   "q": "She ______ for three hours. || शी ______ फॉर थ्री आवर्स.",
+   "options": [
+    "sings || सिंग्स",
+    "is singing || इज़ सिंगिंग",
+    "has been singing || हैज़ बीन सिंगिंग",
+    "was singing || वॉज़ सिंगिंग"
+   ],
+   "answer": "C",
+   "points": [
+    "'For three hours' shows duration up to present. || 'फॉर थ्री आवर्स' शोज़ ड्यूरेशन अप टू प्रेजेंट.",
+    "Present Perfect Continuous indicates ongoing duration. || प्रेजेंट परफेक्ट कंटीन्यूअस इंडिकेट्स ऑनगोइंग ड्यूरेशन.",
+    "Singular subject she takes has been + singing. || सिंगुलर सब्जेक्ट शी टेक्स हैज़ बीन प्लस सिंगिंग."
+   ],
+   "trick": "For + duration of time = Perfect Continuous. || फॉर प्लस ड्यूरेशन ऑफ टाइम इक्वल्स परफेक्ट कंटीन्यूअस."
+  },
+  {
+   "q": "I have not seen him ______ last Monday. || आइ हैव नॉट सीन हिम ______ लास्ट मंडे.",
+   "options": [
+    "from || फ्रॉम",
+    "for || फॉर",
+    "since || सिंस",
+    "by || बाइ"
+   ],
+   "answer": "C",
+   "points": [
+    "'Since' is used for a definite starting point in time. || 'सिंस' इज़ यूज़्ड फॉर अ डेफिनिट स्टार्टिंग पॉइंट इन टाइम.",
+    "'Last Monday' is a specific point of time. || 'लास्ट मंडे' इज़ अ स्पेसिफिक पॉइंट ऑफ टाइम.",
+    "'For' is used for a duration or period of time. || 'फॉर' इज़ यूज़्ड फॉर अ ड्यूरेशन ऑर पीरियड ऑफ टाइम."
+   ],
+   "trick": "Since = Point of time; For = Period of time. || सिंस इक्वल्स पॉइंट ऑफ टाइम; फॉर इक्वल्स पीरियड ऑफ टाइम."
+  },
+  {
+   "q": "When I saw him, he ______ chess. || व्हेन आइ सॉ हिम, ही ______ चेस.",
+   "options": [
+    "has played || हैज़ प्लेड",
+    "is playing || इज़ प्लेइंग",
+    "played || प्लेड",
+    "was playing || वॉज़ प्लेइंग"
+   ],
+   "answer": "D",
+   "points": [
+    "An ongoing action at a specific past moment uses Past Continuous. || ऐन ऑनगोइंग एक्शन ऐट अ स्पेसिफिक पास्ट मोमेंट यूज़ेस पास्ट कंटीन्यूअस.",
+    "'When I saw him' sets the past reference time. || 'व्हेन आइ सॉ हिम' सेट्स द पास्ट रेफरेंस टाइम.",
+    "Structure is was/were + V-ing. || स्ट्रक्चर इज़ वॉज़/वर प्लस वी-आईएनजी."
+   ],
+   "trick": "Past background activity = was/were + V-ing. || पास्ट बैकग्राउंड एक्टिविटी इक्वल्स वॉज़/वर प्लस वी-आईएनजी."
+  },
+  {
+   "q": "Scarcely had he reached the hall ______ it began to rain. || स्केयर्सली हैड ही रीच्ड द हॉल ______ इट बिगैन टू रेन.",
+   "options": [
+    "that || दैट",
+    "than || दैन",
+    "then || देन",
+    "when || व्हेन"
+   ],
+   "answer": "D",
+   "points": [
+    "Scarcely/Hardly is followed by when. || स्केयर्सली/हार्डली इज़ फॉलोड बाइ व्हेन.",
+    "The clause with scarcely uses Past Perfect had + V3. || द क्लॉज़ विथ स्केयर्सली यूज़ेस पास्ट परफेक्ट हैड प्लस वी3.",
+    "The subsequent clause takes Simple Past. || द सबसीक्वेंट क्लॉज़ टेक्स सिंपल पास्ट."
+   ],
+   "trick": "Hardly / Scarcely pair with 'when'. || हार्डली / स्केयर्सली पेयर विथ 'व्हेन'."
+  }
+ ]
+}

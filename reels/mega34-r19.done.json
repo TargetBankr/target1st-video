@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 25 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 34",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "He talks as if he ______ everything. || ही टॉक्स ऐज़ इफ ही ______ एव्रीथिंग.",
+   "options": [
+    "knew || न्यू",
+    "knows || नोज़",
+    "has known || हैज़ नोन",
+    "will know || विल नो"
+   ],
+   "answer": "A",
+   "points": [
+    "Clause after 'as if' indicating unreal situation uses past tense. || क्लॉज़ आफ्टर 'ऐज़ इफ' इंडिकेटिंग अनरियल सिचुएशन यूज़ेस पास्ट टेंस.",
+    "Knew expresses imaginary or non-factual present state. || न्यू एक्सप्रेसेज़ इमेजिनरी ऑर नॉन-फैक्चुअल प्रेजेंट स्टेट.",
+    "V2 expresses subjunctive meaning here. || वी2 एक्सप्रेसेज़ सब्जंक्टिव मीनिंग हियर."
+   ],
+   "trick": "As if / As though + V2 (unreal present). || ऐज़ इफ / ऐज़ दो प्लस वी2 (अनरियल प्रेजेंट)."
+  },
+  {
+   "q": "She usually ______ tea in the morning. || शी यूज़ुअली ______ टी इन द मॉर्निंग.",
+   "options": [
+    "has drunk || हैज़ ड्रंक",
+    "is drinking || इज़ ड्रिंकंग",
+    "drank || ड्रैंक",
+    "drinks || ड्रिंक्स"
+   ],
+   "answer": "D",
+   "points": [
+    "Adverb of frequency 'usually' takes Simple Present. || एडवर्ब ऑफ फ्रीक्वेंसी 'यूज़ुअली' टेक्स सिंपल प्रेजेंट.",
+    "Shows routine or habitual activity. || शोज़ रूटीन ऑर हैबिट्युअल एक्टिविटी.",
+    "Third person singular takes drinks. || थर्ड पर्सन सिंगुलर टेक्स ड्रिंक्स."
+   ],
+   "trick": "Usually/Often/Always = Simple Present. || यूज़ुअली/ऑफन/ऑलवेज़ इक्वल्स सिंपल प्रेजेंट."
+  },
+  {
+   "q": "The patient ______ before the doctor arrived. || द पेशेंट ______ बिफोर द डॉक्टर अराइव्ड.",
+   "options": [
+    "was dying || वॉज़ डाइंग",
+    "died || डाइड",
+    "has died || हैज़ डाइड",
+    "had died || हैड डाइड"
+   ],
+   "answer": "D",
+   "points": [
+    "Death occurred before doctor's arrival. || डेथ अकर्द बिफोर डॉक्टर्स अराइवल.",
+    "First completed action in the past takes had + V3. || फर्स्ट कंप्लीटेड एक्शन इन द पास्ट टेक्स हैड प्लस वी3.",
+    "The second action takes Simple Past (arrived). || द सेकंड एक्शन टेक्स सिंपल पास्ट (अराइव्ड)."
+   ],
+   "trick": "Past of the past = had + V3. || पास्ट ऑफ द पास्ट इक्वल्स हैड प्लस वी3."
+  },
+  {
+   "q": "Neither the teacher nor the students _____ present today. || नाइदर द टीचर नॉर द स्टूडेंट्स _____ प्रेज़ेंट टुडे.",
+   "options": [
+    "is || इज़",
+    "are || आर",
+    "was || वॉज़",
+    "has || हैज़"
+   ],
+   "answer": "B",
+   "points": [
+    "With neither-nor, verb agrees with the nearer subject students. || नाइदर-नॉर में वर्ब पास वाले सब्जेक्ट स्टूडेंट्स के अनुसार आर होगी.",
+    "Students is plural, so plural verb are is used. || स्टूडेंट्स प्लूरल है, इसलिए प्लूरल वर्ब आर लगेगी.",
+    "Either-or also follows the same proximity rule. || आइदर-ऑर भी इसी नज़दीकी के नियम का पालन करता है."
+   ],
+   "trick": "Neither-nor rule: match verb with the closest subject. || नाइदर-नॉर रूल: वर्ब को सबसे पास वाले सब्जेक्ट से मिलाओ."
+  },
+  {
+   "q": "Walk fast lest you ______ miss the train. || वॉक फास्ट लेस्ट यू ______ मिस द ट्रेन.",
+   "options": [
+    "could || कुड",
+    "would || वुड",
+    "should || शुड",
+    "might || माइट"
+   ],
+   "answer": "C",
+   "points": [
+    "Conjunction 'lest' is always followed by modal 'should'. || कंजंक्शन 'लेस्ट' इज़ ऑलवेज़ फॉलोड बाइ मॉडल 'शुड'.",
+    "'Lest' has a negative meaning: so that not. || 'लेस्ट' हैज़ अ नेगेटिव मीनिंग: सो दैट नॉट.",
+    "No negative word like not is used with lest. || नो नेगेटिव वर्ड लाइक नॉट इज़ यूज़्ड विथ लेस्ट."
+   ],
+   "trick": "Lest is always followed by 'should'. || लेस्ट इज़ ऑलवेज़ फॉलोड बाइ 'शुड'."
+  }
+ ]
+}

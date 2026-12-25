@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 25 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 16",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 34",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "16/20"
+ },
+ "questions": [
+  {
+   "q": "दिल्ली में 1857 के विद्रोह का वास्तविक सैन्य नेतृत्व किसने किया था?",
+   "options": [
+    "बहादुर शाह द्वितीय",
+    "ज़ीनत महल",
+    "हकीम अहसानुल्लाह",
+    "जनरल बख्त खान"
+   ],
+   "answer": "D",
+   "points": [
+    "दिल्ली में प्रतीकात्मक नेता बहादुर शाह थे, पर सैन्य नेतृत्व बख्त खान ने किया।",
+    "बख्त खान बरेली से अपनी सैन्य टुकड़ी लेकर दिल्ली पहुँचे थे।",
+    "उन्हें बहादुर शाह ने 'साहब-ए-आलम बहादुर' की उपाधि दी थी।"
+   ],
+   "trick": "दिल्ली में वक्त बदला बख्त खान ने।"
+  },
+  {
+   "q": "भारी जल (Heavy Water) का रासायनिक सूत्र क्या है?",
+   "options": [
+    "H2O",
+    "T2O",
+    "D2O",
+    "H2O2"
+   ],
+   "answer": "C",
+   "points": [
+    "भारी जल का रासायनिक सूत्र D2O (ड्यूटेरियम ऑक्साइड) होता है।",
+    "यह हाइड्रोजन के ड्यूटेरियम समस्थानिक से बनता है।",
+    "परमाणु भट्टी में इसका उपयोग मंदक (Moderator) के रूप में होता है।"
+   ],
+   "trick": "भारी जल = D2O (ड्यूटेरियम)"
+  },
+  {
+   "q": "'तालाब' का पर्यायवाची शब्द इनमें से कौन-सा है?",
+   "options": [
+    "उदधि",
+    "पयोधि",
+    "तुहिन",
+    "जलाशय"
+   ],
+   "answer": "D",
+   "points": [
+    "'जलाशय' तालाब का शुद्ध व मानक पर्यायवाची शब्द है।",
+    "तालाब के अन्य पर्यायवाची: सरोवर, ताल, पद्माकर, तड़ाग और सर।",
+    "'तुहिन' ओस/बर्फ का पर्यायवाची शब्द है।"
+   ],
+   "trick": "सर-सरोवर-तड़ाग = पानी भरा तालाब।"
+  },
+  {
+   "q": "पश्चिमी यमुना नहर का उद्गम स्थल कहाँ है?",
+   "options": [
+    "ताजेवाला",
+    "हथनीकुंड",
+    "मुनक",
+    "लोहारू"
+   ],
+   "answer": "A",
+   "points": [
+    "ताजेवाला हेडवर्क्स इस नहर का मुख्य द्वार है।",
+    "यहाँ से पानी नहर में प्रवाहित किया जाता है।",
+    "यह यमुनानगर जिले में स्थित है।"
+   ],
+   "trick": "ताजेवाला से नहर निकाली"
+  },
+  {
+   "q": "साहिबी नदी का उद्गम स्थल कौन सी पहाड़ियां हैं?",
+   "options": [
+    "शिवालिक",
+    "मोरनी",
+    "कैमूर",
+    "अरावली"
+   ],
+   "answer": "D",
+   "points": [
+    "साहिबी नदी राजस्थान में अरावली पहाड़ियों से निकलती है।",
+    "यह नदी हरियाणा की एक महत्वपूर्ण मौसमी नदी है।",
+    "अरावली श्रृंखला से निकलने के कारण इसमें वर्षा का जल अधिक रहता है।"
+   ],
+   "trick": "साहिबी बराबर अरावली की बेटी।"
+  }
+ ]
+}
