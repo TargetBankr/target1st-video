@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 26 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 11",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 35",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "11/20"
+ },
+ "questions": [
+  {
+   "q": "आधुनिक आवर्त सारणी में कुल कितने उर्ध्वाधर स्तंभ जिन्हें 'वर्ग' (Groups) कहा जाता है, मौजूद हैं?",
+   "options": [
+    "7",
+    "8",
+    "18",
+    "12"
+   ],
+   "answer": "C",
+   "points": [
+    "आधुनिक आवर्त सारणी में कुल 18 वर्ग (Vertical Columns) होते हैं।",
+    "एक ही वर्ग के सभी तत्वों के संयोजी इलेक्ट्रॉन समान होते हैं।",
+    "एक वर्ग के तत्वों के रासायनिक गुण समान होते हैं।"
+   ],
+   "trick": "आधुनिक सारणी में 18 समूह (Groups) हैं।"
+  },
+  {
+   "q": "हरियाणा में 'लू' क्या है?",
+   "options": [
+    "ठंडी हवा",
+    "चक्रवात",
+    "मानसून",
+    "गर्म शुष्क हवा"
+   ],
+   "answer": "D",
+   "points": [
+    "लू गर्मियों में चलने वाली गर्म और शुष्क हवा है।",
+    "यह मई-जून में विशेषकर चलती है।",
+    "यह उत्तर-पश्चिम भारत की प्रमुख विशेषता है।"
+   ],
+   "trick": "लू = गर्म 'लू' (Loo)।"
+  },
+  {
+   "q": "1875 में मुस्लिम समाज सुधार हेतु 'अलीगढ़ आंदोलन' किसने चलाया था?",
+   "options": [
+    "मिर्ज़ा गुलाम अहमद",
+    "सर सैयद अहमद खाँ",
+    "मौलाना अबुल कलाम आजाद",
+    "मोहम्मद अली जिन्ना"
+   ],
+   "answer": "B",
+   "points": [
+    "सर सैयद अहमद खाँ ने मुसलमानों में आधुनिक शिक्षा हेतु आंदोलन चलाया।",
+    "इन्होंने 1875 में 'मोहम्मडन एंग्लो-ओरिएंटल कॉलेज' की स्थापना की।",
+    "यही कॉलेज 1920 में 'अलीगढ़ मुस्लिम विश्वविद्यालय' (AMU) बना।"
+   ],
+   "trick": "अलीगढ़ आंदोलन = सर सैयद अहमद।"
+  },
+  {
+   "q": "शिवालिक की पहाड़ियाँ हरियाणा के कितने जिलों में फैली हैं?",
+   "options": [
+    "तीन",
+    "दो",
+    "चार",
+    "पाँच"
+   ],
+   "answer": "A",
+   "points": [
+    "मुख्यतः पंचकूला, अंबाला और यमुनानगर जिले हैं",
+    "ये जिले हरियाणा के उत्तरी छोर पर स्थित हैं",
+    "इन पहाड़ियों की औसत ऊँचाई 900 से 2300 मीटर है"
+   ],
+   "trick": "शिवालिक के 'तीन' जिले याद रखें (PAY - Panchkula, Ambala, Yamunanagar)"
+  },
+  {
+   "q": "हरियाणा का मुख्य जलवायु प्रकार क्या है?",
+   "options": [
+    "उष्णकटिबंधीय आर्द्र",
+    "भूमध्यरेखीय",
+    "उपोष्णकटिबंधीय शुष्क",
+    "ध्रुवीय"
+   ],
+   "answer": "C",
+   "points": [
+    "हरियाणा एक महाद्वीपीय प्रकार की जलवायु वाला राज्य है।",
+    "यहाँ की जलवायु उपोष्णकटिबंधीय शुष्क है।",
+    "गर्मियों में अधिक गर्मी और सर्दियों में अधिक ठंड होती है।"
+   ],
+   "trick": "हरियाणा: महाद्वीपीय (Continental) और शुष्क।"
+  }
+ ]
+}

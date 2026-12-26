@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 26 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 16",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 35",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "16/20"
+ },
+ "questions": [
+  {
+   "q": "सफेदी करने के बाद दीवारों पर चमक किस पदार्थ के बनने से आती है?",
+   "options": [
+    "कैल्शियम ऑक्साइड",
+    "कैल्शियम सल्फेट",
+    "कैल्शियम कार्बोनेट",
+    "कैल्शियम क्लोराइड"
+   ],
+   "answer": "C",
+   "points": [
+    "Ca(OH)2 वायु की CO2 से क्रिया करके CaCO3 बनाता है।",
+    "संगमरमर का रासायनिक सूत्र भी CaCO3 ही होता है।",
+    "यह अभिक्रिया 2 से 3 दिन में पूरी होती है।"
+   ],
+   "trick": "दीवार की चमक = संगमरमर (CaCO3)"
+  },
+  {
+   "q": "बड़खल झील का निर्माण कब हुआ था?",
+   "options": [
+    "1947",
+    "1966",
+    "1950",
+    "1975"
+   ],
+   "answer": "C",
+   "points": [
+    "बड़खल झील फरीदाबाद में स्थित है।",
+    "इसका निर्माण सिंचाई के उद्देश्य से हुआ था।",
+    "1950 में यह बनकर तैयार हुई थी।"
+   ],
+   "trick": "बड़खल फरीदाबाद में, 1950 याद रखें।"
+  },
+  {
+   "q": "'अथ' शब्द का सही विलोम शब्द क्या होता है?",
+   "options": [
+    "अल्प",
+    "अन्त",
+    "अधः",
+    "इति"
+   ],
+   "answer": "D",
+   "points": [
+    "'अथ' (प्रारंभ) का सही विलोम शब्द 'इति' (समाप्ति) होता है।",
+    "जैसे ग्रंथ के आरंभ में 'अथ' और अंत में 'इति' लिखा जाता है।",
+    "'अधः' का विलोम शब्द 'उपरि' होता है।"
+   ],
+   "trick": "अथ = शुरुआत, इति = अंत।"
+  },
+  {
+   "q": "'सृष्टि' शब्द का सही विलोम शब्द क्या है?",
+   "options": [
+    "प्रलय",
+    "विनाश",
+    "संसार",
+    "निर्माण"
+   ],
+   "answer": "A",
+   "points": [
+    "'सृष्टि' (रचना) का सही विलोम शब्द 'प्रलय' (विनाश) होता है।",
+    "'निर्माण' का सही विलोम शब्द 'ध्वंस' या 'विनाश' होता है।",
+    "सृष्टि का अर्थ ईश्वर द्वारा संसार की रचना करना है।"
+   ],
+   "trick": "सृष्टि से संसार बनता है, प्रलय से मिटता है।"
+  },
+  {
+   "q": "आधुनिक आवर्त नियम (Modern Periodic Law) का प्रतिपादन किसने किया था?",
+   "options": [
+    "दमित्री मेंडलीफ",
+    "रदरफोर्ड",
+    "हेनरी मोसले",
+    "नील्स बोर"
+   ],
+   "answer": "C",
+   "points": [
+    "1913 में हेनरी मोसले ने बताया कि परमाणु संख्या तत्वों का मूल गुण है।",
+    "आधुनिक आवर्त नियम के अनुसार तत्वों के गुण परमाणु संख्या के आवर्ती फलन होते हैं।",
+    "मोसले ने आवर्त सारणी में सुधार कर नया आधार दिया।"
+   ],
+   "trick": "मोसले = मॉडर्न (आधुनिक) आवर्त नियम।"
+  }
+ ]
+}

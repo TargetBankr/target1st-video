@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 26 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 4",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 35",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "4/20"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा की अधिकांश मृदा किस प्रकार की है?",
+   "options": [
+    "लाल बलुई मृदा",
+    "पर्वतीय मृदा",
+    "काली मृदा",
+    "कछारी मृदा"
+   ],
+   "answer": "D",
+   "points": [
+    "हरियाणा का अधिकांश भाग गंगा-यमुना के मैदानों का हिस्सा है।",
+    "यहाँ की मिट्टी मुख्य रूप से जलोढ़ (कछारी) है।",
+    "यह मृदा कृषि के लिए अत्यधिक उपजाऊ मानी जाती है।"
+   ],
+   "trick": "हरियाणा का मैदान, जलोढ़ का वरदान।"
+  },
+  {
+   "q": "हरियाणा में 'गेहूं का कटोरा' किस जिले को कहते हैं?",
+   "options": [
+    "करनाल",
+    "हिसार",
+    "सिरसा",
+    "जींद"
+   ],
+   "answer": "C",
+   "points": [
+    "सिरसा जिला गेहूं और कपास के उत्पादन में अग्रणी है।",
+    "इसे हरियाणा का अन्न भंडार भी कहा जाता है।",
+    "सिरसा का भौगोलिक विस्तार कृषि के लिए अनुकूल है।"
+   ],
+   "trick": "सिर (सिरसा) से गेहूं की फसल उगती है।"
+  },
+  {
+   "q": "द्रव्यमान संरक्षण का नियम (Law of Conservation of Mass) किसने दिया था?",
+   "options": [
+    "जे जे थॉमसन",
+    "जॉन डाल्टन",
+    "ऐंटोनी लावोसियर",
+    "रदरफोर्ड"
+   ],
+   "answer": "C",
+   "points": [
+    "लावोसियर को आधुनिक रसायन विज्ञान का जनक माना जाता है।",
+    "इस नियम के अनुसार रासायनिक अभिक्रिया में द्रव्यमान न बनता है न नष्ट होता है।",
+    "इसी नियम के कारण रासायनिक समीकरणों को संतुलित किया जाता है।"
+   ],
+   "trick": "द्रव्यमान बचाया = लावोसियर ने सिखाया"
+  },
+  {
+   "q": "आधुनिक आवर्त सारणी में कुल कितने क्षैतिज पंक्तियां या 'आवर्त' (Periods) हैं?",
+   "options": [
+    "18",
+    "7",
+    "8",
+    "10"
+   ],
+   "answer": "B",
+   "points": [
+    "आवर्त सारणी में क्षैतिज पंक्तियों को आवर्त (Periods) कहते हैं।",
+    "कुल आवर्तों की संख्या 7 है।",
+    "पहले आवर्त में सबसे कम यानी केवल 2 तत्व होते हैं।"
+   ],
+   "trick": "सात आवर्त = 7 Periods screen पर || बोलने में।"
+  },
+  {
+   "q": "'मूक' शब्द का सही विलोम शब्द क्या होगा?",
+   "options": [
+    "बधिर",
+    "वाचाल",
+    "अंधा",
+    "हंसमुख"
+   ],
+   "answer": "B",
+   "points": [
+    "'मूक' (जो बोल न सके) का सही विलोम 'वाचाल' (अधिक बोलने वाला) है।",
+    "'बधिर' का अर्थ होता है जो सुन न सके।",
+    "मूक और वाचाल परस्पर विलोम शब्द युग्म हैं।"
+   ],
+   "trick": "मूक = चुप रहने वाला, वाचाल = बकबक करने वाला।"
+  }
+ ]
+}

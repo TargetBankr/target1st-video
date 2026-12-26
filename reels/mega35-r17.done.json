@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए, फिर मिलाइए! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 26 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 17",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 35",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए, फिर मिलाइए!",
+  "intro_small": "5 प्रश्न · आख़िर तक देखिए",
+  "promo": true,
+  "reel_of": "17/20"
+ },
+ "questions": [
+  {
+   "q": "'ऋजु' शब्द का सही विलोम शब्द क्या है?",
+   "options": [
+    "वक्र",
+    "सीधा",
+    "सरल",
+    "त्रिकोण"
+   ],
+   "answer": "A",
+   "points": [
+    "'ऋजु' (सीधा) का सही तत्सम विलोम शब्द 'वक्र' (टेढ़ा) होता है।",
+    "'सरल' का विलोम शब्द 'कठिन' या 'कुटिल' होता है।",
+    "यह शब्द हिंदी व्याकरण परीक्षा का बहुत प्रिय प्रश्न है।"
+   ],
+   "trick": "ऋजु रेखा = सीधी रेखा, वक्र रेखा = टेढ़ी रेखा।"
+  },
+  {
+   "q": "हरियाणा की सबसे ऊँची चोटी 'करोह' किस श्रेणी में है?",
+   "options": [
+    "मेवात",
+    "अरावली",
+    "शिवालिक",
+    "कैमूर"
+   ],
+   "answer": "C",
+   "points": [
+    "करोह चोटी मोरनी पहाड़ियों में स्थित है",
+    "इसकी ऊँचाई लगभग 1514 मीटर है",
+    "यह शिवालिक की उप-श्रेणी का हिस्सा है"
+   ],
+   "trick": "करोह = शिवालिक का सिर"
+  },
+  {
+   "q": "किस धातु का गलनांक (Melting Point) सबसे अधिक होता है?",
+   "options": [
+    "टंगस्टन",
+    "लोहा",
+    "सोना",
+    "प्लैटिनम"
+   ],
+   "answer": "A",
+   "points": [
+    "टंगस्टन (W) का गलनांक अत्यधिक उच्च (लगभग 3422°C) होता है।",
+    "इसी गुण के कारण इसका उपयोग बिजली के बल्ब के फिलामेंट में किया जाता है।",
+    "टंगस्टन का संकेत 'W' (Wolfram) होता है।"
+   ],
+   "trick": "उच्चतम गलनांक धातु = टंगस्टन (W)।"
+  },
+  {
+   "q": "शिवालिक पहाड़ियों से कौन सी नदी हरियाणा में प्रवेश करती है?",
+   "options": [
+    "साहिबी",
+    "यमुना",
+    "घग्घर",
+    "दोहन"
+   ],
+   "answer": "C",
+   "points": [
+    "घग्घर नदी शिवालिक की पहाड़ियों से निकलती है",
+    "यह नदी पंचकूला के पास से प्रवेश करती है",
+    "यमुना नदी हिमालय से आती है पर शिवालिक का हिस्सा नहीं"
+   ],
+   "trick": "घग्घर गिरी शिवालिक से"
+  },
+  {
+   "q": "'तिमिर' शब्द का सही विलोम शब्द क्या होगा?",
+   "options": [
+    "किरण",
+    "आलोक",
+    "रश्मि",
+    "अंधकार"
+   ],
+   "answer": "B",
+   "points": [
+    "'तिमिर' (अंधेरा) का तत्सम विलोम शब्द 'आलोक' या 'प्रकाश' होता है।",
+    "'अंधकार' (तद्भव रूप) का विलोम शब्द 'उजाला' होता है।",
+    "व्याकरण नियम अनुसार तत्सम का विलोम तत्सम ही बनता है।"
+   ],
+   "trick": "तिमिर का अर्थ अंधेरा और आलोक का अर्थ प्रकाश।"
+  }
+ ]
+}

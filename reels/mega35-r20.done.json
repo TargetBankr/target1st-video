@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 26 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 35",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "The committee _____ divided in their opinions. || द कमिटी _____ डिवाइडेड इन देयर ओपिनियंस.",
+   "options": [
+    "was || वॉज़",
+    "were || वर",
+    "is || इज़",
+    "has || हैज़"
+   ],
+   "answer": "B",
+   "points": [
+    "When a collective noun is divided, it takes a plural verb. || जब कलेक्टिव नाउन में मतभेद हो, तो प्लूरल वर्ब आती है.",
+    "Their opinions indicates the members are acting separately. || देयर ओपिनियंस दर्शाता है कि सदस्य अलग-अलग राय रखते हैं.",
+    "When unanimous, collective nouns take a singular verb. || जब एकमत हों, तो कलेक्टिव नाउन सिंगुलर वर्ब लेते हैं."
+   ],
+   "trick": "Divided collective noun = plural were. || विभाजित कलेक्टिव नाउन = प्लूरल वर."
+  },
+  {
+   "q": "A number of students _____ absent from the lecture. || अ नंबर ऑफ स्टूडेंट्स _____ एब्सेंट फ्रॉम द लेक्चर.",
+   "options": [
+    "were || वर",
+    "was || वॉज़",
+    "is || इज़",
+    "has || हैज़"
+   ],
+   "answer": "A",
+   "points": [
+    "A number of takes a plural verb were. || अ नंबर ऑफ के साथ प्लूरल वर्ब वर आती है.",
+    "A number of means many, so it behaves as plural. || अ नंबर ऑफ का अर्थ कई होता है, अतः यह बहुवचन है.",
+    "The number of always takes a singular verb. || द नंबर ऑफ हमेशा सिंगुलर वर्ब लेता है."
+   ],
+   "trick": "A number = plural (were); The number = singular (was). || अ नंबर = प्लूरल (वर); द नंबर = सिंगुलर (वॉज़)."
+  },
+  {
+   "q": "The number of applicants _____ increasing every year. || द नंबर ऑफ एप्लिकेंट्स _____ इन्क्रीज़िंग एव्री ईयर.",
+   "options": [
+    "is || इज़",
+    "are || आर",
+    "were || वर",
+    "have || हैव"
+   ],
+   "answer": "A",
+   "points": [
+    "The phrase the number of always takes a singular verb. || द नंबर ऑफ हमेशा सिंगुलर वर्ब लेता है.",
+    "The subject is the singular noun number, not applicants. || यहाँ मुख्य कर्ता नंबर है, जो सिंगुलर है.",
+    "In contrast, a number of takes a plural verb. || इसके विपरीत, अ नंबर ऑफ प्लूरल वर्ब लेता है."
+   ],
+   "trick": "The number specifies a single figure: use is. || द नंबर एक निश्चित संख्या है: इज़ लगाओ."
+  },
+  {
+   "q": "Bread and butter _____ his favorite breakfast. || ब्रेड एंड बटर _____ हिज़ फेवरेट ब्रेकफ़ास्ट.",
+   "options": [
+    "is || इज़",
+    "are || आर",
+    "were || वर",
+    "have || हैव"
+   ],
+   "answer": "A",
+   "points": [
+    "Two nouns expressing one single idea take a singular verb. || एक ही विचार या वस्तु व्यक्त करने वाले दो नाउन सिंगुलर वर्ब लेते हैं.",
+    "Bread and butter acts as a single food item here. || ब्रेड एंड बटर यहाँ एक संपूर्ण भोजन के रूप में प्रयुक्त है.",
+    "Slow and steady also takes singular verb wins. || स्लो एंड स्टेडी भी सिंगुलर वर्ब विन्स लेता है."
+   ],
+   "trick": "One combo dish: singular verb is. || एक कॉम्बो डिश: सिंगुलर वर्ब इज़."
+  },
+  {
+   "q": "Each of the boys _____ received a certificate. || ईच ऑफ द बॉयज़ _____ रिसीव्ड अ सर्टिफिकेट.",
+   "options": [
+    "has || हैज़",
+    "have || हैव",
+    "are || आर",
+    "were || वर"
+   ],
+   "answer": "A",
+   "points": [
+    "Each of is followed by plural noun but singular verb. || ईच ऑफ के बाद प्लूरल नाउन पर सिंगुलर वर्ब आती है.",
+    "The true grammatical subject here is each, which is singular. || यहाँ वास्तविक सब्जेक्ट ईच है, जो सिंगुलर है.",
+    "Either of and neither of also take singular verbs. || आइदर ऑफ और नाइदर ऑफ भी सिंगुलर वर्ब लेते हैं."
+   ],
+   "trick": "Each means one by one: always singular has. || ईच का मतलब एक-एक करके: हमेशा सिंगुलर हैज़."
+  }
+ ]
+}

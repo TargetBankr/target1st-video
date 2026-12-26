@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 26 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 35",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "Ten kilometers _____ a long distance to walk on foot. || टेन किलोमीटर्स _____ अ लॉन्ग डिस्टेंस टू वॉक ऑन फुट.",
+   "options": [
+    "are || आर",
+    "have || हैव",
+    "were || वर",
+    "is || इज़"
+   ],
+   "answer": "D",
+   "points": [
+    "A definite distance taken as a single unit takes singular verb. || निश्चित दूरी जब एक इकाई मानी जाए तो सिंगुलर वर्ब लेती है.",
+    "Ten kilometers refers to one complete journey here. || टेन किलोमीटर्स यहाँ एक पूरी यात्रा को दर्शाता है.",
+    "Definite amounts of money and time also take singular verbs. || निश्चित धन और समय भी सिंगुलर वर्ब लेते हैं."
+   ],
+   "trick": "Distance as one unit = singular is. || दूरी जब एक इकाई हो = सिंगुलर इज़."
+  },
+  {
+   "q": "The captain, along with his players, _____ practicing hard. || द कैप्टन, अलॉन्ग विद हिज़ प्लेयर्स, _____ प्रैक्टिसिंग हार्ड.",
+   "options": [
+    "is || इज़",
+    "are || आर",
+    "were || वर",
+    "have || हैव"
+   ],
+   "answer": "A",
+   "points": [
+    "With along with, verb agrees with the first subject captain. || अलॉन्ग विद से जुड़ने पर वर्ब पहले सब्जेक्ट कैप्टन के अनुसार आती है.",
+    "The first subject captain is singular, so verb is is correct. || पहला सब्जेक्ट कैप्टन सिंगुलर है, इसलिए वर्ब इज़ सही है.",
+    "Together with and as well as follow this same rule. || टुगेदर विद और ऐज़ वेल ऐज़ भी इसी नियम पर चलते हैं."
+   ],
+   "trick": "Along with: always look at the first subject. || अलॉन्ग विद: हमेशा पहले सब्जेक्ट को देखो."
+  },
+  {
+   "q": "The jury _____ selected its chairman unanimously. || द ज्यूरी _____ सिलेक्टेड इट्स चेयरमैन यूनानिमसली.",
+   "options": [
+    "have || हैव",
+    "has || हैज़",
+    "are || आर",
+    "were || वर"
+   ],
+   "answer": "B",
+   "points": [
+    "Collective nouns acting as one single body take singular verbs. || एक इकाई के रूप में कार्य करने वाला कलेक्टिव नाउन सिंगुलर वर्ब लेता है.",
+    "The pronoun its confirms singular usage here. || प्रोनाउन इट्स यहाँ सिंगुलर प्रयोग की पुष्टि करता है.",
+    "Has selected shows the united decision of the jury. || हैज़ सिलेक्टेड ज्यूरी के सर्वसम्मत फैसले को दिखाता है."
+   ],
+   "trick": "Unanimous / its = singular has. || सर्वसम्मत / इट्स = सिंगुलर हैज़."
+  },
+  {
+   "q": "Not only the principal but also the teachers _____ present. || नॉट ओनली द प्रिंसिपल बट ऑल्सो द टीचर्स _____ प्रेज़ेंट.",
+   "options": [
+    "was || वॉज़",
+    "is || इज़",
+    "were || वर",
+    "has || हैज़"
+   ],
+   "answer": "C",
+   "points": [
+    "With not only... but also, verb agrees with the nearer subject. || नॉट ओनली... बट ऑल्सो में वर्ब पास वाले सब्जेक्ट के अनुसार आती है.",
+    "Teachers is plural and closest to the blank, so were is used. || टीचर्स बहुवचन है और रिक्त स्थान के पास है, अतः वर आएगा.",
+    "If teachers were first, singular verb would be used. || यदि टीचर्स पहले होता, तो सिंगुलर वर्ब वॉज़ आती."
+   ],
+   "trick": "Not only... but also: closest subject decides the verb. || नॉट ओनली... बट ऑल्सो: पास वाला सब्जेक्ट वर्ब तय करता है."
+  },
+  {
+   "q": "Mathematics _____ considered a difficult subject by many. || मैथमेटिक्स _____ कन्सिडर्ड अ डिफिकल्ट सब्जेक्ट बाई मेनी.",
+   "options": [
+    "have || हैव",
+    "are || आर",
+    "were || वर",
+    "is || इज़"
+   ],
+   "answer": "D",
+   "points": [
+    "Names of subjects ending in -s take a singular verb. || -s पर समाप्त होने वाले विषयों के नाम सिंगुलर वर्ब लेते हैं.",
+    "Mathematics is singular in meaning despite ending in s. || मैथमेटिक्स में s लगा है पर अर्थ में यह सिंगुलर है.",
+    "Physics, Politics, and Economics also take singular verbs. || फिजिक्स, पॉलिटिक्स और इकोनॉमिक्स भी सिंगुलर वर्ब लेते हैं."
+   ],
+   "trick": "Subject name ending in -s = singular verb is. || विषय का नाम -s पर खत्म = सिंगुलर वर्ब इज़."
+  }
+ ]
+}
