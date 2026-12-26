@@ -1,0 +1,46 @@
+name: "Tool · Telegram ending on ready reels"
+
+# Adds the Telegram card to reels/stories that are built but not posted yet. Uses no Gemini or Sarvam tokens.
+# Runs by itself every 3 hours until all are done (already-done ones are skipped). Run by hand for a test.
+
+on:
+  schedule:
+    - cron: "40 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "How many videos this run"
+        default: "80"
+      pdfs:
+        description: "Also make the free PDFs (release telegram-pdfs)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-ending
+
+jobs:
+  stamp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: awalsh128/cache-apt-pkgs-action@v1
+        with:
+          packages: ffmpeg fonts-noto-core fonts-freefont-ttf fonts-noto-color-emoji
+          version: 1.1
+      - run: pip install edge-tts playwright segno
+      - name: Browser check
+        run: command -v google-chrome >/dev/null 2>&1 || playwright install --with-deps chromium
+      - name: Add the Telegram ending
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIMIT: ${{ inputs.limit }}
+          PDFS: ${{ inputs.pdfs }}
+        run: python -u tools/tg_stamp.py --limit "${LIMIT:-80}" $([ "$PDFS" = "true" ] && echo --pdfs)
