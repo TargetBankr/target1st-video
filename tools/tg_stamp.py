@@ -15,6 +15,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -56,11 +57,20 @@ def make_card(d):
         page.evaluate("document.fonts.ready")
         page.screenshot(path=str(png))
         browser.close()
-    try:
-        asyncio.run(build.edge_save(build.tg_step(META, "reel")["say"], "hi-IN-MadhurNeural", "+35%", "+0Hz", mp3))
-    except Exception as e:
-        sys.exit(f"Free Edge voice failed, nothing was changed: {e}")
-    return png, mp3, max(4.0, build.probe(mp3) + 0.4)
+    say = build.tg_step(META, "reel")["say"]
+    for n, (voice, rate) in enumerate((("hi-IN-MadhurNeural", "+35%"), ("hi-IN-MadhurNeural", "+0%"),
+                                       ("hi-IN-SwaraNeural", "+0%"), ("hi-IN-SwaraNeural", "+0%"))):
+        try:
+            asyncio.run(build.edge_save(say, voice, rate, "+0Hz", mp3))
+            if mp3.stat().st_size > 0:
+                return png, mp3, max(4.0, build.probe(mp3) + 0.4)
+        except Exception as e:
+            print(f"Edge voice try {n + 1} failed: {str(e)[:120]}", flush=True)
+            time.sleep(10)
+    # never stop for the voice: a silent 4 s card still shows the QR and the words
+    print("::warning::No free Edge voice right now, the card is added without a voice")
+    build.run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "4", mp3])
+    return png, mp3, 4.0
 
 
 def stamp(src, out, png, mp3, secs, story):
