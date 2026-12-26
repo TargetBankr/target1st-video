@@ -451,7 +451,7 @@ def promo_items(meta):
     assets/qr-*.png pictures - but those are the Haryana Group D notes and mocks, so only for Group D videos."""
     if meta.get("promo_items"):
         return meta["promo_items"][:2]
-    own = [{"url": it["url"], "label": it["label"] or "स्कैन करें"} for it in qr_list(meta)]
+    own = [{"url": it["url"], "label": it["label"] or "स्कैन करें"} for it in store_qr(meta)]
     if own:
         return own
     return PROMO_ITEMS[:2] if exam_info(meta)[0] == "groupd" else []
@@ -462,6 +462,63 @@ def promo_title(meta):
         return meta["promo_title"]
     name = exam_info(meta)[1]
     return f"{name} के नोट्स और मॉक टेस्ट" if name else "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए"
+
+
+# Telegram call on every video: a QR slide with a voice line (long videos: about 30% in and before the outro;
+# reels/stories: at the end). meta "telegram": false turns it off, or give another link. meta "tg_say" = own voice line.
+TG_URL = "https://t.me/Target1steverywhere"
+
+
+def tg_url(meta):
+    v = meta.get("telegram", True)
+    if v is False or str(v).strip().lower() in ("", "off", "false", "no"):
+        return ""
+    return v.strip() if isinstance(v, str) and "t.me/" in v else TG_URL
+
+
+def store_qr(meta):
+    """The video's own QR links without the Telegram one (that has its own slide)."""
+    key = lambda u: u.lower().split("t.me/")[-1].strip("/ ")
+    tg = tg_url(meta)
+    return [it for it in qr_list(meta) if not (tg and "t.me/" in it["url"].lower() and key(it["url"]) == key(tg))]
+
+
+def tg_step(meta, aspect):
+    say = meta.get("tg_say") or (
+        "इस वीडियो के सारे सवालों की फ्री पीडीएफ हमारे टेलीग्राम पर है। क्यू आर स्कैन कीजिए, या डिस्क्रिप्शन के लिंक से जॉइन कीजिए।"
+        if aspect != "reel" else
+        "इन सवालों की फ्री पीडीएफ हमारे टेलीग्राम चैनल पर है। लिंक बायो में है, अभी जॉइन कीजिए।")
+    return {"state": {"mode": "tgcta"}, "say": say, "min_dur": float(meta.get("tg_secs", 6.0))}
+
+
+def write_pdf(meta, qs, path):
+    """Questions with answers and points: the free PDF the Telegram line promises."""
+    from playwright.sync_api import sync_playwright
+    esc = lambda t: html.escape(str(t), quote=False)
+    rows = ""
+    for i, q in enumerate(qs, 1):
+        ans = q["answer"].strip().upper()
+        rows += (f'<section><h3>{i}. {esc(q["q"])}</h3>'
+                 + "".join(f"<div>{l}) {esc(t)}</div>" for l, t in zip("ABCD", q["options"]))
+                 + f'<p><b>सही उत्तर: {ans}) {esc(q["options"]["ABCD".index(ans)])}</b></p><ul>'
+                 + "".join(f'<li>{esc(norm_point(p)["show"])}</li>' for p in q["points"]) + "</ul>"
+                 + (f'<p>ट्रिक: {esc(norm_point(q["trick"])["show"])}</p>' if q.get("trick") else "") + "</section>")
+    url = tg_url(meta)
+    doc = ('<html><head><meta charset="utf-8"><style>body{font-family:"Noto Sans Devanagari",sans-serif;font-size:13px;'
+           'line-height:1.5}section{break-inside:avoid;border-bottom:1px solid #ccc;padding:8px 0}h3{font-size:14px;margin:0 0 4px}'
+           'p{margin:4px 0}ul{margin:4px 0}</style></head><body>'
+           f'<h2>{esc(meta["title"])} {esc(meta.get("subtitle", ""))}</h2><p>Target1st · <a href="{html.escape(url)}">{esc(url)}</a></p>'
+           f'{rows}</body></html>')
+    with sync_playwright() as p:
+        try:
+            browser = p.chromium.launch(channel="chrome")
+        except Exception:
+            browser = p.chromium.launch()
+        page = browser.new_page()
+        page.set_content(doc)
+        page.evaluate("document.fonts.ready")
+        page.pdf(path=str(path), format="A4", margin={k: "14mm" for k in ("top", "bottom", "left", "right")})
+        browser.close()
 
 
 def qr_list(meta):
@@ -617,10 +674,16 @@ def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
     elif mode == "qrcta":
         cards = "".join(f'<div class="qrc"><img src="{qr_uri(it["url"])}">'
                         + (f'<div class="lab">{esc(it["label"])}</div>' if it["label"] else "") + '</div>'
-                        for it in qr_list(meta))
+                        for it in store_qr(meta))
         body = (f'<div class="promo-t">{esc(meta.get("qr_title", "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए"))}'
                 f'<small>{esc(meta.get("qr_sub", "लिंक डिस्क्रिप्शन में भी है"))}</small></div>'
                 f'<div class="qrs">{cards}</div>')
+    elif mode == "tgcta":
+        url = tg_url(meta)
+        where = "लिंक बायो में है" if reel else "लिंक डिस्क्रिप्शन में भी है"
+        body = (f'<div class="promo-t">इन सवालों की FREE PDF<small>Telegram जॉइन करें · {where}</small></div>'
+                f'<div class="qrs"><div class="qrc"><img src="{qr_uri(url)}">'
+                f'<div class="lab">{esc(url.split("t.me/")[-1])}</div></div></div>')
     elif mode == "outro":
         body = (f'<div class="center">{esc(meta.get("outro_show", "देखने के लिए धन्यवाद!"))}'
                 f'<small>{esc(meta.get("channel", "Target1st"))}</small></div>')
@@ -853,10 +916,12 @@ def make_steps(data, limit, fmt, aspect="wide", long_fx=False):
     check_secs = min(10.0, float(meta.get("checkpoint_secs", 9.0)))
     cta_at = 0       # the first checkpoint past 40% also asks for a subscribe, once
     qr_at = 0        # long video with a QR link: the big QR slide comes after this question (about 30% of the video)
-    if long_fx and qr_list(meta) and len(qs) >= 2:
+    if long_fx and store_qr(meta) and len(qs) >= 2:
         qr_at = min(len(qs) - 1, max(1, -(-len(qs) * 3 // 10)))
     qr_say = meta.get("qr_say") or "इस पेपर के नोट्स और मॉक टेस्ट चाहिए? स्क्रीन पर दिया QR कोड स्कैन कीजिए।"
     qr_secs = float(meta.get("qr_secs", 7.0))
+    tg_on = bool(tg_url(meta))
+    tg_at = min(len(qs) - 1, max(1, -(-len(qs) * 3 // 10))) if tg_on and aspect != "reel" and len(qs) >= 4 else 0
     if long_fx:
         pv = pick_preview(qs)
         hook_say = (f"नमस्कार दोस्तों! इस वीडियो में {len(qs)} प्रश्न हैं। पेन तैयार रखिए"
@@ -911,6 +976,9 @@ def make_steps(data, limit, fmt, aspect="wide", long_fx=False):
         if i in fillers:
             # spoken over the slide that is already on screen; the image is reused, so no new slide is rendered
             steps.append({"state": dict(steps[-1]["state"]), "say": fillers[i], "filler": True})
+    if tg_at:   # right after question tg_at (after its filler, checkpoint or store QR slide)
+        at = next(k for k, s in enumerate(steps) if s["state"]["mode"] == "q" and s["state"].get("i") == tg_at + 1)
+        steps.insert(at, tg_step(meta, aspect))
     if meta.get("promo") and aspect == "reel" and not promo_items(meta):
         # never show the Haryana Group D QR pictures on another exam's reel
         print(f"NOTE: promo skipped - no QR link for this exam ({exam_info(meta)[1] or 'unknown exam'}). "
@@ -934,6 +1002,8 @@ def make_steps(data, limit, fmt, aspect="wide", long_fx=False):
             steps.append({"state": {"mode": "promo", "a": n, "b": n}, "say": say2})
             if hold > 0:
                 steps.append({"state": {"mode": "promo", "a": n, "b": n}, "silence": hold})
+    if tg_on:   # end of the video; reels and stories get it only here
+        steps.append(tg_step(meta, aspect))
     if meta.get("story"):
         pass   # Instagram story: hook, one question, QR promo - no outro (a story is 60 s at most)
     else:
@@ -2013,7 +2083,7 @@ async def tts_all(steps, meta, work, fake, provider):
             if g_edge_path(s).exists() and not (s["mp3"].exists() and s["mp3"].stat().st_size > 0):
                 s["mp3"], s["edge_fb"] = g_edge_path(s), True  # Edge voice was used for this line in an earlier run
                 continue
-            if s.get("filler"):
+            if s.get("filler") or s["state"]["mode"] == "tgcta":
                 if s["mp3"] in seen:
                     continue  # same filler line used twice in one video: voice it once
                 seen.add(s["mp3"])
@@ -2109,7 +2179,7 @@ async def tts_all(steps, meta, work, fake, provider):
     # a filler line used twice in one video is voiced once (and paid for once)
     first, dup, todo_steps = {}, [], []
     for s in steps:
-        if s.get("filler"):
+        if s.get("filler") or s["state"]["mode"] == "tgcta":
             if s["say"] in first:
                 dup.append((s, first[s["say"]]))
                 continue
@@ -2215,7 +2285,7 @@ def reel_caption(meta, qs):
               (f"📚 {ename + ' के ' if ename else ''}नोट्स और मॉक टेस्ट: लिंक बायो और हाइलाइट्स में।"
                if meta.get("promo") else ""),
               f"📌 रोज़ ऐसे प्रश्नों के लिए {meta.get('channel', 'Target1st')} को फॉलो करें।",
-              "📲 Telegram: @Target1stsupport"]
+              (f"📲 Free PDF के लिए Telegram: {tg_url(meta)}" if tg_url(meta) else "📲 Telegram: @Target1stsupport")]
     if meta.get("caption_extra"):
         lines += [str(meta["caption_extra"])]
     lines += ["", " ".join(tags[:12])]
@@ -2380,8 +2450,8 @@ def main():
             if dur < 0.3:
                 sys.exit(f"Voice clip came out empty for: {s['say'][:60]}")
         s["dur"], s["pause"], s["wav"] = dur, pause, wav
-    if aspect == "reel" and not meta.get("story"):
-        steps = fit_reel(steps, float(meta.get("reel_max_secs", 178)))
+    if aspect == "reel":   # a story (60 s at most) is trimmed too, so the Telegram slide never pushes it over
+        steps = fit_reel(steps, 59.0 if meta.get("story") else float(meta.get("reel_max_secs", 178)))
     for s in steps:
         dur, wav = s["dur"], s["wav"]
         if "chapter" in s:
@@ -2426,8 +2496,16 @@ def main():
 
     title = (f'{meta["title"]} {meta.get("subtitle", "")} | {len(qs)} Questions with Answer & '
              f'Explanation | {meta.get("channel", "Target1st")}')
-    desc = [title, "", "Chapters:"] + [f"{fmt_time(c)} {name}" for c, name in chapters]
+    tg = tg_url(meta)
+    desc = [title, ""] + ([f"📲 Free PDF of these questions, join Telegram: {tg}", ""] if tg else []) + ["Chapters:"]
+    desc = desc + [f"{fmt_time(c)} {name}" for c, name in chapters]
     (out / "description.txt").write_text("\n".join(desc), encoding="utf-8")
+    if tg and aspect != "reel":
+        try:
+            write_pdf(meta, qs, out / "questions.pdf")
+            print(f"Free PDF written: {out / 'questions.pdf'} (post it on Telegram before the video goes live)")
+        except Exception as e:
+            print(f"::warning::The free PDF could not be made: {str(e)[:200]}")
     if aspect == "reel":
         (out / "caption.txt").write_text(reel_caption(meta, qs), encoding="utf-8")
         print(f"Instagram caption written: {out / 'caption.txt'}")

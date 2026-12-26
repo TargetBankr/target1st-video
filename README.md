@@ -22,6 +22,10 @@ Hindi questions show a small English line under the question and options. The bu
 
 Old JSONs that don't have the switch only make the YouTube video. If you want reels from an old JSON, use Actions > **Extra · Make reels from an old JSON**.
 
+### Telegram call
+
+Every video asks viewers to join https://t.me/Target1steverywhere for a free PDF of its questions: a QR slide with a voice line (long videos: about 30% in and near the end; reels and stories: at the end). The long video's release also has `<name>-questions.pdf`: **post it on Telegram before the video goes live.** Meta `"telegram": false` turns it off (or give another `t.me` link); `"tg_say"` changes the voice line. Put the same link in your Instagram bio.
+
 ## 3 · Post to Instagram
 
 **3 · Post to Instagram** runs every hour and posts finished reels and stories in these slots (India time):

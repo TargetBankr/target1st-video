@@ -271,7 +271,7 @@ def scenes(steps):
     out = []
     for s in steps:
         m = s["state"]["mode"]
-        key = "intro" if m == "intro" else ("end" if m in ("promo", "outro") else f"q{s['state']['i']}")
+        key = "intro" if m == "intro" else ("end" if m in ("promo", "outro", "tgcta") else f"q{s['state']['i']}")
         if out and out[-1]["key"] == key:
             out[-1]["steps"].append(s)
         else:
@@ -308,13 +308,15 @@ def build_video_long(bld, meta, steps, work, theme, out_mp4, voice_mix, total_fr
     track = "white@0.28" if theme == "night" else "black@0.2"
     # small QR in the corner for the whole video (meta qr / qr_url); hidden while the big QR slide is on screen
     qr_in, qr_fc = [], ""
-    links = bld.qr_list(meta) if meta.get("qr_corner", True) else []
+    links = []
+    if meta.get("qr_corner", True):   # the store link if the video has one, else Telegram
+        links = bld.store_qr(meta) or ([{"url": bld.tg_url(meta)}] if bld.tg_url(meta) else [])
     if links:
         qpng = fxd / "qr_corner.png"
         qpng.write_bytes(bld.qr_png_bytes(links[0]["url"]))
         size = int(meta.get("qr_corner_size", 170))
         pos = {"bl": "30:H-h-30", "br": "W-w-30:H-h-30", "tl": "30:30", "tr": "W-w-30:30"}[meta.get("qr_corner_pos", "bl")]
-        hide = "".join(f"+between(t,{s['t']:.3f},{s['t'] + s['dur']:.3f})" for s in steps if s["state"]["mode"] == "qrcta")
+        hide = "".join(f"+between(t,{s['t']:.3f},{s['t'] + s['dur']:.3f})" for s in steps if s["state"]["mode"] in ("qrcta", "tgcta"))
         en = f":enable='not(0{hide})'" if hide else ""
         qr_in = ["-loop", "1", "-framerate", str(FPS), "-t", f"{total:.3f}", "-i", qpng]
         qr_fc = f"[2:v]scale={size}:{size}[qrs];[vq][qrs]overlay={pos}{en}"
@@ -429,7 +431,7 @@ def sfx_events(meta, steps, kind="reel"):
         if kind == "long":   # calm: a soft whoosh on the hook, a pop on checkpoint and trick, a ding on every answer
             if m == "hook" and st.get("stage") == 0:
                 ev.append((t, "whoosh", 0.35))
-            elif m in ("check", "qrcta"):
+            elif m in ("check", "qrcta", "tgcta"):
                 ev.append((t, "pop", 0.35))
             elif (m == "answer" and st["pts"] == 0) or st.get("pick"):
                 ev.append((t, "ding", 0.35))
@@ -447,6 +449,8 @@ def sfx_events(meta, steps, kind="reel"):
         elif m == "trick":
             ev.append((t, "pop", 0.40))
         elif m == "promo" and st.get("a") == 1 and st.get("b") == 0:
+            ev.append((t, "pop", 0.45))
+        elif m == "tgcta":
             ev.append((t, "pop", 0.45))
         elif m == "promo" and st.get("b") == 1:
             ev.append((t, "pop", 0.45))

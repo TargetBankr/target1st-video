@@ -334,7 +334,7 @@ jobs:
               fi
             fi
             echo "=== Building $f ==="
-            rm -f output/caption.txt   # only reel builds (aspect: reel) write a caption; never reuse an old one
+            rm -f output/caption.txt output/questions.pdf   # only reel builds (aspect: reel) write a caption; never reuse an old one
             rc=0
             python -u build.py "$f" --out output --limit "${LIMIT:-0}" --theme "${THEME:-auto}" \
               --layout "${LAYOUT:-auto}" --format "${FORMAT:-auto}" --tts "${TTS:-auto}" || rc=$?
@@ -358,6 +358,10 @@ jobs:
             if [ -f output/caption.txt ]; then
               cp output/caption.txt "output/$name-caption.txt"
               assets+=("output/$name-caption.txt")
+            fi
+            if [ -f output/questions.pdf ]; then
+              cp output/questions.pdf "output/$name-questions.pdf"
+              assets+=("output/$name-questions.pdf")
             fi
             gh release create "video-$RUN_NO-$name" "${assets[@]}" \
               --title "$name (run $RUN_NO)" \
