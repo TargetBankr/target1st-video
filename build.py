@@ -485,7 +485,7 @@ def store_qr(meta):
 
 def tg_step(meta, aspect):
     say = meta.get("tg_say") or (
-        "इस वीडियो के सारे सवालों की फ्री पीडीएफ हमारे टेलीग्राम पर है। क्यू आर स्कैन कीजिए, या डिस्क्रिप्शन के लिंक से जॉइन कीजिए।"
+        "इस वीडियो के सारे सवालों की फ्री पीडीएफ कल हमारे टेलीग्राम पर आएगी। क्यू आर स्कैन करके, या डिस्क्रिप्शन के लिंक से अभी जॉइन कर लीजिए।"
         if aspect != "reel" else
         "इन सवालों की फ्री पीडीएफ हमारे टेलीग्राम चैनल पर है। लिंक बायो में है, अभी जॉइन कीजिए।")
     return {"state": {"mode": "tgcta"}, "say": say, "min_dur": float(meta.get("tg_secs", 6.0))}
@@ -681,7 +681,7 @@ def page_html(meta, qs, st, theme, layout, fmt, aspect="wide", fx=False):
     elif mode == "tgcta":
         url = tg_url(meta)
         where = "लिंक बायो में है" if reel else "लिंक डिस्क्रिप्शन में भी है"
-        body = (f'<div class="promo-t">इन सवालों की FREE PDF<small>Telegram जॉइन करें · {where}</small></div>'
+        body = (f'<div class="promo-t">इन सवालों की FREE PDF<small>{"" if reel else "कल Telegram पर · "}Telegram जॉइन करें · {where}</small></div>'
                 f'<div class="qrs"><div class="qrc"><img src="{qr_uri(url)}">'
                 f'<div class="lab">{esc(url.split("t.me/")[-1])}</div></div></div>')
     elif mode == "outro":
@@ -2497,7 +2497,7 @@ def main():
     title = (f'{meta["title"]} {meta.get("subtitle", "")} | {len(qs)} Questions with Answer & '
              f'Explanation | {meta.get("channel", "Target1st")}')
     tg = tg_url(meta)
-    desc = [title, ""] + ([f"📲 Free PDF of these questions, join Telegram: {tg}", ""] if tg else []) + ["Chapters:"]
+    desc = [title, ""] + ([f"📲 Free PDF of these questions comes on Telegram 1 day after this video, join: {tg}", ""] if tg else []) + ["Chapters:"]
     desc = desc + [f"{fmt_time(c)} {name}" for c, name in chapters]
     (out / "description.txt").write_text("\n".join(desc), encoding="utf-8")
     if tg and aspect != "reel":

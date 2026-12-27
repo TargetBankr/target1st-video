@@ -1,14 +1,14 @@
 name: "Tool · Post free PDFs to Telegram"
 
-# Posts each new questions PDF to the Telegram channel with your bot: right after a video build, after the
-# Telegram-ending run, and once every 3 hours as a safety net. Each file is posted only once (tg/posted.json).
+# Posts each questions PDF to the Telegram channel with your bot. A new long video's PDF goes out 24 hours after
+# the build (checked every hour); the PDFs of old sets go out at once. Each file is posted only once (tg/posted.json).
 
 on:
   workflow_run:
     workflows: ["2 · Build video + reels + stories", "Tool · Telegram ending on ready reels"]
     types: [completed]
   schedule:
-    - cron: "10 */3 * * *"
+    - cron: "10 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:

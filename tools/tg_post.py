@@ -15,6 +15,7 @@ import subprocess
 import sys
 import tempfile
 import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -22,6 +23,7 @@ import requests
 CHAT = os.environ.get("TELEGRAM_CHAT") or "@Target1steverywhere"
 TOKEN = re.sub(r"\s+", "", os.environ.get("TELEGRAM_BOT_TOKEN") or "")
 POSTED = Path("tg/posted.json")
+DELAY = timedelta(hours=24)     # a new long video gets a day of views before its answers are on Telegram
 
 
 def gh(*args):
@@ -37,7 +39,12 @@ def waiting():
     todo = {}
     for r in sorted((json.loads(x) for x in out.splitlines() if x.strip()), key=lambda r: r["c"]):
         for name in r["a"]:
-            if name.endswith("questions.pdf") and name not in sent:
+            if not name.endswith("questions.pdf") or name in sent:
+                continue
+            made = datetime.fromisoformat(r["c"].replace("Z", "+00:00"))
+            if r["t"] != "telegram-pdfs" and datetime.now(timezone.utc) - made < DELAY:
+                todo.pop(name, None)         # a video built less than a day ago: its PDF waits
+            else:
                 todo[name] = r["t"]          # the newest copy of a name wins
     return todo, sent
 
