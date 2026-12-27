@@ -1,0 +1,57 @@
+name: "Tool · Post free PDFs to Telegram"
+
+# Posts each new questions PDF to the Telegram channel with your bot: right after a video build, after the
+# Telegram-ending run, and once every 3 hours as a safety net. Each file is posted only once (tg/posted.json).
+
+on:
+  workflow_run:
+    workflows: ["2 · Build video + reels + stories", "Tool · Telegram ending on ready reels"]
+    types: [completed]
+  schedule:
+    - cron: "10 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list what would be posted"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-pdf
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Post the waiting PDFs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          DRY: ${{ inputs.dry_run }}
+        run: python -u tools/tg_post.py $([ "$DRY" = "true" ] && echo --dry-run)
+      - name: Remember what was posted
+        if: always()
+        run: |
+          [ -f tg/posted.json ] || exit 0
+          git config user.name "target1st-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add tg/posted.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Telegram: PDFs posted"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin "$(git branch --show-current)" && git push -q && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "::error::Could not save tg/posted.json"; exit 1

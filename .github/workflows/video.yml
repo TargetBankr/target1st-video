@@ -359,7 +359,7 @@ jobs:
               cp output/caption.txt "output/$name-caption.txt"
               assets+=("output/$name-caption.txt")
             fi
-            if [ -f output/questions.pdf ]; then
+            if [ -f output/questions.pdf ] && [ "${LIMIT:-0}" = "0" ]; then   # a test run's half PDF must not be posted
               cp output/questions.pdf "output/$name-questions.pdf"
               assets+=("output/$name-questions.pdf")
             fi
