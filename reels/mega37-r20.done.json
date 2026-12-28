@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 28 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 37",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Change into passive: 'She was reading a book.' || चेंज इंटू पैसिव: 'शी वॉज़ रीडिंग अ बुक.'",
+   "options": [
+    "A book is read by her. || अ बुक इज़ रेड बाय हर.",
+    "A book had been read. || अ बुक हैड बीन रेड.",
+    "A book was being read by her. || अ बुक वॉज़ बीइंग रेड बाय हर.",
+    "A book was read by her. || अ बुक वॉज़ रेड बाय हर."
+   ],
+   "answer": "C",
+   "points": [
+    "Past continuous changes to was/were + being + V3. || पास्ट कंटीन्यूअस चेंजेज़ टू वॉज़/वर + बीइंग + वी3.",
+    "Singular object takes 'was being'. || सिंगुलर ऑब्जेक्ट टेक्स 'वॉज़ बीइंग'.",
+    "Third form of read is pronounced 'red'. || थर्ड फॉर्म ऑफ़ रीड इज़ प्रोनाउंस्ड 'रेड'."
+   ],
+   "trick": "Was/were + V-ing becomes was/were + being + V3. || वॉज़/वर + वी-आईएनजी बिकम्स वॉज़/वर + बीइंग + वी3."
+  },
+  {
+   "q": "Change into passive: 'She writes a letter.' || चेंज इंटू पैसिव: 'शी राइट्स अ लैटर.'",
+   "options": [
+    "A letter was written by her. || अ लैटर वॉज़ रिटन बाय हर.",
+    "A letter is written by her. || अ लैटर इज़ रिटन बाय हर.",
+    "A letter is being written. || अ लैटर इज़ बीइंग रिटन.",
+    "A letter has been written. || अ लैटर हैज़ बीन रिटन."
+   ],
+   "answer": "B",
+   "points": [
+    "Present simple changes to is/am/are + V3. || प्रेजेंट सिंपल चेंजेज़ टू इज़/एम/आर + वी3.",
+    "Active subject 'she' becomes 'by her'. || एक्टिव सब्जेक्ट 'शी' बिकम्स 'बाय हर'.",
+    "Active object becomes passive subject. || एक्टिव ऑब्जेक्ट बिकम्स पैसिव सब्जेक्ट."
+   ],
+   "trick": "Present simple uses is/am/are + V3 in passive. || प्रेजेंट सिंपल यूज़ेस इज़/एम/आर + वी3 इन पैसिव."
+  },
+  {
+   "q": "Change into passive: 'He killed a snake.' || चेंज इंटू पैसिव: 'ही किल्ड अ स्नेक.'",
+   "options": [
+    "A snake is killed by him. || अ स्नेक इज़ किल्ड बाय हिम.",
+    "A snake was killed by him. || अ स्नेक वॉज़ किल्ड बाय हिम.",
+    "A snake had killed him. || अ स्नेक हैड किल्ड हिम.",
+    "A snake was being killed. || अ स्नेक वॉज़ बीइंग किल्ड."
+   ],
+   "answer": "B",
+   "points": [
+    "Past simple changes to was/were + V3. || पास्ट सिंपल चेंजेज़ टू वॉज़/वर + वी3.",
+    "Subject 'he' turns into 'him'. || सब्जेक्ट 'ही' टर्न्स इंटू 'हिम'.",
+    "The verb killed is the past participle form. || द वर्ब किल्ड इज़ द पास्ट पार्टिसिपल फॉर्म."
+   ],
+   "trick": "Past simple active takes was/were + V3. || पास्ट सिंपल एक्टिव टेक्स वॉज़/वर + वी3."
+  },
+  {
+   "q": "Change into passive: 'Shut the door.' || चेंज इंटू पैसिव: 'शट द डोर.'",
+   "options": [
+    "Let the door shut. || लेट द डोर शट.",
+    "The door is shut by you. || द डोर इज़ शट बाय यू.",
+    "You should shut the door. || यू शुड शट द डोर.",
+    "Let the door be shut. || लेट द डोर बी शट."
+   ],
+   "answer": "D",
+   "points": [
+    "Imperative order takes: Let + Object + be + V3. || इम्पेरेटिव ऑर्डर टेक्स: लेट + ऑब्जेक्ट + बी + वी3.",
+    "All three forms of shut are shut-shut-shut. || ऑल थ्री फॉर्म्स ऑफ़ शट आर शट-शट-शट.",
+    "Subject 'you' is understood in active orders. || सब्जेक्ट 'यू' इज़ अंडरस्टूड इन एक्टिव ऑर्डर्स."
+   ],
+   "trick": "Order sentence: Let + Object + be + V3. || ऑर्डर सेंटेंस: लेट + ऑब्जेक्ट + बी + वी3."
+  },
+  {
+   "q": "Change into passive: 'They are playing cricket.' || चेंज इंटू पैसिव: 'दे आर प्लेइंग क्रिकेट.'",
+   "options": [
+    "Cricket is played by them. || क्रिकेट इज़ प्लेड बाय देम.",
+    "Cricket is being played by them. || क्रिकेट इज़ बीइंग प्लेड बाय देम.",
+    "Cricket was played by them. || क्रिकेट वॉज़ प्लेड बाय देम.",
+    "Cricket has been played. || क्रिकेट हैज़ बीन प्लेड."
+   ],
+   "answer": "B",
+   "points": [
+    "Present continuous uses being + V3. || प्रेजेंट कंटीन्यूअस यूज़ेस बीइंग + वी3.",
+    "Subject 'they' becomes 'by them'. || सब्जेक्ट 'दे' बिकम्स 'बाय देम'.",
+    "Continuous tense always takes 'being'. || कंटीन्यूअस टेंस ऑलवेज टेक्स 'बीइंग'."
+   ],
+   "trick": "Continuous active always needs 'being' in passive. || कंटीन्यूअस एक्टिव ऑलवेज नीड्स 'बीइंग' इन पैसिव."
+  }
+ ]
+}

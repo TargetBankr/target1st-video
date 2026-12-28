@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए, फिर मिलाइए! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 28 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 12",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 37",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए, फिर मिलाइए!",
+  "intro_small": "5 प्रश्न · आख़िर तक देखिए",
+  "promo": true,
+  "reel_of": "12/20"
+ },
+ "questions": [
+  {
+   "q": "पीतल (Brass) किसका मिश्र धातु है?",
+   "options": [
+    "तांबा और टिन",
+    "लोहा और कार्बन",
+    "तांबा और जस्ता",
+    "सीसा और टिन"
+   ],
+   "answer": "C",
+   "points": [
+    "पीतल तांबा (Copper) और जस्ता (Zinc) का मिश्रण होता है।",
+    "कांसा (Bronze) तांबा और टिन से बनता है।",
+    "टांका (Solder) सीसा और टिन की मिश्र धातु है।"
+   ],
+   "trick": "पिताजी: पीतल = तांबा + जस्ता ||"
+  },
+  {
+   "q": "'जो सब कुछ जानता हो' वाक्यांश के लिए एक उपयुक्त शब्द क्या है?",
+   "options": [
+    "सर्वव्यापी",
+    "अल्पज्ञ",
+    "विज्ञ",
+    "सर्वज्ञ"
+   ],
+   "answer": "D",
+   "points": [
+    "'सर्व' (सब कुछ) और 'ज्ञ' (जानने वाला) के मेल से 'सर्वज्ञ' शब्द बनता है।",
+    "कम जानने वाले व्यक्ति को 'अल्पज्ञ' कहा जाता है।",
+    "किसी विषय का विशेष ज्ञान रखने वाले को 'विज्ञ' कहते हैं।"
+   ],
+   "trick": "सर्व = सब कुछ + ज्ञ = ज्ञानी/जानने वाला = सर्वज्ञ।"
+  },
+  {
+   "q": "सिरके (Vinegar) में मौजूद एसिटिक अम्ल का pH मान लगभग कितना होता है?",
+   "options": [
+    "10",
+    "7",
+    "3",
+    "14"
+   ],
+   "answer": "C",
+   "points": [
+    "सिरके में एसिटिक अम्ल होता है जिसका pH मान लगभग 3 होता है।",
+    "सिरके का उपयोग खाद्य पदार्थों के संरक्षण में किया जाता है।",
+    "7 से कम pH मान विलयन के अम्लीय होने का सूचक है।"
+   ],
+   "trick": "सिरका = pH 3 (अम्लीय)।"
+  },
+  {
+   "q": "बिजली का सबसे अच्छा सुचालक कौन सी धातु है?",
+   "options": [
+    "लोहा",
+    "चांदी",
+    "तांबा",
+    "एल्यूमीनियम"
+   ],
+   "answer": "B",
+   "points": [
+    "चांदी विद्युत और ऊष्मा की सबसे अच्छी सुचालक होती है।",
+    "तांबे का उपयोग सामान्य बिजली के तारों में किया जाता है क्योंकि यह सस्ती होती है।",
+    "ग्रेफाइट एकमात्र ऐसी अधातु है जो विद्युत की सुचालक है।"
+   ],
+   "trick": "चांदी बिजली में अव्वल ||"
+  },
+  {
+   "q": "रबर को vulcanize करने के लिए किस तत्व का प्रयोग होता है?",
+   "options": [
+    "फास्फोरस",
+    "कार्बन",
+    "सिलिकॉन",
+    "सल्फर"
+   ],
+   "answer": "D",
+   "points": [
+    "रबर को मजबूत और टिकाऊ बनाने के लिए सल्फर के साथ गर्म किया जाता है।",
+    "इस प्रक्रिया को वल्नीकरण (Vulcanization) कहते हैं।",
+    "प्राकृतिक रबर आइसोप्रीन का बहुलक है।"
+   ],
+   "trick": "रबर सल्फर से पक्की होए ||"
+  }
+ ]
+}

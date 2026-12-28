@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 28 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 37",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "1/20"
+ },
+ "questions": [
+  {
+   "q": "भारतीय स्वतंत्रता संग्राम के सबसे कम उम्र के शहीद कौन माने जाते हैं?",
+   "options": [
+    "चंद्रशेखर आज़ाद",
+    "भगत सिंह",
+    "खुदीराम बोस",
+    "शिवराम राजगुरु"
+   ],
+   "answer": "C",
+   "points": [
+    "खुदीराम बोस को मात्र 18 वर्ष की आयु में फांसी दी गई थी।",
+    "उन्हें 11 अगस्त 1908 को मुज़फ़्फ़रपुर बम कांड में फांसी मिली।",
+    "वे बंगाल के महान क्रांतिकारी थे।"
+   ],
+   "trick": "सबसे युवा फांसी = खुदीराम बोस"
+  },
+  {
+   "q": "हरियाणा विधानसभा के लिए पहली बार चुनाव कब हुए?",
+   "options": [
+    "1965",
+    "1966",
+    "1967",
+    "1968"
+   ],
+   "answer": "C",
+   "points": [
+    "हरियाणा 1966 में बना था।",
+    "प्रथम आम चुनाव 1967 में संपन्न हुए।",
+    "चुनाव के बाद सरकार का गठन हुआ।"
+   ],
+   "trick": "गठन के अगले साल 67 में चुनाव हुए।"
+  },
+  {
+   "q": "'परकिया' शब्द का सही विलोम शब्द क्या है?",
+   "options": [
+    "नारकी",
+    "परकीया",
+    "स्वकीया",
+    "अकेली"
+   ],
+   "answer": "C",
+   "points": [
+    "'परकिया' (दूसरे की स्त्री) का सही विलोम शब्द 'स्वकीया' है।",
+    "यह काव्यशास्त्र के नायिका भेद का प्रसिद्ध विलोम युग्म है।",
+    "'पर' उपसर्ग का विलोम शब्द 'स्व' होता है।"
+   ],
+   "trick": "पर = दूसरा, स्व = अपना।"
+  },
+  {
+   "q": "'नीरस' शब्द का सही विलोम शब्द क्या है?",
+   "options": [
+    "मधुर",
+    "रसीला",
+    "सरस",
+    "स्वाद"
+   ],
+   "answer": "C",
+   "points": [
+    "'नीरस' (बिना रस का) का सही विलोम शब्द 'सरस' (रसयुक्त) है।",
+    "'नीरस' में 'निः' उपसर्ग है जिसका विलोम 'स' उपसर्ग युक्त 'सरस' है।",
+    "साहित्य में सरस का अर्थ आनंददायक होता है।"
+   ],
+   "trick": "नीरस = फीका/रूखा, सरस = आनंददायक।"
+  },
+  {
+   "q": "निम्नलिखित में से कौन सी सबसे हल्की धातु है?",
+   "options": [
+    "सोडियम",
+    "हाइड्रोजन",
+    "लिथियम",
+    "हीलीयम"
+   ],
+   "answer": "C",
+   "points": [
+    "लिथियम सबसे हल्की और कम घनत्व वाली ठोस धातु है।",
+    "हाइड्रोजन एक गैस है, धातु नहीं।",
+    "सोडियम को चाकू से काटा जा सकता है।"
+   ],
+   "trick": "सबसे हल्का लीथियम भाई ||"
+  }
+ ]
+}

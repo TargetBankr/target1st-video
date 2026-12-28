@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 28 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 4",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 37",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "4/20"
+ },
+ "questions": [
+  {
+   "q": "'आयात' शब्द का सही विलोम शब्द क्या है?",
+   "options": [
+    "वापसी",
+    "बिक्री",
+    "खरीद",
+    "निर्यात"
+   ],
+   "answer": "D",
+   "points": [
+    "'आयात' (विदेश से मंगाना) का विलोम 'निर्यात' (विदेश भेजना) है।",
+    "आयात और निर्यात व्यापारिक शब्द युग्म हैं।",
+    "'आ' उपसर्ग का विलोम यहाँ 'निर्' उपसर्ग है।"
+   ],
+   "trick": "आयात = सामान आना, निर्यात = सामान जाना।"
+  },
+  {
+   "q": "हड्डियों और दांतों में मुख्य रूप से कौन सा तत्व पाया जाता है?",
+   "options": [
+    "पोटैशियम",
+    "लोहा",
+    "सोडियम",
+    "कैल्शियम"
+   ],
+   "answer": "D",
+   "points": [
+    "कैल्शियम फॉस्फेट हड्डियों और दांतों को मजबूती प्रदान करता है।",
+    "शरीर में लोहे की कमी से एनीमिया रोग होता है।",
+    "पोटैशियम मांसपेशियों के नियंत्रण में सहायक है।"
+   ],
+   "trick": "कैल्शियम से हड्डियां मजबूत ||"
+  },
+  {
+   "q": "HSSC किस संवैधानिक या कानूनी अधिनियम के तहत गठित किया गया?",
+   "options": [
+    "अनुच्छेद 315",
+    "हरियाणा अधिनियम 1966",
+    "संविधान संशोधन 7",
+    "राज्य सेवा नियम"
+   ],
+   "answer": "A",
+   "points": [
+    "संविधान के अनुच्छेद 315 के तहत राज्य सेवा आयोगों का प्रावधान है।",
+    "HSSC का गठन राज्य सरकार की अधिसूचना से हुआ।",
+    "यह आयोग राज्य के अधीन सेवाओं में भर्ती के लिए जिम्मेदार है।"
+   ],
+   "trick": "315 अनुच्छेद राज्य आयोगों का आधार है।"
+  },
+  {
+   "q": "मिल्क ऑफ मैग्नीशिया [Mg(OH)2] का pH मान कितना होता है?",
+   "options": [
+    "7.0",
+    "10.5",
+    "3.5",
+    "1.2"
+   ],
+   "answer": "B",
+   "points": [
+    "मिल्क ऑफ मैग्नीशिया का pH मान लगभग 10.5 होता है।",
+    "यह एक दुर्बल क्षार है जिसका उपयोग एंटासिड के रूप में होता है।",
+    "यह पेट की अति-अम्लीयता को उदासीन करता है।"
+   ],
+   "trick": "Milk of Magnesia = 10.5 pH (दुर्बल क्षार)।"
+  },
+  {
+   "q": "साधारण नमक (NaCl) के जलीय विलयन की प्रकृति और pH मान क्या होता है?",
+   "options": [
+    "उदासीन, pH = 7",
+    "अम्लीय, pH = 3",
+    "क्षारीय, pH = 11",
+    "अम्लीय, pH = 5"
+   ],
+   "answer": "A",
+   "points": [
+    "साधारण नमक एक उदासीन लवण है जिसका जलीय विलयन pH 7 रखता है।",
+    "यह प्रबल अम्ल (HCl) और प्रबल क्षार (NaOH) की अभिक्रिया से बनता है।",
+    "उदासीन लवण का pH मान हमेशा 7 होता है।"
+   ],
+   "trick": "नमक (NaCl) = उदासीन pH 7।"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "इस प्रश्न का जवाब आता है? आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 28 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 13",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 37",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "इस प्रश्न का जवाब आता है?",
+  "intro_small": "जवाब सोचिए, फिर मिलाइए",
+  "promo": true,
+  "reel_of": "13/20",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "किस अधिनियम द्वारा बंगाल के गवर्नर-जनरल को भारत का गवर्नर-जनरल बनाया गया?",
+   "options": [
+    "1773 का रेगुलेटिंग एक्ट",
+    "1833 का चार्टर अधिनियम",
+    "1853 का चार्टर अधिनियम",
+    "1909 का अधिनियम"
+   ],
+   "answer": "B",
+   "points": [
+    "1833 के चार्टर अधिनियम के तहत विलियम बेंटिक भारत के पहले गवर्नर-जनरल बने।",
+    "1773 के रेगुलेटिंग एक्ट द्वारा बंगाल के गवर्नर को बंगाल का गवर्नर-जनरल बनाया गया था।",
+    "1858 के अधिनियम द्वारा भारत के गवर्नर-जनरल को 'वाइसराय' कहा जाने लगा।"
+   ],
+   "trick": "बेंटिक बने भारत के मालिक || 1833 का चार्टर"
+  }
+ ]
+}

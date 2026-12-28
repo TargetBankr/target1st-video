@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 28 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 37",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "Change into passive: 'You can solve this puzzle.' || चेंज इंटू पैसिव: 'यू कैन सॉल्व दिस पज़ल.'",
+   "options": [
+    "This puzzle could be solved. || दिस पज़ल कुड बी सॉल्व्ड.",
+    "This puzzle can be solved by you. || दिस पज़ल कैन बी सॉल्व्ड बाय यू.",
+    "This puzzle is solved by you. || दिस पज़ल इज़ सॉल्व्ड बाय यू.",
+    "This puzzle can solved by you. || दिस पज़ल कैन सॉल्व्ड बाय यू."
+   ],
+   "answer": "B",
+   "points": [
+    "Modals take modal + be + V3 in passive. || मोडल्स टेक मोडल + बी + वी3 इन पैसिव.",
+    "Modal 'can' remains 'can', not 'could'. || मोडल 'कैन' रिमेन्स 'कैन', नॉट 'कुड'.",
+    "Pronoun 'you' remains 'you' as object. || प्रोनाउन 'यू' रिमेन्स 'यू' ऐज़ ऑब्जेक्ट."
+   ],
+   "trick": "Modal + V1 always becomes modal + be + V3. || मोडल + वी1 ऑलवेज बिकम्स मोडल + बी + वी3."
+  },
+  {
+   "q": "Change into passive: 'They had won the match.' || चेंज इंटू पैसिव: 'दे हैड वन द मैच.'",
+   "options": [
+    "The match was won by them. || द मैच वॉज़ वन बाय देम.",
+    "The match had been won by them. || द मैच हैड बीन वन बाय देम.",
+    "The match has been won. || द मैच हैज़ बीन वन.",
+    "The match had won them. || द मैच हैड वन देम."
+   ],
+   "answer": "B",
+   "points": [
+    "Past perfect takes had + been + V3. || पास्ट परफेक्ट टेक्स हैड + बीन + वी3.",
+    "Tense never changes in voice conversion. || टेंस नेवर चेंजेज़ इन वॉइस कन्वर्शन.",
+    "Pronoun 'they' changes to objective 'them'. || प्रोनाउन 'दे' चेंजेज़ टू ऑब्जेक्टिव 'देम'."
+   ],
+   "trick": "Had + V3 becomes had been + V3 in passive. || हैड + वी3 बिकम्स हैड बीन + वी3 इन पैसिव."
+  },
+  {
+   "q": "Change into passive: 'He has finished the work.' || चेंज इंटू पैसिव: 'ही हैज़ फिनिश्ड द वर्क.'",
+   "options": [
+    "The work is finished by him. || द वर्क इज़ फिनिश्ड बाय हिम.",
+    "The work has been finished by him. || द वर्क हैज़ बीन फिनिश्ड बाय हिम.",
+    "The work was finished by him. || द वर्क वॉज़ फिनिश्ड बाय हिम.",
+    "The work had been finished. || द वर्क हैड बीन फिनिश्ड."
+   ],
+   "answer": "B",
+   "points": [
+    "Present perfect takes has/have + been + V3. || प्रेजेंट परफेक्ट टेक्स हैज़/हैव + बीन + वी3.",
+    "The singular subject 'work' takes 'has been'. || द सिंगुलर सब्जेक्ट 'वर्क' टेक्स 'हैज़ बीन'.",
+    "Subject pronoun 'he' changes to 'him'. || सब्जेक्ट प्रोनाउन 'ही' चेंजेज़ टू 'हिम'."
+   ],
+   "trick": "Has/have + V3 always adds 'been' in passive. || हैज़/हैव + वी3 ऑलवेज ऐड्स 'बीन' इन पैसिव."
+  },
+  {
+   "q": "Gulliver's Travels _____ written by Jonathan Swift. || गुलिवर्स ट्रैवल्स _____ रिटन बाई जोनाथन स्विफ्ट.",
+   "options": [
+    "was || वॉज़",
+    "were || वर",
+    "are || आर",
+    "have || हैव"
+   ],
+   "answer": "A",
+   "points": [
+    "The title of a book is singular and takes a singular verb. || किसी किताब का शीर्षक एकवचन होता है और सिंगुलर वर्ब लेता है.",
+    "Though Travels ends in -s, it is the name of one single book. || भले ट्रैवल्स में -s हो, यह एक अकेली किताब का नाम है.",
+    "The Arabian Nights also takes a singular verb. || द अरेबियन नाइट्स भी सिंगुलर वर्ब लेता है."
+   ],
+   "trick": "Book title = single work = singular was. || किताब का शीर्षक = एक रचना = सिंगुलर वॉज़."
+  },
+  {
+   "q": "Change into passive: 'She will sing a song.' || चेंज इंटू पैसिव: 'शी विल सिंग अ सॉन्ग.'",
+   "options": [
+    "A song would be sung by her. || अ सॉन्ग वुड बी संग बाय हर.",
+    "A song will be sung by her. || अ सॉन्ग विल बी संग बाय हर.",
+    "A song is sung by her. || अ सॉन्ग इज़ संग बाय हर.",
+    "A song will sung by her. || अ सॉन्ग विल संग बाय हर."
+   ],
+   "answer": "B",
+   "points": [
+    "Simple future takes will/shall + be + V3. || सिंपल फ्यूचर टेक्स विल/शैल + बी + वी3.",
+    "The third form of sing is sung. || द थर्ड फॉर्म ऑफ़ सिंग इज़ संग.",
+    "Modal auxiliary 'will' does not change to would. || मोडल ऑग्ज़िलरी 'विल' डज़ नॉट चेंज टू वुड."
+   ],
+   "trick": "Will + V1 becomes will be + V3 in passive. || विल + वी1 बिकम्स विल बी + वी3 इन पैसिव."
+  }
+ ]
+}
