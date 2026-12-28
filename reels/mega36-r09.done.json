@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 27 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 9",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 36",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "9/20"
+ },
+ "questions": [
+  {
+   "q": "अम्लीय वर्षा (Acid Rain) तब मानी जाती है जब वर्षा जल का pH मान कम हो जाता है:",
+   "options": [
+    "8.2 से",
+    "7.0 से",
+    "5.6 से",
+    "6.8 से"
+   ],
+   "answer": "C",
+   "points": [
+    "वर्षा के जल का pH मान 5.6 से कम होने पर इसे अम्लीय वर्षा कहते हैं।",
+    "अम्लीय वर्षा मुख्यतः SO2 और NO2 गैसों के कारण होती है।",
+    "यह नदियों के जल का pH घटाकर जलीय जीवों को नुकसान पहुँचाती है।"
+   ],
+   "trick": "Acid Rain = 5.6 से कम pH।"
+  },
+  {
+   "q": "स्वदेशी आंदोलन के दौरान प्रसिद्ध 'भारत माता' का चित्र किसने बनाया था?",
+   "options": [
+    "राजा रवि वर्मा",
+    "नंदलाल बोस",
+    "गगनेंद्रनाथ टैगोर",
+    "अवनिंद्रनाथ टैगोर"
+   ],
+   "answer": "D",
+   "points": [
+    "1905 में अवनिंद्रनाथ टैगोर ने भारत माता का प्रसिद्ध चित्र बनाया।",
+    "इस चित्र में भारत माता को चार भुजाओं वाली तपस्विनी के रूप में दर्शाया गया।",
+    "यह चित्र स्वदेशी और राष्ट्रवाद का प्रमुख प्रतीक बना।"
+   ],
+   "trick": "अवनिंद्रनाथ टैगोर भारत माता के पहले प्रसिद्ध चित्रकार हैं।"
+  },
+  {
+   "q": "हरियाणा पशुधन विकास बोर्ड की स्थापना कब हुई थी?",
+   "options": [
+    "2001",
+    "2009",
+    "2005",
+    "2012"
+   ],
+   "answer": "B",
+   "points": [
+    "इसकी स्थापना 2009 में हुई",
+    "पशुपालन विभाग इसका नोडल है",
+    "इसका मुख्यालय पंचकूला में है"
+   ],
+   "trick": "2009 में बोर्ड बना महान"
+  },
+  {
+   "q": "लोहे पर लगने वाली जंग का सही रासायनिक सूत्र क्या है?",
+   "options": [
+    "Fe(OH)2",
+    "FeO",
+    "Fe3O4",
+    "Fe2O3.xH2O"
+   ],
+   "answer": "D",
+   "points": [
+    "इसे जलयोजित फेरिक ऑक्साइड कहते हैं।",
+    "जंग लगने के लिए हवा (O2) और नमी (H2O) दोनों आवश्यक हैं।",
+    "यह लोहे को धीरे-धीरे नष्ट कर देती है।"
+   ],
+   "trick": "जंग = Fe2O3 के साथ नमी (xH2O)"
+  },
+  {
+   "q": "प्राकृतिक सूचक 'लिटमस' (Litmus) किससे प्राप्त किया जाता है?",
+   "options": [
+    "लाइकेन (Lichen)",
+    "कवक (Fungus)",
+    "शैवाल (Algae)",
+    "जीवाणु (Bacteria)"
+   ],
+   "answer": "A",
+   "points": [
+    "लिटमस विलयन थैलोफाइटा समूह के 'लाइकेन' पौधे से निकाला जाता है।",
+    "लाइकेन कवक और शैवाल का सहजीवी संबंध है।",
+    "लिटमस एक प्राकृतिक अम्ल-क्षार सूचक है।"
+   ],
+   "trick": "लिटमस = लाइकेन (ल से ल याद रखें)।"
+  }
+ ]
+}

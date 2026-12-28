@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "क्या आपको सही जवाब पता है? आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 27 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 12",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 36",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "क्या आपको सही जवाब पता है?",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "12/20",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "लोहे की कील को कॉपर सल्फेट के घोल में डालने पर घोल का रंग नीला से कैसा हो जाता है?",
+   "options": [
+    "हल्का हरा",
+    "लाल",
+    "पीला",
+    "गुलाबी"
+   ],
+   "answer": "A",
+   "points": [
+    "लोहा (Fe) तांबे (Cu) से अधिक क्रियाशील होने के कारण उसे विस्थापित कर देता है।",
+    "घोल में फेरस सल्फेट (FeSO4) बनने के कारण रंग हरा होता है।",
+    "यह विस्थापन (Displacement) अभिक्रिया है।"
+   ],
+   "trick": "Fe आया, Cu हटाया = रंग हुआ हरा"
+  }
+ ]
+}

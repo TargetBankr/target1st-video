@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 27 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 36",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "There _____ two birds sitting on the branch. || देयर _____ टू बर्ड्स सिटिंग ऑन द ब्रांच.",
+   "options": [
+    "is || इज़",
+    "are || आर",
+    "was || वॉज़",
+    "has || हैज़"
+   ],
+   "answer": "B",
+   "points": [
+    "In there sentences, the verb agrees with the noun that follows. || देयर वाले वाक्यों में वर्ब बाद में आने वाले नाउन से सहमत होती है.",
+    "Two birds is plural, so plural verb are is required. || टू बर्ड्स बहुवचन है, इसलिए प्लूरल वर्ब आर की आवश्यकता है.",
+    "If there were a bird, singular is would be used. || यदि अ बर्ड होता, तो सिंगुलर वर्ब इज़ आती."
+   ],
+   "trick": "There + verb depends on the noun coming next. || देयर + वर्ब आगे आने वाले नाउन पर निर्भर करती है."
+  },
+  {
+   "q": "He is one of those men who _____ never tell a lie. || ही इज़ वन ऑफ दोज़ मेन हू _____ नेवर टेल अ लाई.",
+   "options": [
+    "do || डू",
+    "does || डज़",
+    "is || इज़",
+    "has || हैज़"
+   ],
+   "answer": "A",
+   "points": [
+    "A relative pronoun who refers to the plural antecedent men. || रिलेटिव प्रोनाउन हू अपने पूर्ववर्ती प्लूरल नाउन मेन को दर्शाता है.",
+    "Since men is plural, the relative clause takes plural verb do. || चूँकि मेन प्लूरल है, रिलेटिव क्लॉज़ में प्लूरल वर्ब डू आएगी.",
+    "If only preceded one of, the verb would be singular does. || यदि वन ऑफ से पहले ओनली होता, तो सिंगुलर वर्ब डज़ आती."
+   ],
+   "trick": "One of those + plural noun + who = plural verb do. || वन ऑफ दोज़ + प्लूरल नाउन + हू = प्लूरल वर्ब डू."
+  },
+  {
+   "q": "Many a student _____ failed the entrance test. || मेनी अ स्टूडेंट _____ फेल्ड द एंट्रेंस टेस्ट.",
+   "options": [
+    "have || हैव",
+    "were || वर",
+    "are || आर",
+    "has || हैज़"
+   ],
+   "answer": "D",
+   "points": [
+    "The phrase many a is followed by singular noun and verb. || मेनी अ के बाद सिंगुलर नाउन और सिंगुलर वर्ब आती है.",
+    "Many a student takes singular has, not plural have. || मेनी अ स्टूडेंट सिंगुलर हैज़ लेगा, हैव नहीं.",
+    "Plain many students takes the plural verb have. || साधारण मेनी स्टूडेंट्स प्लूरल वर्ब हैव लेता है."
+   ],
+   "trick": "Many a + singular noun = singular has. || मेनी अ + सिंगुलर नाउन = सिंगुलर हैज़."
+  },
+  {
+   "q": "The police _____ arrested the thief. || द पुलिस _____ अरेस्टेड द थीफ.",
+   "options": [
+    "have || हैव",
+    "has || हैज़",
+    "is || इज़",
+    "was || वॉज़"
+   ],
+   "answer": "A",
+   "points": [
+    "Police is always treated as a plural collective noun. || पुलिस को हमेशा प्लूरल कलेक्टिव नाउन माना जाता है.",
+    "It takes a plural verb have in standard English grammar. || यह मानक अंग्रेज़ी व्याकरण में प्लूरल वर्ब हैव लेता है.",
+    "To make it singular, we say a police officer. || सिंगुलर बनाने के लिए अ पुलिस ऑफिसर कहा जाता है."
+   ],
+   "trick": "Police = always plural verb have. || पुलिस = हमेशा प्लूरल वर्ब हैव."
+  },
+  {
+   "q": "The news _____ too good to be true. || द न्यूज़ _____ टू गुड टू बी ट्रू.",
+   "options": [
+    "is || इज़",
+    "are || आर",
+    "were || वर",
+    "have || हैव"
+   ],
+   "answer": "A",
+   "points": [
+    "News is an uncountable noun and always takes a singular verb. || न्यूज़ अनकाउंटेबल नाउन है और हमेशा सिंगुलर वर्ब लेता है.",
+    "Though news ends with -s, it is never used as plural. || न्यूज़ के अंत में -s होते हुए भी यह कभी बहुवचन नहीं होता.",
+    "Innings and summons also take singular verbs. || इनिंग्स और समन्स भी सिंगुलर वर्ब लेते हैं."
+   ],
+   "trick": "News = singular uncountable, use is. || न्यूज़ = सिंगुलर अनकाउंटेबल, इज़ लगाओ."
+  }
+ ]
+}

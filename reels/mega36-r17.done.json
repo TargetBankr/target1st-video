@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए, फिर मिलाइए! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 27 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 17",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 36",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए, फिर मिलाइए!",
+  "intro_small": "5 प्रश्न · आख़िर तक देखिए",
+  "promo": true,
+  "reel_of": "17/20"
+ },
+ "questions": [
+  {
+   "q": "गुड़गांव नहर किस नदी से निकाली गई है?",
+   "options": [
+    "सतलुज",
+    "यमुना",
+    "घग्गर",
+    "चिनाब"
+   ],
+   "answer": "B",
+   "points": [
+    "यह ओखला हेड से निकाली गई है।",
+    "इससे गुड़गांव और फरीदाबाद जिले लाभान्वित हैं।",
+    "यह यमुना नदी पर आधारित एक नहर है।"
+   ],
+   "trick": "ओखला से निकली गुड़गांव की नहर।"
+  },
+  {
+   "q": "हरियाणा में 'मत्स्य उद्योग' का प्रमुख केंद्र कौन सा है?",
+   "options": [
+    "हिसार",
+    "पानीपत",
+    "गुरुग्राम",
+    "फरीदाबाद"
+   ],
+   "answer": "A",
+   "points": [
+    "हिसार में मत्स्य पालन का प्रशिक्षण केंद्र है",
+    "यह क्षेत्र अंतर्देशीय मछली उत्पादन हेतु प्रसिद्ध है",
+    "मत्स्य विभाग का मुख्यालय भी यहीं सक्रिय है"
+   ],
+   "trick": "हिसार में 'म' से मछली पालन होता है"
+  },
+  {
+   "q": "हरियाणा में सरसों का सबसे बड़ा उत्पादक जिला कौन सा है?",
+   "options": [
+    "पानीपत",
+    "कैथल",
+    "महेंद्रगढ़",
+    "सोनीपत"
+   ],
+   "answer": "C",
+   "points": [
+    "महेंद्रगढ़ सरसों उत्पादन में प्रथम है।",
+    "यह शुष्क जलवायु वाली फसल है।",
+    "रेतीली मिट्टी इसके लिए अच्छी है।"
+   ],
+   "trick": "महेंद्रगढ़ की सरसों प्रसिद्ध।"
+  },
+  {
+   "q": "जिस अभिक्रिया में उपचयन और अपचयन दोनों एक साथ होते हैं, उसे क्या कहते हैं?",
+   "options": [
+    "संयोजन अभिक्रिया",
+    "अपघटन",
+    "उदासीनीकरण",
+    "रेडॉक्स अभिक्रिया"
+   ],
+   "answer": "D",
+   "points": [
+    "Redox शब्द Reduction और Oxidation से मिलकर बना है।",
+    "CuO + H2 -> Cu + H2O रेडॉक्स का प्रसिद्ध उदाहरण है।",
+    "एक पदार्थ उपचयित और दूसरा अपचयित होता है।"
+   ],
+   "trick": "दोनों साथ = रेडॉक्स (Red-Ox)"
+  },
+  {
+   "q": "भारतीय कला को बढ़ावा देने के लिए 'इंडियन सोसाइटी ऑफ ओरिएंटल आर्ट' की स्थापना कब हुई?",
+   "options": [
+    "1905",
+    "1907",
+    "1911",
+    "1915"
+   ],
+   "answer": "B",
+   "points": [
+    "1907 में अवनिंद्रनाथ टैगोर और गगनेंद्रनाथ टैगोर ने इसकी स्थापना की।",
+    "इसका उद्देश्य पारंपरिक भारतीय कला और संस्कृति को पुनर्जीवित करना था।",
+    "नंदलाल बोस इस संस्था के पहले छात्रवृत्ति प्राप्तकर्ता बने थे।"
+   ],
+   "trick": "1907 में ओरिएंटल आर्ट सोसाइटी की स्थापना हुई।"
+  }
+ ]
+}

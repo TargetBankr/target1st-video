@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 27 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 16",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 36",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "16/20"
+ },
+ "questions": [
+  {
+   "q": "'अनुरक्ति' शब्द का सही विलोम शब्द क्या है?",
+   "options": [
+    "संसार",
+    "आसक्ति",
+    "भक्ति",
+    "विरक्ति"
+   ],
+   "answer": "D",
+   "points": [
+    "'अनुरक्ति' (प्रेम/लगाव) का सही विलोम शब्द 'विरक्ति' होता है।",
+    "'आसक्ति' का सही विलोम शब्द 'अनासक्ति' होता है।",
+    "'अनु' उपसर्ग के स्थान पर 'वि' लगाने से विलोम बना है।"
+   ],
+   "trick": "अनुरक्ति = सांसारिक मोह, विरक्ति = वैराग्य।"
+  },
+  {
+   "q": "यमुनानगर का 'टिम्बर मार्केट' किस उद्योग से संबंधित है?",
+   "options": [
+    "कपड़ा",
+    "लोहा",
+    "लकड़ी",
+    "प्लास्टिक"
+   ],
+   "answer": "C",
+   "points": [
+    "यमुनानगर में प्लाइवुड और लकड़ी का बड़ा काम है",
+    "इसे पेपर सिटी के नाम से भी जाना जाता है",
+    "वन संपदा की प्रचुरता के कारण यह प्रसिद्ध है"
+   ],
+   "trick": "यमुनानगर में लकड़ी का बसेरा"
+  },
+  {
+   "q": "हरियाणा की कौन सी नस्ल 'ब्लैक गोल्ड' कहलाती है?",
+   "options": [
+    "साहीवाल",
+    "थारपारकर",
+    "राठी",
+    "मुर्रा"
+   ],
+   "answer": "D",
+   "points": [
+    "मुर्रा भैंस को ब्लैक गोल्ड कहते हैं",
+    "इसका रंग गहरा काला होता है",
+    "यह अत्यधिक दूध देती है"
+   ],
+   "trick": "मुर्रा का रंग काला सोना"
+  },
+  {
+   "q": "पानीपत को किस उद्योग के कारण 'बुनकरों का शहर' कहा जाता है?",
+   "options": [
+    "कागज उद्योग",
+    "चीनी उद्योग",
+    "हथकरघा उद्योग",
+    "सीमेंट उद्योग"
+   ],
+   "answer": "C",
+   "points": [
+    "पानीपत में कंबल और दरियों का उत्पादन होता है",
+    "यहाँ बड़े पैमाने पर हस्तकला उद्योग स्थित है",
+    "यह शहर टेक्सटाइल हब के रूप में विख्यात है"
+   ],
+   "trick": "पानीपत के बुनकर कंबल बुनकर"
+  },
+  {
+   "q": "'क्षणिक' शब्द का सही विलोम शब्द क्या है?",
+   "options": [
+    "शाश्वत",
+    "अल्पकालिक",
+    "नश्वर",
+    "स्थायी"
+   ],
+   "answer": "A",
+   "points": [
+    "'क्षणिक' (क्षण भर रहने वाला) का विलोम 'शाश्वत' (सदा रहने वाला) है।",
+    "'नश्वर' का विलोम शब्द 'अनश्वर' या 'अमर' होता है।",
+    "क्षणिक का अर्थ बहुत थोड़े समय का होता है।"
+   ],
+   "trick": "क्षणिक = एक पल का, शाश्वत = हमेशा रहने वाला।"
+  }
+ ]
+}

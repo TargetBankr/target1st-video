@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 27 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 36",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "1/20"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा के किस जिले में 'अटलास साइकिल' का कारखाना था?",
+   "options": [
+    "कर्णाल",
+    "अंबाला",
+    "सोनीपत",
+    "भिवानी"
+   ],
+   "answer": "C",
+   "points": [
+    "अटलास साइकिल उद्योग सोनीपत में स्थापित था",
+    "यह कभी एशिया का सबसे बड़ा साइकिल कारखाना था",
+    "सोनीपत औद्योगिक क्षेत्र का प्रमुख हिस्सा है"
+   ],
+   "trick": "सोनीपत में साइकिल की सवारी"
+  },
+  {
+   "q": "फेरस सल्फेट (FeSO4.7H2O) क्रिस्टल का प्राकृतिक रंग कैसा होता है?",
+   "options": [
+    "सफ़ेद",
+    "लाल",
+    "नीला",
+    "हरा"
+   ],
+   "answer": "D",
+   "points": [
+    "गर्म करने पर जल निकलने से इसका हरा रंग खत्म हो जाता है।",
+    "अत्यधिक गर्म करने पर यह सल्फर डाइऑक्साइड और ट्राइऑक्साइड गैस देता है।",
+    "इसे हरा कसीस (Green Vitriol) भी कहा जाता है।"
+   ],
+   "trick": "फेरस (Iron) का क्रिस्टल = हरा"
+  },
+  {
+   "q": "'उत्कृष्ट' शब्द का सही विलोम शब्द क्या होगा?",
+   "options": [
+    "निकृष्ट",
+    "श्रेष्ठ",
+    "उत्तम",
+    "अधम"
+   ],
+   "answer": "A",
+   "points": [
+    "'उत्कृष्ट' (श्रेष्ठ) का सही विलोम शब्द 'निकृष्ट' होता है।",
+    "'उत्तम' का विलोम शब्द 'अधम' होता है।",
+    "उत्कृष्ट और निकृष्ट गुण की गुणवत्ता दर्शाते हैं।"
+   ],
+   "trick": "उत्कृष्ट = बहुत अच्छा, निकृष्ट = बहुत ख़राब।"
+  },
+  {
+   "q": "चिप्स के पैकेट को खराब (उपचयित) होने से बचाने के लिए कौन सी गैस भरी जाती है?",
+   "options": [
+    "ऑक्सीजन",
+    "नाइट्रोजन",
+    "हाइड्रोजन",
+    "क्लोरीन"
+   ],
+   "answer": "B",
+   "points": [
+    "नाइट्रोजन एक अक्रिय (कम क्रियाशील) गैस है।",
+    "तेल और वसा के ऑक्सीकरण को रोकने से विकृतगंधिता (Rancidity) नहीं होती।",
+    "इससे चिप्स लंबे समय तक ताजे रहते हैं।"
+   ],
+   "trick": "चिप्स की सुरक्षा = नाइट्रोजन गैस"
+  },
+  {
+   "q": "'जड़' शब्द का सही विलोम शब्द क्या है?",
+   "options": [
+    "तने",
+    "पेड़",
+    "चेतन",
+    "सजीव"
+   ],
+   "answer": "C",
+   "points": [
+    "'जड़' (अचेतन अवस्था) का सही विलोम शब्द 'चेतन' होता है।",
+    "'सजीव' का विलोम शब्द 'निर्जीव' होता है।",
+    "जड़-चेतन का जोड़ा व्याकरण में प्रसिद्ध विलोम युग्म है।"
+   ],
+   "trick": "जड़ = निर्जीव/स्थिर, चेतन = सजीव/चैतन्य।"
+  }
+ ]
+}

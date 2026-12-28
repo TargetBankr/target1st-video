@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 27 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 36",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "The poor _____ struggling to survive in this crisis. || द पुअर _____ स्ट्रगलिंग टू सर्वाइव इन दिस क्राइसिस.",
+   "options": [
+    "is || इज़",
+    "was || वॉज़",
+    "are || आर",
+    "has || हैज़"
+   ],
+   "answer": "C",
+   "points": [
+    "The + adjective denotes a plural class of people. || द + एडजेक्टिव पूरे वर्ग के लोगों को दर्शाता है और बहुवचन होता है.",
+    "The poor means poor people, so plural verb are is used. || द पुअर का अर्थ गरीब लोग है, अतः प्लूरल वर्ब आर लगेगी.",
+    "Similarly, the rich and the blind take plural verbs. || इसी प्रकार द रिच और द ब्लाइंड भी प्लूरल वर्ब लेते हैं."
+   ],
+   "trick": "The + adjective = entire class = plural are. || द + एडजेक्टिव = पूरा वर्ग = प्लूरल आर."
+  },
+  {
+   "q": "A pair of scissors _____ kept in the drawer. || अ पेयर ऑफ सिज़र्स _____ केप्ट इन द ड्रॉअर.",
+   "options": [
+    "is || इज़",
+    "are || आर",
+    "were || वर",
+    "have || हैव"
+   ],
+   "answer": "A",
+   "points": [
+    "Scissors alone is plural, but a pair of takes a singular verb. || सिज़र्स अकेला प्लूरल है, पर अ पेयर ऑफ सिंगुलर वर्ब लेता है.",
+    "The subject is the singular word pair. || यहाँ मुख्य कर्ता सिंगुलर शब्द पेयर है.",
+    "Without a pair of, scissors takes the plural verb are. || अ पेयर ऑफ के बिना सिज़र्स प्लूरल वर्ब आर लेता है."
+   ],
+   "trick": "A pair of = singular verb is. || अ पेयर ऑफ = सिंगुलर वर्ब इज़."
+  },
+  {
+   "q": "The cattle _____ grazing in the green field. || द कैटल _____ ग्रेज़िंग इन द ग्रीन फ़ील्ड.",
+   "options": [
+    "is || इज़",
+    "was || वॉज़",
+    "are || आर",
+    "has || हैज़"
+   ],
+   "answer": "C",
+   "points": [
+    "Cattle is always used as a plural noun with a plural verb. || कैटल हमेशा बहुवचन के रूप में प्लूरल वर्ब लेता है.",
+    "Cattle does not take an -s but remains plural in meaning. || कैटल में -s नहीं जुड़ता पर अर्थ बहुवचन ही रहता है.",
+    "People, clergy, and gentry are also plural nouns. || पीपल, क्लर्जी और जेंट्री भी हमेशा प्लूरल नाउन होते हैं."
+   ],
+   "trick": "Cattle = always plural, use are. || कैटल = हमेशा बहुवचन, आर लगाओ."
+  },
+  {
+   "q": "More than one person _____ involved in this crime. || मोर दैन वन पर्सन _____ इन्वॉल्व्ड इन दिस क्राइम.",
+   "options": [
+    "were || वर",
+    "was || वॉज़",
+    "are || आर",
+    "have || हैव"
+   ],
+   "answer": "B",
+   "points": [
+    "More than one is followed by a singular noun and singular verb. || मोर दैन वन के बाद सिंगुलर नाउन और सिंगुलर वर्ब आती है.",
+    "Person is singular, so the singular auxiliary was is used. || पर्सन सिंगुलर है, इसलिए सिंगुलर वर्ब वॉज़ प्रयुक्त होगी.",
+    "More than two persons would take the plural were. || मोर दैन टू पर्सन्स होने पर प्लूरल वर आता."
+   ],
+   "trick": "More than one = singular verb was. || मोर दैन वन = सिंगुलर वर्ब वॉज़."
+  },
+  {
+   "q": "The furniture in this room _____ very expensive. || द फर्नीचर इन दिस रूम _____ वेरी एक्सपेंसिव.",
+   "options": [
+    "are || आर",
+    "is || इज़",
+    "were || वर",
+    "have || हैव"
+   ],
+   "answer": "B",
+   "points": [
+    "Furniture is an uncountable noun that takes a singular verb. || फर्नीचर अनकाउंटेबल नाउन है जो सिंगुलर वर्ब लेता है.",
+    "Furniture cannot be written as furnitures. || फर्नीचर को कभी फर्नीचर्स नहीं लिखा जाता.",
+    "Luggage, baggage, and scenery also take singular verbs. || लगेज, बैगेज और सीनरी भी सिंगुलर वर्ब लेते हैं."
+   ],
+   "trick": "Furniture is uncountable: always is. || फर्नीचर अनकाउंटेबल है: हमेशा इज़."
+  }
+ ]
+}

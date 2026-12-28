@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 27 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 8",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 36",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "8/20"
+ },
+ "questions": [
+  {
+   "q": "pH शब्द में 'p' अक्षर का क्या अर्थ होता है?",
+   "options": [
+    "प्रेशर (Pressure)",
+    "पुसांस (Potenz)",
+    "प्रोटॉन (Proton)",
+    "पॉवर (Power)"
+   ],
+   "answer": "B",
+   "points": [
+    "pH में 'p' जर्मन शब्द 'Potenz' से लिया गया है जिसका अर्थ सामर्थ्य है।",
+    "'H' का अर्थ हाइड्रोजन आयन की सांद्रता (H+) से है।",
+    "pH मान जितना कम होगा, H+ आयन सांद्रता उतनी अधिक होगी।"
+   ],
+   "trick": "P से Potenz जर्मन शब्द screen par || bolne mein पोटेंज़।"
+  },
+  {
+   "q": "राष्ट्रीय शिक्षा परिषद (National Council of Education) की स्थापना कब की गई?",
+   "options": [
+    "16 अक्टूबर 1905",
+    "15 अगस्त 1906",
+    "7 अगस्त 1905",
+    "26 जनवरी 1907"
+   ],
+   "answer": "B",
+   "points": [
+    "15 अगस्त 1906 को राष्ट्रीय शिक्षा परिषद की स्थापना हुई।",
+    "इसका मुख्य उद्देश्य साहित्यिक और तकनीकी स्वदेशी शिक्षा देना था।",
+    "इसी के तहत बंगाल नेशनल कॉलेज की स्थापना भी हुई थी।"
+   ],
+   "trick": "15 अगस्त 1906 को राष्ट्रीय शिक्षा परिषद बनी।"
+  },
+  {
+   "q": "चाँदी की वस्तुएँ हवा में खुली रखने पर किस यौगिक के कारण काली पड़ जाती हैं?",
+   "options": [
+    "सिल्वर सल्फाइड",
+    "सिल्वर ऑक्साइड",
+    "सिल्वर नाइट्रेट",
+    "सिल्वर कार्बोनेट"
+   ],
+   "answer": "A",
+   "points": [
+    "चाँदी हवा में उपस्थित हाइड्रोजन सल्फाइड (H2S) से क्रिया करती है।",
+    "सिल्वर सल्फाइड का सूत्र Ag2S होता है।",
+    "यह चाँदी के संक्षारण का उदाहरण है।"
+   ],
+   "trick": "काली चाँदी = सिल्वर सल्फाइड"
+  },
+  {
+   "q": "श्याम-श्वेत (Black and White) फोटोग्राफी में किस रसायन का उपयोग होता है?",
+   "options": [
+    "सोडियम क्लोराइड",
+    "सिल्वर ब्रोमाइड",
+    "कैल्शियम कार्बोनेट",
+    "कॉपर सल्फेट"
+   ],
+   "answer": "B",
+   "points": [
+    "AgBr सूर्य के प्रकाश में Silver और Bromine में अपघटित होता है।",
+    "सिल्वर क्लोराइड (AgCl) का प्रयोग भी इसमें किया जा सकता है।",
+    "यह प्रकाश-रासायनिक अपघटन का उदाहरण है।"
+   ],
+   "trick": "फोटो खिंचवाओ = AgBr पाओ"
+  },
+  {
+   "q": "विदेशी वस्तुओं के बहिष्कार का सुझाव सबसे पहले किस पत्रिका में दिया गया था?",
+   "options": [
+    "युगांतर",
+    "केसरी",
+    "वंदे मातरम",
+    "संजीवनी"
+   ],
+   "answer": "D",
+   "points": [
+    "विदेशी माल के बहिष्कार का सुझाव सर्वप्रथम संजीवनी पत्रिका में मिला।",
+    "संजीवनी पत्रिका के संपादक कृष्ण कुमार मित्र थे।",
+    "यह सुझाव 13 जुलाई 1905 के अंक में प्रकाशित किया गया था।"
+   ],
+   "trick": "संजीवनी बूटी की तरह बहिष्कार का विचार संजीवनी में आया।"
+  }
+ ]
+}

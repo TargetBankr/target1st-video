@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 27 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 14",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 36",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "14/20"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा की औद्योगिक नगरी किसे कहा जाता है?",
+   "options": [
+    "पानीपत",
+    "गुरुग्राम",
+    "फरीदाबाद",
+    "रोहतक"
+   ],
+   "answer": "C",
+   "points": [
+    "फरीदाबाद हरियाणा का सबसे बड़ा औद्योगिक शहर है।",
+    "यहाँ भारी मशीनरी और टायर उद्योग प्रसिद्ध हैं।",
+    "यह एनसीआर का प्रमुख औद्योगिक केंद्र है।"
+   ],
+   "trick": "फरीदाबाद = फैक्ट्री (F for F)"
+  },
+  {
+   "q": "'आविर्भाव' शब्द का सही विलोम शब्द क्या है?",
+   "options": [
+    "विभाव",
+    "प्रादुर्भाव",
+    "अवसान",
+    "तिरोभाव"
+   ],
+   "answer": "D",
+   "points": [
+    "'आविर्भाव' (प्रकट होना) का विलोम शब्द 'तिरोभाव' (छिप जाना) है।",
+    "'प्रादुर्भाव' शब्द आविर्भाव का ही पर्यायवाची है।",
+    "'अवसान' का अर्थ अंत या समाप्ति होता है।"
+   ],
+   "trick": "आविर्भाव = सामने आना, तिरोभाव = गायब होना।"
+  },
+  {
+   "q": "हरियाणा की अर्थव्यवस्था में प्राथमिक क्षेत्र का मुख्य आधार क्या है?",
+   "options": [
+    "खनन",
+    "बैंकिंग",
+    "सॉफ्टवेयर",
+    "कृषि"
+   ],
+   "answer": "D",
+   "points": [
+    "हरियाणा एक कृषि प्रधान राज्य है।",
+    "राज्य की जीडीपी में कृषि का बड़ा योगदान है।",
+    "अधिकांश जनसंख्या कृषि पर निर्भर है।"
+   ],
+   "trick": "हरियाणा = हरियाली = खेती = कृषि"
+  },
+  {
+   "q": "पानीपत को किस नाम से जाना जाता है?",
+   "options": [
+    "पेपर सिटी",
+    "खेल नगरी",
+    "स्टील सिटी",
+    "बुनकरों का शहर"
+   ],
+   "answer": "D",
+   "points": [
+    "पानीपत को 'विविंग सिटी ऑफ इंडिया' कहते हैं।",
+    "यहाँ हैंडलूम और टेक्सटाइल उद्योग बड़े पैमाने पर हैं।",
+    "यह अपने कंबल और दरियों के लिए प्रसिद्ध है।"
+   ],
+   "trick": "पानी में बुनकर (Pani-Bun)"
+  },
+  {
+   "q": "हिंदुस्तान रिपब्लिकन एसोसिएशन (HRA) की स्थापना किस वर्ष हुई थी?",
+   "options": [
+    "1920",
+    "1924",
+    "1928",
+    "1930"
+   ],
+   "answer": "B",
+   "points": [
+    "HRA की स्थापना अक्टूबर 1924 में कानपुर में हुई थी।",
+    "इसके मुख्य संस्थापकों में सचिंद्रनाथ सान्याल और रामप्रसाद बिस्मिल थे।",
+    "वर्ष 1928 में इसका पुनर्गठन करके HSRA नाम दिया गया।"
+   ],
+   "trick": "HRA = 1924 (चौबीसों घंटे क्रांति का संकल्प)"
+  }
+ ]
+}
