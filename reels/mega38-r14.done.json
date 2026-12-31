@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 29 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 14",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 38",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "14/20"
+ },
+ "questions": [
+  {
+   "q": "कौन सी गैस को 'हंसाने वाली गैस' (Laughing Gas) कहा जाता है?",
+   "options": [
+    "अमोनिया",
+    "नाइट्रिक ऑक्साइड",
+    "नाइट्रोजन पेरोक्साइड",
+    "नाइट्रस ऑक्साइड"
+   ],
+   "answer": "D",
+   "points": [
+    "नाइट्रस ऑक्साइड (N2O) को लाफिंग गैस कहते हैं।",
+    "इसका उपयोग दंत चिकित्सा में निश्चेतक (Anesthetic) के रूप में भी होता है।",
+    "इसकी खोज हम्फ्री डेवी ने की थी।"
+   ],
+   "trick": "हंसो मत, नाइट्रस ऑक्साइड है भाई ||"
+  },
+  {
+   "q": "हरियाणा के किस मुख्यमंत्री ने सबसे लंबे समय तक कार्य किया?",
+   "options": [
+    "बंसी लाल",
+    "चौधरी देवी लाल",
+    "भजन लाल",
+    "भूपेंद्र सिंह हुड्डा"
+   ],
+   "answer": "C",
+   "points": [
+    "भजन लाल ने हरियाणा में लंबे समय तक सेवा दी।",
+    "वे अपनी चतुराई के लिए प्रसिद्ध थे।",
+    "वे केंद्र में मंत्री भी रहे।"
+   ],
+   "trick": "भजन लंबे समय तक गाए जाते हैं।"
+  },
+  {
+   "q": "हरियाणा पंचायती राज अधिनियम किस वर्ष लागू हुआ?",
+   "options": [
+    "1992",
+    "1994",
+    "1995",
+    "1996"
+   ],
+   "answer": "B",
+   "points": [
+    "यह अधिनियम 22 अप्रैल 1994 को लागू हुआ था।",
+    "इसका उद्देश्य पंचायती राज को सुदृढ़ बनाना है।",
+    "यह राज्य में त्रि-स्तरीय प्रणाली लागू करता है।"
+   ],
+   "trick": "94 में कानून आया, गाँव में लोकतंत्र लाया।"
+  },
+  {
+   "q": "हरियाणा में पंचायती राज का कौन सा स्तर सर्वोच्च है?",
+   "options": [
+    "ग्राम सभा",
+    "पंचायत समिति",
+    "ग्राम पंचायत",
+    "जिला परिषद"
+   ],
+   "answer": "D",
+   "points": [
+    "त्रि-स्तरीय ढांचे में जिला परिषद सबसे ऊपर है।",
+    "यह पूरे जिले के लिए योजना बनाती है।",
+    "इसके अध्यक्ष का चुनाव सदस्यों द्वारा होता है।"
+   ],
+   "trick": "सबसे बड़ी जिला परिषद, ऊपर बैठा है रईस।"
+  },
+  {
+   "q": "गैलेना (Galena) निम्नलिखित में से किस धातु का मुख्य अयस्क है?",
+   "options": [
+    "एल्युमीनियम",
+    "तांबा",
+    "सीसा (Lead)",
+    "लोहा"
+   ],
+   "answer": "C",
+   "points": [
+    "गैलेना सीसा (Pb) का मुख्य सल्फाइड अयस्क है।",
+    "गैलेना का रासायनिक सूत्र PbS होता है।",
+    "सीसा का उपयोग संचायक बैटरियों में मुख्य रूप से होता है।"
+   ],
+   "trick": "गाड़ी की लेड (Lead) की बैटरी में गैलेना है।"
+  }
+ ]
+}

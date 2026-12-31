@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 29 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 10",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 38",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "10/20"
+ },
+ "questions": [
+  {
+   "q": "\"देशबंधु\" के नाम से किस भारतीय स्वतंत्रता सेनानी को जाना जाता है?",
+   "options": [
+    "चित्तरंजन दास",
+    "सी. एफ. एंड्रयूज",
+    "जयप्रकाश नारायण",
+    "कर्पूरी ठाकुर"
+   ],
+   "answer": "A",
+   "points": [
+    "चित्तरंजन दास (सी. आर. दास) को 'देशबंधु' (देश का मित्र) कहा जाता है।",
+    "उन्होंने 1923 में मोतीलाल नेहरू के साथ स्वराज पार्टी बनाई थी।",
+    "वे नेताजी सुभाष चंद्र बोस के राजनीतिक गुरु थे।"
+   ],
+   "trick": "चित्तरंजन (C.R. Das) = देशबंधु।"
+  },
+  {
+   "q": "फोटोग्राफी में प्रयुक्त होने वाला मुख्य रासायनिक यौगिक क्या है?",
+   "options": [
+    "कॉपर सल्फेट",
+    "सिल्वर नाइट्रेट",
+    "सोडियम कार्बोनेट",
+    "सिल्वर ब्रोमाइड"
+   ],
+   "answer": "D",
+   "points": [
+    "सिल्वर ब्रोमाइड (AgBr) का उपयोग फोटोग्राफिक फिल्म पर होता है।",
+    "सिल्वर नाइट्रेट का उपयोग अमिट स्याही (Voting Ink) में होता है।",
+    "इसे फोटो-सेंसिटिव रसायन कहते हैं।"
+   ],
+   "trick": "फोटो में सिल्वर ब्रोमाइड काम आए ||"
+  },
+  {
+   "q": "कैसीटेराइट (Cassiterite) किस धातु का अयस्क है?",
+   "options": [
+    "टिन (Tin)",
+    "तांबा",
+    "जस्ता",
+    "चांदी"
+   ],
+   "answer": "A",
+   "points": [
+    "कैसीटेराइट टिन (Sn) का मुख्य प्राकृतिक अयस्क है।",
+    "कैसीटेराइट का रासायनिक सूत्र SnO2 होता है।",
+    "टिन का उपयोग कांस्य (Bronze) मिश्रधातु बनाने में किया जाता है।"
+   ],
+   "trick": "टिन के कैन (Cassiterite) में सामान सुरक्षित रहता है।"
+  },
+  {
+   "q": "हरियाणा का राजकीय पुष्प क्या है?",
+   "options": [
+    "कमल",
+    "गेंदा",
+    "गुलाब",
+    "चमेली"
+   ],
+   "answer": "A",
+   "points": [
+    "कमल (Lotus) हरियाणा का राजकीय पुष्प है।",
+    "यह कीचड़ में खिलकर भी पवित्रता दर्शाता है।",
+    "इसका वैज्ञानिक नाम नेलंबो न्यूसीफेरा है।"
+   ],
+   "trick": "हरियाणा का कमल, कीचड़ में भी खिलता।"
+  },
+  {
+   "q": "हरियाणा के राज्य पशु 'काला हिरण' का वैज्ञानिक नाम क्या है?",
+   "options": [
+    "एंटिलोपी सर्विकाप्रा",
+    "पेंथेरा लियो",
+    "अक्सिस अक्सिस",
+    "बोस इलाफस"
+   ],
+   "answer": "A",
+   "points": [
+    "एंटिलोपी सर्विकाप्रा काले हिरण का वैज्ञानिक नाम है।",
+    "यह नाम अंतरराष्ट्रीय जूलॉजिकल मानकों पर आधारित है।",
+    "प्रतियोगी परीक्षाओं में अक्सर वैज्ञानिक नाम पूछे जाते हैं।"
+   ],
+   "trick": "काला हिरण 'एंटिलोपी' जैसा दिखता है।"
+  }
+ ]
+}

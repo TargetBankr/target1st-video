@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "10 सेकंड में बताइए! आख़िर तक देखिए।",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 29 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 38",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "10 सेकंड में बताइए!",
+  "intro_small": "जवाब सोचिए · फिर मिलाइए",
+  "promo": true,
+  "reel_of": "19/20",
+  "story": true
+ },
+ "questions": [
+  {
+   "q": "Change into passive: 'Who wrote the Ramayana?' || चेंज इंटू पैसिव: 'हू रोट द रामायण?'",
+   "options": [
+    "Who was written the Ramayana? || हू वॉज़ रिटन द रामायण?",
+    "By whom the Ramayana was written? || बाय हुम द रामायण वॉज़ रिटन?",
+    "By whom was the Ramayana written? || बाय हुम वॉज़ द रामायण रिटन?",
+    "Whom wrote the Ramayana? || हुम रोट द रामायण?"
+   ],
+   "answer": "C",
+   "points": [
+    "'Who' changes to 'By whom' in passive voice. || 'हू' चेंजेज़ टू 'बाय हुम' इन पैसिव वॉइस.",
+    "Auxiliary verb 'was' comes before the subject. || ऑग्ज़िलरी वर्ब 'वॉज़' कम्स बिफोर द सब्जेक्ट.",
+    "In interrogative, helping verb precedes subject. || इन इंटेरोगेटिव, हेल्पिंग वर्ब प्रीसीड्स सब्जेक्ट."
+   ],
+   "trick": "Who -> By whom + helping verb + subject + V3? || हू -> बाय हुम + हेल्पिंग वर्ब + सब्जेक्ट + वी3?"
+  }
+ ]
+}

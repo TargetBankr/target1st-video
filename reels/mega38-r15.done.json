@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 29 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 15",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 38",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "15/20"
+ },
+ "questions": [
+  {
+   "q": "कैलामाइन (Calamine) किस धातु का कार्बोनेट अयस्क है?",
+   "options": [
+    "पारा",
+    "तांबा",
+    "जस्ता (Zinc)",
+    "लोहा"
+   ],
+   "answer": "C",
+   "points": [
+    "कैलामाइन जस्ता (Zinc - Zn) का मुख्य कार्बोनेट अयस्क है।",
+    "कैलामाइन का रासायनिक सूत्र ZnCO3 होता है।",
+    "लोहे को जंग से बचाने के लिए जस्ते की परत चढ़ाई जाती है।"
+   ],
+   "trick": "जिंक (Zinc) लगाने से त्वचा पर कैलामाइन लोशन काम करता है।"
+  },
+  {
+   "q": "\"सीमांत गांधी\" (Frontier Gandhi) के नाम से किसे जाना जाता है?",
+   "options": [
+    "मौलाना अबुल कलाम आजाद",
+    "खान अब्दुल गफ्फार खान",
+    "अशफाक उल्ला खान",
+    "सैफुद्दीन किचलू"
+   ],
+   "answer": "B",
+   "points": [
+    "खान अब्दुल गफ्फार खान को 'सीमांत गांधी' या 'बादशाह खान' कहा जाता है।",
+    "उन्होंने 'खुदाई खिदमतगार' (लाल कुर्ती) आंदोलन चलाया था।",
+    "वे भारत रत्न पाने वाले पहले गैर-भारतीय नागरिक थे।"
+   ],
+   "trick": "सीमांत (Frontier) पर गफ्फार खान का प्रभाव।"
+  },
+  {
+   "q": "कार्नेलाइट (Carnallite) किस धातु का अयस्क है?",
+   "options": [
+    "कैल्शियम",
+    "मैग्नीशियम",
+    "सोडियम",
+    "एल्युमीनियम"
+   ],
+   "answer": "B",
+   "points": [
+    "कार्नेलाइट मैग्नीशियम (Mg) का एक महत्वपूर्ण अयस्क है।",
+    "कार्नेलाइट का रासायनिक सूत्र KMgCl3·6H2O होता है।",
+    "पौधों के क्लोरोफिल में मैग्नीशियम धातु पाई जाती है।"
+   ],
+   "trick": "कार (Carnallite) की लाइट में मैग्नीशियम जलता है।"
+  },
+  {
+   "q": "गनपाउडर (Barood) में मुख्य रूप से क्या मिलाया जाता है?",
+   "options": [
+    "Calcium Carbonate",
+    "सोडियम क्लोराइड",
+    "पोटैशियम नाइट्रेट",
+    "Magnesium"
+   ],
+   "answer": "C",
+   "points": [
+    "गनपाउडर पोटैशियम नाइट्रेट (सॉल्टपीटर), सल्फर और चारकोल का मिश्रण है।",
+    "इसका आविष्कार रोजर बेकन ने किया था।",
+    "यह एक विस्फोटक सामग्री है।"
+   ],
+   "trick": "नाइट्रेट बारूद बनाए ||"
+  },
+  {
+   "q": "काले तीतर का मुख्य प्राकृतिक आवास कहाँ है?",
+   "options": [
+    "सुल्तानपुर झील",
+    "मैदानी झाड़ियाँ",
+    "सिवालिक तलहटी",
+    "अरावली पहाड़"
+   ],
+   "answer": "B",
+   "points": [
+    "काला तीतर झाड़ियों और खुले खेतों में रहना पसंद करता है।",
+    "यह कृषि क्षेत्रों के पास की झाड़ियों में अधिक पाया जाता है।",
+    "हरियाणा के मैदानी इलाकों में यह बहुतायत में मिलता है।"
+   ],
+   "trick": "काले तीतर झाड़ियों में छिपकर रहते हैं।"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 29 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 38",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "Change into passive: 'Who wrote the Ramayana?' || चेंज इंटू पैसिव: 'हू रोट द रामायण?'",
+   "options": [
+    "Who was written the Ramayana? || हू वॉज़ रिटन द रामायण?",
+    "By whom the Ramayana was written? || बाय हुम द रामायण वॉज़ रिटन?",
+    "By whom was the Ramayana written? || बाय हुम वॉज़ द रामायण रिटन?",
+    "Whom wrote the Ramayana? || हुम रोट द रामायण?"
+   ],
+   "answer": "C",
+   "points": [
+    "'Who' changes to 'By whom' in passive voice. || 'हू' चेंजेज़ टू 'बाय हुम' इन पैसिव वॉइस.",
+    "Auxiliary verb 'was' comes before the subject. || ऑग्ज़िलरी वर्ब 'वॉज़' कम्स बिफोर द सब्जेक्ट.",
+    "In interrogative, helping verb precedes subject. || इन इंटेरोगेटिव, हेल्पिंग वर्ब प्रीसीड्स सब्जेक्ट."
+   ],
+   "trick": "Who -> By whom + helping verb + subject + V3? || हू -> बाय हुम + हेल्पिंग वर्ब + सब्जेक्ट + वी3?"
+  },
+  {
+   "q": "Change into passive: 'I know him.' || चेंज इंटू पैसिव: 'आई नो हिम.'",
+   "options": [
+    "He is known to me. || ही इज़ नोन टू मी.",
+    "He is known by me. || ही इज़ नोन बाय मी.",
+    "He was known to me. || ही वॉज़ नोन टू मी.",
+    "He has known me. || ही हैज़ नोन मी."
+   ],
+   "answer": "A",
+   "points": [
+    "The verb 'know' takes preposition 'to', not 'by'. || द वर्ब 'नो' टेक्स प्रेपोजीशन 'टू', नॉट 'बाय'.",
+    "Present tense uses 'is' with singular 'he'. || प्रेजेंट टेंस यूज़ेस 'इज़' विद सिंगुलर 'ही'.",
+    "Third form of know is known. || थर्ड फॉर्म ऑफ़ नो इज़ नोन."
+   ],
+   "trick": "Known always pairs with 'to', never with 'by'. || नोन ऑलवेज पेयर्स विद 'टू', नेवर विद 'बाय'."
+  },
+  {
+   "q": "Change into passive: 'It is time to take tea.' || चेंज इंटू पैसिव: 'इट इज़ टाइम टू टेक टी.'",
+   "options": [
+    "It is time tea taken. || इट इज़ टाइम टी टेकन.",
+    "Tea is time to take. || टी इज़ टाइम टू टेक.",
+    "It is time for tea to be taken. || इट इज़ टाइम फॉर टी टू बी टेकन.",
+    "It was time to take tea. || इट वॉज़ टाइम टू टेक टी."
+   ],
+   "answer": "C",
+   "points": [
+    "Pattern: It is time + for + object + to be + V3. || पैटर्न: इट इज़ टाइम + फॉर + ऑब्जेक्ट + टू बी + वी3.",
+    "Infinitive 'to take' changes to 'to be taken'. || इन्फिनिटिव 'टू टेक' चेंजेज़ टू 'टू बी टेकन'.",
+    "'It is time' remains unchanged at the start. || 'इट इज़ टाइम' रिमेन्स अनचेंज्ड ऐट द स्टार्ट."
+   ],
+   "trick": "It is time + for + noun + to be + V3. || इट इज़ टाइम + फॉर + नाउन + टू बी + वी3."
+  },
+  {
+   "q": "Change into passive: 'I have to do this work.' || चेंज इंटू पैसिव: 'आई हैव टू डू दिस वर्क.'",
+   "options": [
+    "This work have to be done by me. || दिस वर्क हैव टू बी डन बाय मी.",
+    "This work has to be done by me. || दिस वर्क हैज़ टू बी डन बाय मी.",
+    "This work had to do by me. || दिस वर्क हैड टू डू बाय मी.",
+    "This work is to do by me. || दिस वर्क इज़ टू डू बाय मी."
+   ],
+   "answer": "B",
+   "points": [
+    "Have to/has to changes to has to be + V3. || हैव टू/हैज़ टू चेंजेज़ टू हैज़ टू बी + वी3.",
+    "Singular 'this work' agrees with 'has to be'. || सिंगुलर 'दिस वर्क' अग्रीज़ विद 'हैज़ टू बी'.",
+    "The third form of do is done. || द थर्ड फॉर्म ऑफ़ डू इज़ डन."
+   ],
+   "trick": "Have/has to + V1 becomes have/has to be + V3. || हैव/हैज़ टू + वी1 बिकम्स हैव/हैज़ टू बी + वी3."
+  },
+  {
+   "q": "Change into passive: 'Smoke filled the room.' || चेंज इंटू पैसिव: 'स्मोक फिल्ड द रूम.'",
+   "options": [
+    "The room was filled by smoke. || द रूम वॉज़ फिल्ड बाय स्मोक.",
+    "The room is filled with smoke. || द रूम इज़ फिल्ड विद स्मोक.",
+    "The room was filled with smoke. || द रूम वॉज़ फिल्ड विद स्मोक.",
+    "The room had filled smoke. || द रूम हैड फिल्ड स्मोक."
+   ],
+   "answer": "C",
+   "points": [
+    "'Filled' takes preposition 'with' instead of 'by'. || 'फिल्ड' टेक्स प्रेपोजीशन 'विद' इन्स्टेड ऑफ़ 'बाय'.",
+    "Simple past passive uses was + V3. || सिंपल पास्ट पैसिव यूज़ेस वॉज़ + वी3.",
+    "The substance filling an area takes 'with'. || द सबस्टेंस फिलिंग एन एरिया टेक्स 'विद'."
+   ],
+   "trick": "Filled always takes preposition 'with' in passive. || फिल्ड ऑलवेज टेक्स प्रेपोजीशन 'विद' इन पैसिव."
+  }
+ ]
+}

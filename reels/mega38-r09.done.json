@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 29 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 9",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 38",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "9/20"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा में नगरपालिका अधिनियम किस वर्ष पारित किया गया था?",
+   "options": [
+    "1994",
+    "1973",
+    "1985",
+    "1966"
+   ],
+   "answer": "B",
+   "points": [
+    "हरियाणा नगरपालिका अधिनियम 1973 में बना।",
+    "यह राज्य में शहरी निकायों का आधार है।",
+    "इसे बाद में कई बार संशोधित किया गया।"
+   ],
+   "trick": "नगरपालिका के लिए 73 की उम्र जरूरी (याद रखने हेतु)।"
+  },
+  {
+   "q": "सोडा वाटर की बोतल खोलने पर कौन सी गैस निकलती है?",
+   "options": [
+    "ऑक्सीजन",
+    "हाइड्रोजन",
+    "नाइट्रोजन",
+    "कार्बन डाइऑक्साइड"
+   ],
+   "answer": "D",
+   "points": [
+    "सोडा वाटर और ठंडे पेय पदार्थों में दाब के साथ CO2 घोली जाती है।",
+    "ढक्कन खोलने पर दाब कम होने से CO2 बुलबुले बनकर बाहर आती है।",
+    "इसे हेनरी के नियम से समझा जाता है।"
+   ],
+   "trick": "सोडा खुले तो CO2 निकले ||"
+  },
+  {
+   "q": "'समुद्र में लगने वाली आग' के लिए एक शब्द क्या होगा?",
+   "options": [
+    "वनाग्नि",
+    "दावानल",
+    "जठराग्नि",
+    "बड़वानल"
+   ],
+   "answer": "D",
+   "points": [
+    "पौराणिक मान्यताओं के अनुसार समुद्र के गहरे जल में स्थित आग 'बड़वानल' है।",
+    "पेट की पाचक अग्नि या भूख को 'जठराग्नि' कहा जाता है।",
+    "जंगल में स्वयं भड़कने वाली आग को 'दावानल' कहते हैं।"
+   ],
+   "trick": "बड़ा = समुद्र, बड़े पानी की आग = बड़वानल।"
+  },
+  {
+   "q": "अम्ल वर्षा (Acid Rain) के लिए मुख्य रूप से कौन सी गैसें जिम्मेदार हैं?",
+   "options": [
+    "CO2 और Methane",
+    "CFC और Ozone",
+    "Oxygen और Nitrogen",
+    "SO2 और NO2"
+   ],
+   "answer": "D",
+   "points": [
+    "सल्फर डाइऑक्साइड (SO2) और नाइट्रोजन डाइऑक्साइड (NO2) अम्ल वर्षा करती हैं।",
+    "यह ताजमहल के संगमरमर को पीला और खराब कर रही हैं।",
+    "इनसे पानी का pH मान कम हो जाता है।"
+   ],
+   "trick": "SO2 NO2 अम्ल बरसाए ||"
+  },
+  {
+   "q": "'किए गए उपकार को मानने वाला' व्यक्ति क्या कहलाता है?",
+   "options": [
+    "कृतज्ञ",
+    "कृतघ्न",
+    "सदाचारी",
+    "परोपकारी"
+   ],
+   "answer": "A",
+   "points": [
+    "दूसरों द्वारा की गई सहायता या उपकार का आदर करने वाला 'कृतज्ञ' है।",
+    "किए गए उपकार को बिल्कुल न मानने या भूलने वाला 'कृतघ्न' कहलाता है।",
+    "दूसरों की निस्वार्थ भलाई करने वाले व्यक्ति को 'परोपकारी' कहते हैं।"
+   ],
+   "trick": "कृत (किया हुआ) + ज्ञ (जानने/मानने वाला) = कृतज्ञ।"
+  }
+ ]
+}

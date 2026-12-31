@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 29 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 38",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Change into passive: 'His conduct surprised me.' || चेंज इंटू पैसिव: 'हिज़ कंडक्ट सरप्राइज्ड मी.'",
+   "options": [
+    "I was surprised by his conduct. || आई वॉज़ सरप्राइज्ड बाय हिज़ कंडक्ट.",
+    "I had surprised his conduct. || आई हैड सरप्राइज्ड हिज़ कंडक्ट.",
+    "I am surprised at his conduct. || आई एम सरप्राइज्ड ऐट हिज़ कंडक्ट.",
+    "I was surprised at his conduct. || आई वॉज़ सरप्राइज्ड ऐट हिज़ कंडक्ट."
+   ],
+   "answer": "D",
+   "points": [
+    "'Surprised' takes preposition 'at' for things. || 'सरप्राइज्ड' टेक्स प्रेपोजीशन 'ऐट' फॉर थिंग्स.",
+    "Past tense changes to was + surprised. || पास्ट टेंस चेंजेज़ टू वॉज़ + सरप्राइज्ड.",
+    "Pronoun 'me' becomes subject 'I'. || प्रोनाउन 'मी' बिकम्स सब्जेक्ट 'आई'."
+   ],
+   "trick": "Surprised takes preposition 'at' for behavior. || सरप्राइज्ड टेक्स प्रेपोजीशन 'ऐट' फॉर बिहेवियर."
+  },
+  {
+   "q": "Change into passive: 'Did he complete the task?' || चेंज इंटू पैसिव: 'डिड ही कम्प्लीट द टास्क?'",
+   "options": [
+    "Was the task completed by him? || वॉज़ द टास्क कम्प्लीटेड बाय हिम?",
+    "Is the task completed by him? || इज़ द टास्क कम्प्लीटेड बाय हिम?",
+    "Had the task completed by him? || हैड द टास्क कम्प्लीटेड बाय हिम?",
+    "Did the task completed? || डिड द टास्क कम्प्लीटेड?"
+   ],
+   "answer": "A",
+   "points": [
+    "Past interrogative 'Did' changes to 'Was/Were'. || पास्ट इंटेरोगेटिव 'डिड' चेंजेज़ टू 'वॉज़/वर'.",
+    "The task is singular, so 'was' is placed first. || द टास्क इज़ सिंगुलर, सो 'वॉज़' इज़ प्लेस्ड फर्स्ट.",
+    "Subject 'he' changes to 'him' after 'by'. || सब्जेक्ट 'ही' चेंजेज़ टू 'हिम' आफ्टर 'बाय'."
+   ],
+   "trick": "Did + S + V1 changes to Was/Were + S + V3. || डिड + एस + वी1 चेंजेज़ टू वॉज़/वर + एस + वी3."
+  },
+  {
+   "q": "Change into passive: 'Rose smells sweet.' || चेंज इंटू पैसिव: 'रोज़ स्मेल्स स्वीट.'",
+   "options": [
+    "Rose smells sweetly. || रोज़ स्मेल्स स्वीटली.",
+    "Rose was smelled sweet. || रोज़ वॉज़ स्मेल्ड स्वीट.",
+    "Sweet is smelled by rose. || स्वीट इज़ स्मेल्ड बाय रोज़.",
+    "Rose is sweet when smelled. || रोज़ इज़ स्वीट व्हेन स्मेल्ड."
+   ],
+   "answer": "D",
+   "points": [
+    "Quasi-passive pattern: S + verb + adj + when + V3. || क्वाज़ाए-पैसिव पैटर्न: एस + वर्ब + एड्जेक्टिव + व्हेन + वी3.",
+    "Sensory verbs follow this specific structure. || सेंसरी वर्ब्स फॉलो दिस स्पेसिफिक स्ट्रक्चर.",
+    "The adjective describes the subject's quality. || द एड्जेक्टिव डिस्क्राइब्स द सब्जेक्ट्स क्वालिटी."
+   ],
+   "trick": "Quasi-passive: Subject + is + Adj + when + V3. || क्वाज़ाए-पैसिव: सब्जेक्ट + इज़ + एड्जेक्टिव + व्हेन + वी3."
+  },
+  {
+   "q": "Change into passive: 'They laughed at the beggar.' || चेंज इंटू पैसिव: 'दे लाफ्ड ऐट द बैगर.'",
+   "options": [
+    "The beggar was laughed by them. || द बैगर वॉज़ लाफ्ड बाय देम.",
+    "The beggar is laughed at. || द बैगर इज़ लाफ्ड ऐट.",
+    "The beggar was laughed at by them. || द बैगर वॉज़ लाफ्ड ऐट बाय देम.",
+    "The beggar had been laughed at. || द बैगर हैड बीन लाफ्ड ऐट."
+   ],
+   "answer": "C",
+   "points": [
+    "Prepositions attached to verbs must be retained. || प्रेपोजिशन्स अटैच्ड टू वर्ब्स मस्ट बी रिटेन्ड.",
+    "'Laughed at' remains together in passive voice. || 'लाफ्ड ऐट' रिमेन्स टुगेदर इन पैसिव वॉइस.",
+    "Past simple active changes to was + V3. || पास्ट सिंपल एक्टिव चेंजेज़ टू वॉज़ + वी3."
+   ],
+   "trick": "Never drop the preposition fixed with the verb. || नेवर ड्रॉप द प्रेपोजीशन फिक्स्ड विद द वर्ब."
+  },
+  {
+   "q": "Change into passive: 'Help the poor.' || चेंज इंटू पैसिव: 'हेल्प द पुअर.'",
+   "options": [
+    "The poor should be helped. || द पुअर शुड बी हेल्प्ड.",
+    "Let the poor help. || लेट द पुअर हेल्प.",
+    "You are told to help. || यू आर टोल्ड टू हेल्प.",
+    "The poor are helped. || द पुअर आर हेल्प्ड."
+   ],
+   "answer": "A",
+   "points": [
+    "Moral duty or advice takes: Object + should be + V3. || मोरल ड्यूटी ऑर एडवाइस टेक्स: ऑब्जेक्ट + शुड बी + वी3.",
+    "It expresses moral suggestion rather than command. || इट एक्सप्रेसेज़ मोरल सजेशन रैदर दैन कमांड.",
+    "Help changes to its V3 form helped. || हेल्प चेंजेज़ टू इट्स वी3 फॉर्म हेल्प्ड."
+   ],
+   "trick": "Moral advice in passive: Object + should + be + V3. || मोरल एडवाइस इन पैसिव: ऑब्जेक्ट + शुड + बी + वी3."
+  }
+ ]
+}

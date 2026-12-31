@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 29 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 3",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 38",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "3/20"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा के किस मुख्यमंत्री का कार्यकाल सबसे छोटा था?",
+   "options": [
+    "हुकुम सिंह",
+    "ओम प्रकाश चौटाला",
+    "भागवत दयाल",
+    "बंसी लाल"
+   ],
+   "answer": "B",
+   "points": [
+    "ओम प्रकाश चौटाला ने कई बार पदभार लिया।",
+    "उनका एक कार्यकाल मात्र 5 दिन का था।",
+    "यह रिकॉर्ड उनके नाम है।"
+   ],
+   "trick": "चौटाला का छोटा कार्यकाल याद रखें।"
+  },
+  {
+   "q": "हरियाणा विधानसभा के पहले स्पीकर कौन थे?",
+   "options": [
+    "कंवर पाल",
+    "शन्नो देवी",
+    "तारा सिंह",
+    "हरमोहिंदर सिंह"
+   ],
+   "answer": "B",
+   "points": [
+    "शन्नो देवी हरियाणा की पहली महिला स्पीकर थीं।",
+    "वे भारत की भी पहली महिला विधानसभा अध्यक्ष थीं।",
+    "1966 में पद संभाला।"
+   ],
+   "trick": "शन्नो ने हरियाणा में पहला स्थान पाया।"
+  },
+  {
+   "q": "पंजाब और हरियाणा उच्च न्यायालय कहाँ स्थित है?",
+   "options": [
+    "अंबाला",
+    "पंचकूला",
+    "चंडीगढ़",
+    "दिल्ली"
+   ],
+   "answer": "C",
+   "points": [
+    "उच्च न्यायालय चंडीगढ़ में स्थित है",
+    "यह संयुक्त राजधानी क्षेत्र है",
+    "इसे मुख्य रूप से पंजाब-हरियाणा हाई कोर्ट कहते हैं"
+   ],
+   "trick": "राजधानी वहीं हाई कोर्ट वहीं।"
+  },
+  {
+   "q": "\"दीनबंधु\" उपाधि किस समाज सुधारक को दी गई थी?",
+   "options": [
+    "सी. एफ. एंड्रयूज",
+    "चित्तरंजन दास",
+    "अनुग्रह नारायण सिंह",
+    "राजेंद्र प्रसाद"
+   ],
+   "answer": "A",
+   "points": [
+    "चार्ल्स फ्रीयर (सी. एफ.) एंड्रयूज को 'दीनबंधु' कहा गया था।",
+    "यह उपाधि उन्हें महात्मा गांधी और रवींद्रनाथ टैगोर ने दी थी।",
+    "वे भारतीय स्वतंत्रता संग्राम के समर्थक अंग्रेज पादरी थे।"
+   ],
+   "trick": "दीनबंधु = C.F. Andrews (गरीबों के बंधु)।"
+  },
+  {
+   "q": "ग्राम पंचायत में सरपंच का चुनाव किसके द्वारा होता है?",
+   "options": [
+    "नामांकन",
+    "सीधा मतदान",
+    "अप्रत्यक्ष चुनाव",
+    "सरकारी चयन"
+   ],
+   "answer": "B",
+   "points": [
+    "सरपंच का चुनाव जनता द्वारा सीधा किया जाता है।",
+    "वयस्क मताधिकार का प्रयोग होता है।",
+    "पंच भी जनता द्वारा सीधे चुने जाते हैं।"
+   ],
+   "trick": "जनता का राज, सरपंच सीधा पास।"
+  }
+ ]
+}
