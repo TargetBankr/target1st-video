@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 30 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 9",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 39",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "9/20"
+ },
+ "questions": [
+  {
+   "q": "राज्य पुष्प 'कमल' का वैज्ञानिक नाम क्या है?",
+   "options": [
+    "रोजा इंडिका",
+    "नेलम्बो नुसिफेरा",
+    "हेलियनथस",
+    "मैंगिफेरा इंडिका"
+   ],
+   "answer": "B",
+   "points": [
+    "नेलम्बो नुसिफेरा कमल का वानस्पतिक नाम है।",
+    "यह जलीय पौधों की श्रेणी में आता है।",
+    "यह कीचड़ में खिलने वाला सुंदर फूल है।"
+   ],
+   "trick": "निल (Nil) जल में कमल उगता है, इसलिए नेलम्बो याद रखें।"
+  },
+  {
+   "q": "घंटी बनाने वाली 'बेल मेटल' (Bell Metal) में मुख्य अवयव कौन से हैं?",
+   "options": [
+    "सीसा और टिन",
+    "लोहा और क्रोमियम",
+    "तांबा और जस्ता",
+    "तांबा और टिन"
+   ],
+   "answer": "D",
+   "points": [
+    "बेल मेटल तांबा और टिन का मिश्रधातु है।",
+    "इसमें टिन की मात्रा लगभग 20% तक होती है।",
+    "टिन की अधिक मात्रा से इसमें तेज और साफ़ ध्वनि बनती है।"
+   ],
+   "trick": "बेल मेटल = तांबा + अधिक टिन"
+  },
+  {
+   "q": "शुद्ध 24 कैरेट सोने को कठोर बनाने के लिए इसमें क्या मिलाया जाता है?",
+   "options": [
+    "तांबा या चाँदी",
+    "लोहा",
+    "एल्युमिनियम",
+    "पारा"
+   ],
+   "answer": "A",
+   "points": [
+    "शुद्ध 24 कैरेट सोना बहुत नरम होता है।",
+    "गहने बनाने के लिए इसमें तांबा या चाँदी मिलाते हैं।",
+    "आभूषण सामान्यतः 22 कैरेट सोने के बनाए जाते हैं।"
+   ],
+   "trick": "शुद्ध सोना नरम = तांबा मिलाओ कठोर बनाओ"
+  },
+  {
+   "q": "हरियाणा में 'पार्टल' लोकगीत किस विधा से संबंधित है?",
+   "options": [
+    "शृंगार रस",
+    "वीर रस",
+    "करुण रस",
+    "हास्य रस"
+   ],
+   "answer": "B",
+   "points": [
+    "पार्टल गीत वीरता के प्रतीक हैं।",
+    "यह वीर गाथाओं के वर्णन हेतु गाए जाते हैं।",
+    "इसे हरियाणा के पारंपरिक लोकगीत मानते हैं।"
+   ],
+   "trick": "पार्टल गाओ, वीरता दिखाओ।"
+  },
+  {
+   "q": "तांबे के मुख्य अयस्क कॉपर पाइराइट (Copper Pyrites) का रासायनिक सूत्र क्या है?",
+   "options": [
+    "Cu2S",
+    "Cu2O",
+    "CuCO3",
+    "CuFeS2"
+   ],
+   "answer": "D",
+   "points": [
+    "कॉपर पाइराइट का रासायनिक सूत्र CuFeS2 है।",
+    "यह तांबे का सबसे महत्वपूर्ण सल्फाइड अयस्क है।",
+    "कॉपर पाइराइट को 'मूर्खों का सोना' (Fool's Gold) भी कहा जाता है।"
+   ],
+   "trick": "कॉपर + आयरन + सल्फाइड = CuFeS2।"
+  }
+ ]
+}

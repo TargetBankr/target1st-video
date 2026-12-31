@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 30 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 6",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 39",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "6/20"
+ },
+ "questions": [
+  {
+   "q": "भारत और श्रीलंका को कौन-सा जलडमरूमध्य अलग करता है?",
+   "options": [
+    "मलक्का जलडमरूमध्य",
+    "जिब्राल्टर जलडमरूमध्य",
+    "बेरिंग जलडमरूमध्य",
+    "पाक जलडमरूमध्य"
+   ],
+   "answer": "D",
+   "points": [
+    "पाक जलडमरूमध्य (Palk Strait) भारत और श्रीलंका को अलग करता है।",
+    "यह मन्नार की खाड़ी को बंगाल की खाड़ी से जोड़ता है।",
+    "इसका नाम मद्रास प्रेसीडेंसी के गवर्नर रॉबर्ट पाल्क पर रखा गया था।"
+   ],
+   "trick": "पाक = पाल्क = श्रीलंका के पास।"
+  },
+  {
+   "q": "कुरुक्षेत्र का 'पेवा मेला' किस देवता को समर्पित है?",
+   "options": [
+    "भगवान विष्णु",
+    "भगवान शिव",
+    "भगवान कृष्ण",
+    "भगवान गणेश"
+   ],
+   "answer": "A",
+   "points": [
+    "पेवा मेला सरस्वती नदी के किनारे लगता है",
+    "यह मुख्य रूप से पित्र तर्पण के लिए प्रसिद्ध है",
+    "यहाँ विष्णु मंदिर बहुत प्राचीन है"
+   ],
+   "trick": "पेवा में विष्णु पूजा"
+  },
+  {
+   "q": "हरियाणा की द्वितीय राजभाषा का दर्जा किस भाषा को प्राप्त है?",
+   "options": [
+    "हिंदी",
+    "पंजाबी",
+    "संस्कृत",
+    "अंग्रेजी"
+   ],
+   "answer": "B",
+   "points": [
+    "वर्ष 2010 में भूपेंद्र सिंह हुड्डा सरकार द्वारा दर्जा दिया गया।",
+    "पंजाब के साथ भाषाई सामीप्य के कारण इसे चुना गया।",
+    "यह दर्जा प्रशासनिक उपयोग हेतु दिया गया था।"
+   ],
+   "trick": "हरियाणा की दूसरी 'पं' से पंजाबी।"
+  },
+  {
+   "q": "हरियाणा में 'तगड़ी' आभूषण कहाँ पहना जाता है?",
+   "options": [
+    "सिर पर",
+    "कान में",
+    "कमर पर",
+    "पैर में"
+   ],
+   "answer": "C",
+   "points": [
+    "तगड़ी कमर पर पहनने वाला भारी आभूषण है।",
+    "यह चांदी से बना होता है।",
+    "इसे करधनी भी कहा जाता है।"
+   ],
+   "trick": "कमर की तगड़ी, कसकर पकड़ी।"
+  },
+  {
+   "q": "'बाजुबंद' आभूषण शरीर के किस अंग में पहनते हैं?",
+   "options": [
+    "नाक",
+    "सिर",
+    "भुजा",
+    "अंगुली"
+   ],
+   "answer": "C",
+   "points": [
+    "बाजुबंद भुजाओं में पहना जाता है।",
+    "यह बांह की शोभा बढ़ाता है।",
+    "इसे बाजू भी कहते हैं।"
+   ],
+   "trick": "बाजू में बाजुबंद, काम है बुलंद।"
+  }
+ ]
+}

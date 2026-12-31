@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 30 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 39",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "In Indirect speech, Past Simple tense changes into which tense? || इन इनडायरेक्ट स्पीच, पास्ट सिंपल टेंस चेंजेज इनटू व्हिच टेंस?",
+   "options": [
+    "Past Perfect || पास्ट परफेक्ट",
+    "Past Continuous || पास्ट कंटीन्यूअस",
+    "Present Perfect || प्रेजेंट परफेक्ट",
+    "Future Simple || फ्यूचर सिंपल"
+   ],
+   "answer": "A",
+   "points": [
+    "Past Simple (V2) changes to Past Perfect (had + V3). || पास्ट सिंपल 'पास्ट परफेक्ट' में बदलता है।",
+    "Example: 'wrote' changes to 'had written'. || उदाहरण: 'रोट' बदलता है 'हैड रिटन' में।",
+    "Reporting verb must be in past tense. || रिपोर्टिंग वर्ब का पास्ट टेंस में होना ज़रूरी है।"
+   ],
+   "trick": "Simple Past becomes Past Perfect (had + V3). || सिंपल पास्ट बनता है पास्ट परफेक्ट (हैड + V3)।"
+  },
+  {
+   "q": "Change into passive: 'Do not pluck flowers.' || चेंज इंटू पैसिव: 'डू नॉट प्लक फ्लावर्स.'",
+   "options": [
+    "Flowers are not plucked. || फ्लावर्स आर नॉट प्लक्ड.",
+    "Let flowers not be plucked. || लेट फ्लावर्स नॉट बी प्लक्ड.",
+    "You do not pluck flowers. || यू डू नॉट प्लक फ्लावर्स.",
+    "Let not flowers plucked. || लेट नॉट फ्लावर्स प्लक्ड."
+   ],
+   "answer": "B",
+   "points": [
+    "Negative imperative: Let + Obj + not + be + V3. || नेगेटिव इम्पेरेटिव: लेट + ऑब्जेक्ट + नॉट + बी + वी3.",
+    "'Do not' is replaced by 'not be'. || 'डू नॉट' इज़ रिप्लेस्ड बाय 'नॉट बी'.",
+    "Third form of pluck is plucked. || थर्ड फॉर्म ऑफ़ प्लक इज़ प्लक्ड."
+   ],
+   "trick": "Do not + V1 becomes Let + Object + not + be + V3. || डू नॉट + वी1 बिकम्स लेट + ऑब्जेक्ट + नॉट + बी + वी3."
+  },
+  {
+   "q": "Which tense cannot be changed into passive voice? || व्हिच टेंस कैनॉट बी चेंज्ड इंटू पैसिव वॉइस?",
+   "options": [
+    "Simple past tense || सिंपल पास्ट टेंस",
+    "Past perfect tense || पास्ट परफेक्ट टेंस",
+    "Future continuous tense || फ्यूचर कंटीन्यूअस टेंस",
+    "Present continuous tense || प्रेजेंट कंटीन्यूअस टेंस"
+   ],
+   "answer": "C",
+   "points": [
+    "Future continuous has no standard passive form. || फ्यूचर कंटीन्यूअस हैज़ नो स्टैंडर्ड पैसिव फॉर्म.",
+    "All three perfect continuous tenses also lack it. || ऑल थ्री परफेक्ट कंटीन्यूअस टेंसेज़ ऑल्सो लैक इट.",
+    "In total, 4 tenses cannot be transformed to passive. || इन टोटल, 4 टेंसेज़ कैनॉट बी ट्रांसफॉर्म्ड टू पैसिव."
+   ],
+   "trick": "Future continuous and all perfect continuous have no passive. || फ्यूचर कंटीन्यूअस एंड ऑल परफेक्ट कंटीन्यूअस हैव नो पैसिव."
+  },
+  {
+   "q": "Change into passive: 'He will have painted the wall.' || चेंज इंटू पैसिव: 'ही विल हैव पेंटेड द वॉल.'",
+   "options": [
+    "The wall would be painted. || द वॉल वुड बी पेंटेड.",
+    "The wall will have been painted. || द वॉल विल हैव बीन पेंटेड.",
+    "The wall will be painted. || द वॉल विल बी पेंटेड.",
+    "The wall had been painted. || द वॉल हैड बीन पेंटेड."
+   ],
+   "answer": "B",
+   "points": [
+    "Future perfect takes will have been + V3. || फ्यूचर परफेक्ट टेक्स विल हैव बीन + वी3.",
+    "Tense remains future perfect in passive. || टेंस रिमेन्स फ्यूचर परफेक्ट इन पैसिव.",
+    "Painted is already in past participle form. || पेंटेड इज़ ऑलरेडी इन पास्ट पार्टिसिपल फॉर्म."
+   ],
+   "trick": "Will have + V3 becomes will have been + V3. || विल हैव + वी3 बिकम्स विल हैव बीन + वी3."
+  },
+  {
+   "q": "Change into passive: 'Why did you break the glass?' || चेंज इंटू पैसिव: 'व्हाय डिड यू ब्रेक द ग्लास?'",
+   "options": [
+    "Why is the glass broken by you? || व्हाय इज़ द ग्लास ब्रोकेन बाय यू?",
+    "Why the glass was broken by you? || व्हाय द ग्लास वॉज़ ब्रोकेन बाय यू?",
+    "Why was the glass broken by you? || व्हाय वॉज़ द ग्लास ब्रोकेन बाय यू?",
+    "Why did the glass broken? || व्हाय डिड द ग्लास ब्रोकेन?"
+   ],
+   "answer": "C",
+   "points": [
+    "Wh-word remains at beginning of question. || डब्ल्यूएच-वर्ड रिमेन्स ऐट बिगिनिंग ऑफ़ क्वेश्चन.",
+    "Auxiliary verb 'was' comes before subject 'glass'. || ऑग्ज़िलरी वर्ब 'वॉज़' कम्स बिफोर सब्जेक्ट 'ग्लास'.",
+    "Third form of break is broken. || थर्ड फॉर्म ऑफ़ ब्रेक इज़ ब्रोकेन."
+   ],
+   "trick": "Wh-word + was/were + Object + V3 + by + Subject? || डब्ल्यूएच-वर्ड + वॉज़/वर + ऑब्जेक्ट + वी3 + बाय + सब्जेक्ट?"
+  }
+ ]
+}

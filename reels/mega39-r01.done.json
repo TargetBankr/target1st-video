@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 30 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 1",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 39",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "1/20"
+ },
+ "questions": [
+  {
+   "q": "हरियाणा में लोक संगीत की मुख्य शैली कौन सी है?",
+   "options": [
+    "ख्याल",
+    "रागनी",
+    "ठुमरी",
+    "कव्वाली"
+   ],
+   "answer": "B",
+   "points": [
+    "रागनी हरियाणा का पारंपरिक लोक संगीत है।",
+    "यह हरियाणा की संस्कृति का अभिन्न अंग है।",
+    "इसमें वीर रस और श्रृंगार रस प्रधान होता है।"
+   ],
+   "trick": "हरियाणवी रागनी तो सबने सुनी है।"
+  },
+  {
+   "q": "वात्या भट्टी (Blast Furnace) से प्राप्त होने वाला कच्चा लोहा क्या कहलाता है?",
+   "options": [
+    "स्टेनलेस स्टील",
+    "पिटवा लोहा (Wrought Iron)",
+    "ढलवा लोहा (Pig Iron)",
+    "इन्वार"
+   ],
+   "answer": "C",
+   "points": [
+    "वात्या भट्टी से प्राप्त कच्चा लोहा ढलवा लोहा (Pig Iron) कहलाता है।",
+    "इसमें कार्बन की मात्रा लगभग 3% से 4% तक होती है।",
+    "पिटवा लोहा (Wrought Iron) लोहे का सबसे शुद्ध रूप होता है।"
+   ],
+   "trick": "भट्टी से निकला पहला लोहा = पिग (Pig) या ढलवा।"
+  },
+  {
+   "q": "भारत की कौन सी नदी कर्क रेखा को दो बार काटती है?",
+   "options": [
+    "माही नदी",
+    "नर्मदा नदी",
+    "ताप्ती नदी",
+    "चंबल नदी"
+   ],
+   "answer": "A",
+   "points": [
+    "माही नदी कर्क रेखा को दो बार पार करती है।",
+    "यह मध्य प्रदेश से निकलकर राजस्थान और गुजरात होते हुए बहती है।",
+    "यह नदी खंभात की खाड़ी (अरब सागर) में गिरती है।"
+   ],
+   "trick": "'माही' (MS Dhoni) ने दो बार छक्का मारा = दो बार काटा।"
+  },
+  {
+   "q": "इनवार (Invar) मिश्रधातु का सबसे महत्वपूर्ण गुण क्या है?",
+   "options": [
+    "तापीय प्रसार नगण्य होना",
+    "अत्यधिक उच्च गलनांक",
+    "पानी में घुलनशीलता",
+    "चुंबकीय गुण न होना"
+   ],
+   "answer": "A",
+   "points": [
+    "इनवार में तापमान परिवर्तन से आकार लगभग नहीं बदलता।",
+    "यह लोहा (64%) और निकेल (36%) का मिश्रधातु है।",
+    "इसका उपयोग घड़ी के लोलक और मापक फीते में होता है।"
+   ],
+   "trick": "Invar = Invariable (ताप से न बदलने वाला)"
+  },
+  {
+   "q": "भारत की मुख्य भूमि का सबसे दक्षिणी छोर कौन सा है?",
+   "options": [
+    "केप कोमोरिन (कन्याकुमारी)",
+    "इंदिरा पॉइंट",
+    "रामेश्वरम",
+    "धनुषकोडी"
+   ],
+   "answer": "A",
+   "points": [
+    "मुख्य भूमि का दक्षिणतम बिंदु कन्याकुमारी (तमिलनाडु) में है।",
+    "कन्याकुमारी को केप कोमोरिन के नाम से भी जाना जाता है।",
+    "यहाँ हिंद महासागर, अरब सागर और बंगाल की खाड़ी मिलते हैं।"
+   ],
+   "trick": "मुख्य भूमि का अंत 'कन्याकुमारी' पर होता है।"
+  }
+ ]
+}

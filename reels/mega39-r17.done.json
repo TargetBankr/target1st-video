@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए, फिर मिलाइए! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 30 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 17",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 39",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए, फिर मिलाइए!",
+  "intro_small": "5 प्रश्न · आख़िर तक देखिए",
+  "promo": true,
+  "reel_of": "17/20"
+ },
+ "questions": [
+  {
+   "q": "अमलगम (Amalgam) किस धातु का अनिवार्य मिश्रधातु होता है?",
+   "options": [
+    "पारा",
+    "सोना",
+    "चाँदी",
+    "एल्युमिनियम"
+   ],
+   "answer": "A",
+   "points": [
+    "किसी भी धातु के पारे (Mercury) के साथ मिश्रण को अमलगम कहते हैं।",
+    "लोहा पारे के साथ अमलगम नहीं बनाता है।",
+    "डेंटल अमलगम का उपयोग दांतों की कैविटी भरने में होता है।"
+   ],
+   "trick": "अमलगम = पारे का मिश्रण"
+  },
+  {
+   "q": "स्टर्लिंग सिल्वर (Sterling Silver) में शुद्ध चाँदी का कितना प्रतिशत होता है?",
+   "options": [
+    "75.0%",
+    "92.5%",
+    "50.0%",
+    "99.9%"
+   ],
+   "answer": "B",
+   "points": [
+    "स्टर्लिंग सिल्वर में 92.5% चाँदी और 7.5% तांबा होता है।",
+    "आभूषणों पर इसे 925 हॉलमार्क से दर्शाया जाता है।",
+    "तांबा मिलाने से चाँदी में मजबूती आती है।"
+   ],
+   "trick": "925 हॉलमार्क = 92.5% स्टर्लिंग सिल्वर"
+  },
+  {
+   "q": "भारत और चीन के बीच की सीमा रेखा क्या कहलाती है?",
+   "options": [
+    "डूरंड रेखा",
+    "मैकमोहन रेखा",
+    "मैनरहीम रेखा",
+    "रेडक्लिफ रेखा"
+   ],
+   "answer": "B",
+   "points": [
+    "भारत और चीन के बीच सीमा को मैकमोहन रेखा कहा जाता है।",
+    "यह रेखा 1914 के शिमला समझौते के तहत निर्धारित की गई थी।",
+    "सर हेनरी मैकमोहन के नाम पर इसका नामकरण हुआ।"
+   ],
+   "trick": "मोहन और चीन की चाय।"
+  },
+  {
+   "q": "भारत का उत्तर से दक्षिण तक कुल विस्तार कितने किलोमीटर है?",
+   "options": [
+    "3412 किमी",
+    "2933 किमी",
+    "3124 किमी",
+    "3214 किमी"
+   ],
+   "answer": "D",
+   "points": [
+    "उत्तर (इंदिरा कोल) से दक्षिण (कन्याकुमारी) की दूरी 3214 किमी है।",
+    "यह भारत की कुल लंबाई का विस्तार है।",
+    "भारत की लंबाई, उसकी चौड़ाई से अधिक है।"
+   ],
+   "trick": "गिनती उल्टी याद रखें: 3, 2, 1 और 4 = 3214 किमी।"
+  },
+  {
+   "q": "मैग्नेलियम (Magnalium) मिश्रधातु किन धातुओं के संयोजन से बनती है?",
+   "options": [
+    "पारा और सीसा",
+    "तांबा और जस्ता",
+    "लोहा और निकेल",
+    "एल्युमिनियम और मैग्नीशियम"
+   ],
+   "answer": "D",
+   "points": [
+    "मैग्नेलियम एल्युमिनियम और मैग्नीशियम से बनता है।",
+    "यह धातु हल्की और संक्षारण-रोधी होती है।",
+    "इसका उपयोग वैज्ञानिक तुला और तराजू बनाने में होता है।"
+   ],
+   "trick": "Mag (मैग्नीशियम) + Al (एल्युमिनियम)"
+  }
+ ]
+}

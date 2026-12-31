@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "5 में से कितने सही कर पाएँगे? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 30 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 11",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 39",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "5 में से कितने सही कर पाएँगे?",
+  "intro_small": "जवाब सोचिए, फिर स्कोर कमेंट कीजिए",
+  "promo": true,
+  "reel_of": "11/20"
+ },
+ "questions": [
+  {
+   "q": "स्टेनलेस स्टील में जंग-रोधी गुण प्रदान करने के लिए क्या मिलाया जाता है?",
+   "options": [
+    "क्रोमियम",
+    "जस्ता",
+    "तांबा",
+    "एल्युमिनियम"
+   ],
+   "answer": "A",
+   "points": [
+    "क्रोमियम मिलाने से स्टेनलेस स्टील में जंग नहीं लगता।",
+    "इसमें लोहा, क्रोमियम, निकेल और कार्बन होता है।",
+    "क्रोमियम धातु की सतह पर सुरक्षात्मक परत बनाता है।"
+   ],
+   "trick": "क्रोमियम = जंग से सुरक्षा"
+  },
+  {
+   "q": "हरियाणा में प्रशासनिक कार्यों के लिए मुख्य रूप से किस लिपि का उपयोग होता है?",
+   "options": [
+    "देवनागरी",
+    "गुरुमुखी",
+    "ब्राह्मी",
+    "फारसी"
+   ],
+   "answer": "A",
+   "points": [
+    "हिंदी भाषा की लिपि देवनागरी है।",
+    "सभी सरकारी दस्तावेज देवनागरी लिपि में ही जारी होते हैं।",
+    "राजकाज की भाषा हिंदी होने के कारण लिपि भी देवनागरी ही है।"
+   ],
+   "trick": "हिंदी देवों की भाषा, देवनागरी।"
+  },
+  {
+   "q": "हरियाणा में 'सावन' के महीने में कौन से गीत गाए जाते हैं?",
+   "options": [
+    "फाग",
+    "लूर",
+    "होली",
+    "तीज"
+   ],
+   "answer": "D",
+   "points": [
+    "तीज पर्व सावन महीने में मनाया जाता है।",
+    "तीज के गीतों में हरियाली का वर्णन होता है।",
+    "यह महिलाओं द्वारा झूलों पर गाया जाता है।"
+   ],
+   "trick": "तीज का त्योहार सावन की बहार।"
+  },
+  {
+   "q": "अर्जेंटाइट (Argentite) किस धातु का अयस्क है?",
+   "options": [
+    "तांबा",
+    "सोना",
+    "चांदी (Silver)",
+    "सीसा"
+   ],
+   "answer": "C",
+   "points": [
+    "अर्जेंटाइट (Ag2S) चांदी (Silver) का प्रमुख सल्फाइड अयस्क है।",
+    "चांदी विद्युत और ऊष्मा की सबसे अच्छी सुचालक धातु है।",
+    "चांदी का लैटिन नाम अर्जेंटम (Argentum) है।"
+   ],
+   "trick": "अर्जेंटम से अर्जेंटाइट = चांदी।"
+  },
+  {
+   "q": "साधारण इस्पात (Steel) में कठोरता बढ़ाने के लिए किसकी मात्रा बढ़ाई जाती है?",
+   "options": [
+    "मैंगनीज",
+    "सिलिकॉन",
+    "कार्बन",
+    "सोडियम"
+   ],
+   "answer": "C",
+   "points": [
+    "स्टील में कार्बन की मात्रा बढ़ाने से कठोरता बढ़ती है।",
+    "सामान्य स्टील में 0.1% से 1.5% तक कार्बन होता है।",
+    "अत्यधिक कार्बन से स्टील थोड़ा भंगुर हो जाता है।"
+   ],
+   "trick": "कार्बन बढ़ेगा = स्टील कठोर होगा"
+  }
+ ]
+}

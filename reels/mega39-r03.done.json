@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 30 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 3",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 39",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "3/20"
+ },
+ "questions": [
+  {
+   "q": "मैकमोहन रेखा का निर्धारण किस वर्ष के शिमला समझौते में किया गया था?",
+   "options": [
+    "1905",
+    "1914",
+    "1919",
+    "1947"
+   ],
+   "answer": "B",
+   "points": [
+    "मैकमोहन रेखा वर्ष 1914 में शिमला सम्मेलन के दौरान तय हुई थी।",
+    "यह समझौता ब्रिटिश भारत और तिब्बत के प्रतिनिधियों के बीच हुआ था।",
+    "यह मुख्यतः अरुणाचल प्रदेश क्षेत्र की सीमा तय करती है।"
+   ],
+   "trick": "1914 = प्रथम विश्व युद्ध का साल और मैकमोहन रेखा।"
+  },
+  {
+   "q": "भारत का कुल भौगोलिक क्षेत्रफल लगभग कितना है?",
+   "options": [
+    "32,87,263 वर्ग किमी",
+    "30,87,263 वर्ग किमी",
+    "34,87,263 वर्ग किमी",
+    "31,87,263 वर्ग किमी"
+   ],
+   "answer": "A",
+   "points": [
+    "भारत का वास्तविक क्षेत्रफल 32,87,263 वर्ग किलोमीटर है।",
+    "यह दक्षिण एशिया का सबसे बड़ा देश है।",
+    "राजस्थान भारत का क्षेत्रफल में सबसे बड़ा राज्य है।"
+   ],
+   "trick": "याद रखें: 32 लाख 87 हजार 263 वर्ग किमी।"
+  },
+  {
+   "q": "भारत का दक्षिणतम बिंदु (इंदिरा पॉइंट) भूमध्य रेखा से कितनी दूरी पर है?",
+   "options": [
+    "676 किमी",
+    "776 किमी",
+    "976 किमी",
+    "876 किमी"
+   ],
+   "answer": "D",
+   "points": [
+    "इंदिरा पॉइंट भूमध्य रेखा से मात्र 876 किमी दूर उत्तर में है।",
+    "यह 6°4' उत्तरी अक्षांश पर स्थित है।",
+    "2004 की सुनामी में इस पॉइंट का बड़ा हिस्सा जलमग्न हो गया था।"
+   ],
+   "trick": "उलटी गिनती: 8, 7, 6 = 876 किमी।"
+  },
+  {
+   "q": "'संध्या और रात्रि के बीच का समय' क्या कहलाता है?",
+   "options": [
+    "गोधूलि",
+    "निशीथ",
+    "प्रदोष",
+    "उषाकाल"
+   ],
+   "answer": "A",
+   "points": [
+    "दिन ढलने और रात शुरू होने की बेला को पारंपारिक रूप से 'गोधूलि' कहते हैं।",
+    "सूर्य निकलने से ठीक पहले के समय को 'उषाकाल' या 'भोर' कहा जाता है।",
+    "रात्रि के प्रथम प्रहर (शाम के तुरंत बाद) को 'प्रदोष' भी कहते हैं।"
+   ],
+   "trick": "गायों के चरकर लौटने का समय = गोधूलि बेला।"
+  },
+  {
+   "q": "भारत और चीन के बीच वास्तविक नियंत्रण रेखा को संक्षेप में क्या कहते हैं?",
+   "options": [
+    "LAC",
+    "LoC",
+    "AFSPA",
+    "POTA"
+   ],
+   "answer": "A",
+   "points": [
+    "भारत और चीन के बीच प्रभावी सीमा को LAC (Line of Actual Control) कहते हैं।",
+    "यह लद्दाख, उत्तराखंड, हिमाचल और अरुणाचल प्रदेश से गुजरती है।",
+    "LoC भारत और पाकिस्तान के बीच है, जबकि LAC चीन के बीच है।"
+   ],
+   "trick": "C for China = LAC (Line of Actual Control)।"
+  }
+ ]
+}

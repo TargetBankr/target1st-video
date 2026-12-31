@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 30 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 39",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "What does 'now' change into in Indirect speech? || वाट डज़ 'नाउ' चेंज इनटू इन इनडायरेक्ट स्पीच?",
+   "options": [
+    "Thus || दस",
+    "There || देर",
+    "Then || देन",
+    "Today || टुडे"
+   ],
+   "answer": "C",
+   "points": [
+    "'Now' changes to 'then' in indirect speech. || इनडायरेक्ट स्पीच में 'नाउ' 'देन' में बदल जाता है।",
+    "'Here' changes to 'there' in reported speech. || रिपोर्टेड स्पीच में 'हियर' 'देयर' में बदलता है।",
+    "Time words change according to reporting verb tense. || रिपोर्टिंग वर्ब के काल के अनुसार समय शब्द बदलते हैं।"
+   ],
+   "trick": "Now becomes Then, Here becomes There. || नाउ बनता है देन, हियर बनता है देयर।"
+  },
+  {
+   "q": "Change into passive: 'Please sit down.' || चेंज इंटू पैसिव: 'प्लीज़ सिट डाउन.'",
+   "options": [
+    "You are ordered to sit down. || यू आर ऑर्डर्ड टू सिट डाउन.",
+    "Let sit down. || लेट सिट डाउन.",
+    "You are requested to sit down. || यू आर रिक्वेस्टेड टू सिट डाउन.",
+    "You should sit down. || यू शुड सिट डाउन."
+   ],
+   "answer": "C",
+   "points": [
+    "'Please' changes to 'You are requested to'. || 'प्लीज़' चेंजेज़ टू 'यू आर रिक्वेस्टेड टू'.",
+    "After 'to', the base form V1 remains unchanged. || आफ्टर 'टू', द बेस फॉर्म वी1 रिमेन्स अनचेंज्ड.",
+    "Used for polite requests in passive voice. || यूज़्ड फॉर पोलाइट रिक्वेस्ट्स इन पैसिव वॉइस."
+   ],
+   "trick": "Please / Kindly changes to 'You are requested to'. || प्लीज़ / काइंडली चेंजेज़ टू 'यू आर रिक्वेस्टेड टू'."
+  },
+  {
+   "q": "'Today' changes into which word in Indirect speech? || 'टुडे' चेंजेज इनटू व्हिच वर्ड इन इनडायरेक्ट स्पीच?",
+   "options": [
+    "The next day || द नेक्स्ट डे",
+    "That day || दैट डे",
+    "The previous day || द प्रीवियस डे",
+    "The same day || द सेम डे"
+   ],
+   "answer": "B",
+   "points": [
+    "'Today' changes to 'that day' in indirect speech. || इनडायरेक्ट स्पीच में 'टुडे' 'दैट डे' में बदलता है।",
+    "'Tonight' changes to 'that night'. || 'टुनाइट' 'दैट नाइट' में बदल जाता है।",
+    "This applies when reporting verb is in past tense. || यह तब लागू होता है जब रिपोर्टिंग वर्ब पास्ट टेंस में हो।"
+   ],
+   "trick": "Today becomes That day. || टुडे बनता है दैट डे।"
+  },
+  {
+   "q": "Which verb form is always used in passive voice? || व्हिच वर्ब फॉर्म इज़ ऑलवेज यूज़्ड इन पैसिव वॉइस?",
+   "options": [
+    "Base form (V1) || बेस फॉर्म (वी1)",
+    "Past form (V2) || पास्ट फॉर्म (वी2)",
+    "Present participle (V-ing) || प्रेजेंट पार्टिसिपल (वी-आईएनजी)",
+    "Past participle form (V3) || पास्ट पार्टिसिपल फॉर्म (वी3)"
+   ],
+   "answer": "D",
+   "points": [
+    "Passive voice strictly requires V3 as main verb. || पैसिव वॉइस स्ट्रिक्टली रिक्वायर्स वी3 ऐज़ मेन वर्ब.",
+    "Helping verbs vary according to the tense. || हेल्पिंग वर्ब्स वैरी अकॉर्डिंन्ग टू द टेंस.",
+    "Without V3, a sentence cannot be in passive voice. || विदाउट वी3, अ सेंटेंस कैनॉट बी इन पैसिव वॉइस."
+   ],
+   "trick": "Passive voice always equals Helping verb + V3. || पैसिव वॉइस ऑलवेज ईक्वल्स हेल्पिंग वर्ब + वी3."
+  },
+  {
+   "q": "What does Present Continuous tense change into in Indirect speech? || वाट डज़ प्रेजेंट कंटीन्यूअस टेंस चेंज इनटू इन इनडायरेक्ट स्पीच?",
+   "options": [
+    "Present Perfect || प्रेजेंट परफेक्ट",
+    "Past Perfect || पास्ट परफेक्ट",
+    "Past Continuous || पास्ट कंटीन्यूअस",
+    "Future Continuous || फ्यूचर कंटीन्यूअस"
+   ],
+   "answer": "C",
+   "points": [
+    "Present Continuous changes to Past Continuous tense. || प्रेजेंट कंटीन्यूअस पास्ट कंटीन्यूअस में बदलता है।",
+    "'Is/am/are + v-ing' becomes 'was/were + v-ing'. || 'इज़/एम/आर + वर्ब-आईएनजी' 'वॉज़/वर + वर्ब-आईएनजी' बनता है।",
+    "This change applies when reporting verb is in past tense. || यह बदलाव तब होता है जब रिपोर्टिंग वर्ब पास्ट में हो।"
+   ],
+   "trick": "Is/am/are turns into Was/were. || इज़/एम/आर बदलता है वॉज़/वर में।"
+  }
+ ]
+}
