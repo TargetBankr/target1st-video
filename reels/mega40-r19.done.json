@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 31 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 40",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "First person pronouns (I, we) change according to the: || फ़र्स्ट पर्सन प्रोनाउन्स (आई, वी) चेंज अकॉर्डिंग टू द:",
+   "options": [
+    "Subject of reporting verb || सब्जेक्ट ऑफ रिपोर्टिंग वर्ब",
+    "Object of reporting verb || ऑब्जेक्ट ऑफ रिपोर्टिंग वर्ब",
+    "Tense of main clause || टेंस ऑफ मेन क्लॉज़",
+    "No change occurs || नो चेंज अकर्स"
+   ],
+   "answer": "A",
+   "points": [
+    "1st person pronouns change according to reporting subject. || 1st पर्सन प्रोनाउन रिपोर्टिंग सब्जेक्ट अनुसार बदलते हैं।",
+    "2nd person pronouns change according to reporting object. || 2nd पर्सन प्रोनाउन ऑब्जेक्ट के अनुसार बदलते हैं।",
+    "3rd person pronouns (he, she, it, they) do not change. || 3rd पर्सन प्रोनाउन में कोई बदलाव नहीं होता।"
+   ],
+   "trick": "Rule SON: 1-Subject, 2-Object, 3-No change. || एसओएन नियम: 1-सब्जेक्ट, 2-ऑब्जेक्ट, 3-नो चेंज।"
+  },
+  {
+   "q": "How is Wh- question connected in Indirect speech? || हाउ इज़ Wh- क्वेश्चन कनेक्टेड इन इनडायरेक्ट स्पीच?",
+   "options": [
+    "Using 'whether' || यूज़िंग 'वेदर'",
+    "Using 'that' || यूज़िंग 'दैट'",
+    "Using 'if' || यूज़िंग 'इफ'",
+    "Using same Wh- word || यूज़िंग सेम Wh- वर्ड"
+   ],
+   "answer": "D",
+   "points": [
+    "Wh- word itself acts as conjunction in indirect speech. || Wh- शब्द ही इनडायरेक्ट स्पीच में कंजंक्शन बनता है।",
+    "Neither 'that' nor 'if/whether' is added before Wh- word. || Wh- शब्द से पहले 'दैट' या 'इफ' नहीं लगाते।",
+    "Question word order becomes assertive (Subject + Verb). || वाक्य प्रश्नवाचक से साधारण (सब्जेक्ट + वर्ब) बन जाता है।"
+   ],
+   "trick": "Wh- questions retain the same Wh- word as conjunction. || Wh- प्रश्नों में वही Wh- शब्द ही कंजंक्शन रहता है।"
+  },
+  {
+   "q": "What does 'this' usually change into in Indirect speech? || वाट डज़ 'दिस' यूज़अली चेंज इनटू इन इनडायरेक्ट स्पीच?",
+   "options": [
+    "That || दैट",
+    "These || दीज़",
+    "It || इट",
+    "There || देर"
+   ],
+   "answer": "A",
+   "points": [
+    "Demonstratives like 'this' change to 'that'. || 'दिस' जैसे शब्द 'दैट' में बदल जाते हैं।",
+    "'These' changes to 'those'. || 'दीज़' बदल जाता है 'दोज़' में।",
+    "Words showing nearness convert to words showing distance. || समीपता दर्शाने वाले शब्द दूरी दर्शाने वाले शब्दों में बदलते हैं।"
+   ],
+   "trick": "This becomes That; These becomes Those. || दिस बनता है दैट; दीज़ बनता है दोज़।"
+  },
+  {
+   "q": "What does 'will' change into in Indirect speech? || वाट डज़ 'विल' चेंज इनटू इन इनडायरेक्ट स्पीच?",
+   "options": [
+    "Would || वुड",
+    "Should || शुड",
+    "Could || कुड",
+    "Might || माइट"
+   ],
+   "answer": "A",
+   "points": [
+    "'Will' changes to 'would' in reported speech. || रिपोर्टेड स्पीच में 'विल' 'वुड' में बदलता है।",
+    "'Can' changes to 'could' and 'may' to 'might'. || 'कैन' 'कुड' में और 'मे' 'माइट' में बदलता है।",
+    "Modal verbs shift to their past forms. || मॉडल वर्ब्स अपने पास्ट रूप में शिफ्ट होती हैं।"
+   ],
+   "trick": "Will becomes Would, Can becomes Could. || विल बनता है वुड, कैन बनता है कुड।"
+  },
+  {
+   "q": "If reported statement is a universal truth, its tense: || इफ रिपोर्टेड स्टेटमेंट इज़ अ यूनिवर्सल ट्रूथ, इट्स टेंस:",
+   "options": [
+    "Changes to past || चेंजेज टू पास्ट",
+    "Does not change || डज़ नॉट चेंज",
+    "Changes to perfect || चेंजेज टू परफेक्ट",
+    "Becomes future || बिकम्स फ्यूचर"
+   ],
+   "answer": "B",
+   "points": [
+    "Tense does not change for universal truths or facts. || सार्वभौमिक सत्य या तथ्यों के लिए काल नहीं बदलता।",
+    "Example: 'The earth moves around the sun' stays same. || उदाहरण: 'द अर्थ मूव्स अराउंड द सन' समान रहता है।",
+    "Reporting verb tense does not alter eternal facts. || रिपोर्टिंग वर्ब का काल शाश्वत तथ्यों को नहीं बदलता।"
+   ],
+   "trick": "Universal truth = No tense change! || यूनिवर्सल ट्रूथ = नो टेंस चेंज!"
+  }
+ ]
+}

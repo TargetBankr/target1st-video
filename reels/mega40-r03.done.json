@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "अपना स्कोर बताइए: 5 में से कितने? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 31 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 3",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 40",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "अपना स्कोर बताइए: 5 में से कितने?",
+  "intro_small": "5 प्रश्न · कमेंट में लिखिए",
+  "promo": true,
+  "reel_of": "3/20"
+ },
+ "questions": [
+  {
+   "q": "तीज के त्योहार पर हरियाणा में महिलाएं क्या विशेष कार्य करती हैं?",
+   "options": [
+    "हवन",
+    "दीपदान",
+    "झूला झूलना",
+    "भजन कीर्तन"
+   ],
+   "answer": "C",
+   "points": [
+    "तीज का मुख्य आकर्षण पेड़ों पर झूला झूलना है।",
+    "महिलाएं समूह में लोकगीत गाती हैं।",
+    "यह प्रकृति से जुड़ाव का पर्व है।"
+   ],
+   "trick": "तीज पर झूला झूलना शान।"
+  },
+  {
+   "q": "भारत का सबसे प्राचीन पर्वत कौन सा है जो हिमालय से भी बहुत पुराना है?",
+   "options": [
+    "सतपुड़ा",
+    "विंध्याचल",
+    "अरावली",
+    "पश्चिमी घाट"
+   ],
+   "answer": "C",
+   "points": [
+    "अरावली पर्वत श्रृंखला भारत की सबसे प्राचीन श्रेणी है।",
+    "यह एक अत्यधिक अपरदित अवशिष्ट पर्वत है।",
+    "गुरु शिखर अरावली की सबसे ऊँची चोटी है।"
+   ],
+   "trick": "अरावली सबसे पुराना और हिमालय सबसे नया।"
+  },
+  {
+   "q": "द्रव पारा (Mercury) को सुरक्षित रखने के लिए किस धातु के पात्र का उपयोग होता है?",
+   "options": [
+    "लोहा",
+    "सोना",
+    "चाँदी",
+    "जस्ता"
+   ],
+   "answer": "A",
+   "points": [
+    "लोहा पारे के साथ मिलकर अमलगम नहीं बनाता है।",
+    "इसी कारण पारे को लोहे के बर्तनों में रखा जाता है।",
+    "प्लैटिनम भी पारे के साथ अमलगम नहीं बनाता।"
+   ],
+   "trick": "लोहा + पारा = अमलगम नहीं बनता"
+  },
+  {
+   "q": "लघु हिमालय और शिवालिक के बीच पाई जाने वाली अनुदैर्ध्य घाटियों को क्या कहते हैं?",
+   "options": [
+    "मर्ग",
+    "बुग्याल",
+    "दून",
+    "कयाल"
+   ],
+   "answer": "C",
+   "points": [
+    "पश्चिम में इन घाटियों को दून (जैसे देहरादून) कहा जाता है।",
+    "पूर्व में इन्हें द्वार (जैसे हरिद्वार) कहा जाता है।",
+    "कश्मीर में मर्ग (जैसे गुलमर्ग) घास के मैदान हैं।"
+   ],
+   "trick": "पश्चिम में दून और पूर्व में द्वार।"
+  },
+  {
+   "q": "भारत और भूटान की सीमा भारत के कितने राज्यों को स्पर्श करती है?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": "A",
+   "points": [
+    "भूटान की सीमा भारत के 4 राज्यों को स्पर्श करती है।",
+    "ये 4 राज्य हैं: सिक्किम, पश्चिम बंगाल, असम और अरुणाचल प्रदेश।",
+    "असम की सीमा भूटान से सबसे अधिक लंबी लगती है।"
+   ],
+   "trick": "SAAB (Sikkim, Assam, Arunachal, Bengal)।"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 3,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 31 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 40",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "Present Perfect tense changes into which tense in Indirect speech? || प्रेजेंट परफेक्ट टेंस चेंजेज इनटू व्हिच टेंस इन इनडायरेक्ट स्पीच?",
+   "options": [
+    "Past Perfect || पास्ट परफेक्ट",
+    "Past Continuous || पास्ट कंटीन्यूअस",
+    "Present Continuous || प्रेजेंट कंटीन्यूअस",
+    "Future Perfect || फ्यूचर परफेक्ट"
+   ],
+   "answer": "A",
+   "points": [
+    "Present Perfect (has/have + V3) changes to Past Perfect (had + V3). || प्रेजेंट परफेक्ट 'पास्ट परफेक्ट' में बदलता है।",
+    "Present Perfect Continuous changes to Past Perfect Continuous. || प्रेजेंट परफेक्ट कंटीन्यूअस 'पास्ट परफेक्ट कंटीन्यूअस' में बदलता है।",
+    "All present tenses change to corresponding past tenses. || सभी प्रेजेंट टेंस संबंधित पास्ट टेंस में बदलते हैं।"
+   ],
+   "trick": "Has/Have + V3 turns into Had + V3. || हैज़/हैव + V3 बदलता है हैड + V3 में।"
+  },
+  {
+   "q": "'Yesterday' changes into which phrase in Indirect speech? || 'यस्टरडे' चेंजेज इनटू व्हिच फ्रेज़ इन इनडायरेक्ट स्पीच?",
+   "options": [
+    "The next day || द नेक्स्ट डे",
+    "The previous day || द प्रीवियस डे",
+    "That day || दैट डे",
+    "The following day || द फॉलोइंग डे"
+   ],
+   "answer": "B",
+   "points": [
+    "'Yesterday' changes to 'the previous day' or 'the day before'. || 'यस्टरडे' 'द प्रीवियस डे' में बदलता है।",
+    "'Tomorrow' changes to 'the next day' or 'the following day'. || 'टुमारो' 'द नेक्स्ट डे' में बदलता है।",
+    "These are distance/time word conversions. || ये दूरी और समय के शब्दों का परिवर्तन हैं।"
+   ],
+   "trick": "Yesterday = Previous day; Tomorrow = Next day. || यस्टरडे = प्रीवियस डे; टुमारो = नेक्स्ट डे।"
+  },
+  {
+   "q": "In Yes/No questions, which conjunction connects reported speech? || इन यस/नो क्वेश्चंस, व्हिच कंजंक्शन कनेक्ट्स रिपोर्टेड स्पीच?",
+   "options": [
+    "Because || बिकॉज़",
+    "That || दैट",
+    "Why || व्हाई",
+    "If or whether || इफ या वेदर"
+   ],
+   "answer": "D",
+   "points": [
+    "'If' or 'whether' is used for Yes/No questions. || हां/ना वाले प्रश्नों के लिए 'इफ' या 'वेदर' का प्रयोग होता है।",
+    "Conjunction 'that' is NOT used in interrogatives. || प्रश्नवाचक वाक्यों में 'दैट' का प्रयोग नहीं होता।",
+    "The question format changes into an assertive sentence. || प्रश्न का ढांचा साधारण वाक्य में बदल जाता है।"
+   ],
+   "trick": "Interrogative Yes/No uses If / Whether. || इंटेरोगेटिव यस/नो में इफ या वेदर लगाएं।"
+  },
+  {
+   "q": "In imperative sentences, 'said to' is often changed into: || इन इम्पेरेटिव सेंटेंसेस, 'सेड टू' इज़ ऑफन चेंज़्ड इनटू:",
+   "options": [
+    "Asked or wondered || आस्क्ड या वंडर्ड",
+    "Ordered or requested || ऑर्डर्ड या रिक्वेस्टेड",
+    "Exclaimed or cried || एक्सक्लेम्ड या क्राइड",
+    "Said that || सेड दैट"
+   ],
+   "answer": "B",
+   "points": [
+    "Imperative sentences use ordered, requested, advised, etc. || इम्पेरेटिव वाक्यों में ऑर्डर्ड, रिक्वेस्टेड, एडवाइज्ड आता है।",
+    "The reporting verb reflects the mood of the sentence. || रिपोर्टिंग वर्ब वाक्य के भाव को दर्शाती है।",
+    "Verb infinitive form (to + V1) connects the clause. || (टू + V1) से रिपोर्टेड स्पीच जुड़ती है।"
+   ],
+   "trick": "Imperative = Ordered / Requested / Advised + to V1. || इम्पेरेटिव = ऑर्डर्ड/रिक्वेस्टेड/एडवाइज्ड + टू V1।"
+  },
+  {
+   "q": "If reporting verb is in Present Tense, reported tense: || इफ रिपोर्टिंग वर्ब इज़ इन प्रेजेंट टेंस, रिपोर्टेड टेंस:",
+   "options": [
+    "Does not change || डज़ नॉट चेंज",
+    "Changes to past || चेंजेज टू पास्ट",
+    "Changes to perfect || चेंजेज टू परफेक्ट",
+    "Always changes || ऑलवेज चेंजेज"
+   ],
+   "answer": "A",
+   "points": [
+    "If reporting verb is Present/Future, tense does NOT change. || रिपोर्टिंग वर्ब प्रेजेंट/फ्यूचर में हो तो काल नहीं बदलता।",
+    "Example: 'He says' means reported verb stays in same tense. || उदाहरण: 'ही सेज़' में रिपोर्टेड वर्ब का काल समान रहता है।",
+    "Only pronouns change according to the rule. || केवल प्रोनाउन नियम के अनुसार बदलते हैं।"
+   ],
+   "trick": "Present/Future Reporting Verb = No Tense Change! || प्रेजेंट/फ्यूचर रिपोर्टिंग वर्ब = नो टेंस चेंज!"
+  }
+ ]
+}
