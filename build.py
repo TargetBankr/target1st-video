@@ -136,6 +136,7 @@ import os
 import random
 import re
 
+import clips
 import pen
 import subprocess
 import sys
@@ -2415,6 +2416,13 @@ def main():
     for d in ("audio", "img", "wav"):
         (work / d).mkdir(parents=True, exist_ok=True)
 
+    # own start / middle / end clips (Clips tab on the web page). Fetched before any voice is made.
+    my_clips = None
+    spec = clips.load(a.json_file) if aspect == "wide" else None
+    if spec:
+        my_clips = clips.fetch(spec, work, len(qs), limited=bool(a.limit))
+        steps = clips.strip_steps(steps, my_clips)
+
     print(f"{len(qs)} questions, {len(steps)} steps | theme={theme} layout={'list (reel)' if aspect == 'reel' else layout} format={fmt} aspect={aspect} tts={provider}")
     try:
         add_english(qs, meta, work)
@@ -2493,6 +2501,8 @@ def main():
              "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(mp4)])
 
     sync_report(mp4, t, timeline, meta)
+    if my_clips:
+        chapters, t = clips.join(mp4, my_clips, steps, chapters, t)
 
     title = (f'{meta["title"]} {meta.get("subtitle", "")} | {len(qs)} Questions with Answer & '
              f'Explanation | {meta.get("channel", "Target1st")}')

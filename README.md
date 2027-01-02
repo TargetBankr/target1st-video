@@ -28,6 +28,12 @@ Every video asks viewers to join https://t.me/Target1steverywhere for a free PDF
 
 **The PDFs post themselves** (workflow "Tool · Post free PDFs to Telegram"). Once: add your bot to the channel as admin with "Post messages", and add its token as the repository secret `TELEGRAM_BOT_TOKEN`.
 
+### Your own clips in a long video (Clips tab)
+
+Page: https://targetbankr.github.io/target1st-video/#clips
+
+Upload your videos with the Drive app into the folder **Target1st Clips**, then on the page pick the JSON, the start / middle / end clips and press Build. Record in 1080p, HDR off. Start and end clips replace the AI intro and outro; a middle clip plays after the question number you give. Clips stay in Drive and are never added to the repo. One-time setup: `tools/drive_clips.gs`. Clip choices are saved in `clips/<name>.clips.json`, and a later build of the same JSON uses them again.
+
 ## 3 · Post to Instagram
 
 **3 · Post to Instagram** runs every hour and posts finished reels and stories in these slots (India time):

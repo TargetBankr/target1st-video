@@ -40,6 +40,8 @@ main{max-width:760px;margin:0 auto;padding:12px 16px 60px}
 .btn.ok{color:var(--ok);border-color:var(--ok)}
 video{width:100%;max-height:420px;border-radius:10px;background:#000;margin-top:10px}
 .meta{color:var(--mute);font-size:12px;margin-top:4px}
+.full{width:100%;flex:none;margin:6px 0}input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.mid{margin:6px 0;flex-wrap:nowrap}.mid select{flex:1 1 0}.mid input[type=number]{width:70px}
 .empty{color:var(--mute);text-align:center;padding:40px 0}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:99px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
 #toast.on{opacity:1}
@@ -47,7 +49,9 @@ video{width:100%;max-height:420px;border-radius:10px;background:#000;margin-top:
 </head>
 <body>
 <header>
-  <h1><b>Target1st</b> Reels <small id="count"></small></h1>
+  <h1><b>Target1st</b> Studio <small id="count"></small></h1>
+  <div class="seg" id="tabs" style="margin-bottom:8px;width:max-content"><button data-t="reels" class="on">Reels</button><button data-t="clips">Clips</button></div>
+  <div id="reelTools">
   <div class="row">
     <select id="group"></select>
     <input id="q" type="search" placeholder="Search caption…">
@@ -57,8 +61,10 @@ video{width:100%;max-height:420px;border-radius:10px;background:#000;margin-top:
     <label class="tg"><input type="checkbox" id="hide"> Hide done</label>
     <label class="tg" id="extraWrap" hidden><input type="checkbox" id="extra" checked> Add links line</label>
   </div>
+  </div>
 </header>
 <main id="list"><p class="empty">Loading…</p></main>
+<main id="clipsView" hidden></main>
 <div id="toast"></div>
 <script>
 const $ = s => document.querySelector(s);
@@ -139,5 +145,6 @@ fetch("reels.json?" + Date.now()).then(r => r.json()).then(d => {
   render();
 }).catch(() => { $("#list").innerHTML = '<p class="empty">Could not load the list. Run “Tool · Update reel list page” in Actions.</p>'; });
 </script>
+<script src="clips.js"></script>
 </body>
 </html>

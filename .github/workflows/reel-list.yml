@@ -14,7 +14,7 @@ on:
     - cron: "23 */2 * * *"
   push:
     branches: [main]
-    paths: ["site/index.html", "tools/make_reel_list.py", ".github/workflows/reel-list.yml"]
+    paths: ["site/**", "tools/make_reel_list.py", ".github/workflows/reel-list.yml"]
 
 permissions:
   contents: read

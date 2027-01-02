@@ -247,7 +247,7 @@ jobs:
 
       - name: Install Python packages
         if: steps.find.outputs.build == 'true'
-        run: pip install edge-tts playwright segno numpy opencv-python-headless
+        run: pip install edge-tts playwright segno numpy opencv-python-headless gdown
 
       - name: Browser check
         if: steps.find.outputs.build == 'true'
