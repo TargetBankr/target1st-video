@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "परीक्षा जैसे 5 प्रश्न, तैयार हैं? आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 32 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 19",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 41",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "परीक्षा जैसे 5 प्रश्न, तैयार हैं?",
+  "intro_small": "जवाब सोचिए · स्कोर बताइए",
+  "promo": true,
+  "reel_of": "19/20"
+ },
+ "questions": [
+  {
+   "q": "What does 'can' change into in reported speech? || वाट डज़ 'कैन' चेंज इनटू इन रिपोर्टेड स्पीच?",
+   "options": [
+    "Should || शुड",
+    "Would || वुड",
+    "Could || कुड",
+    "Might || माइट"
+   ],
+   "answer": "C",
+   "points": [
+    "'Can' changes to 'could' when reporting in past tense. || पास्ट रिपोर्टिंग वर्ब होने पर 'कैन' 'कुड' में बदलता है।",
+    "'May' changes to 'might'. || 'मे' 'माइट' में बदलता है।",
+    "'Must' often changes to 'had to'. || 'मस्ट' अक्सर 'हैड टू' में बदलता है।"
+   ],
+   "trick": "Can -> Could, May -> Might, Must -> Had to. || कैन -> कुड, मे -> माइट, मस्ट -> हैड टू।"
+  },
+  {
+   "q": "Which of the following nouns always takes a singular verb? || व्हिच ऑफ द फॉलोइंग नाउंस ऑलवेज़ टेक्स अ सिंगुलर वर्ब?",
+   "options": [
+    "Furniture || फर्नीचर",
+    "Cattle || कैटल",
+    "People || पीपल",
+    "Scissors || सिज़र्स"
+   ],
+   "answer": "A",
+   "points": [
+    "Furniture is an uncountable noun and always takes a singular verb. || फर्नीचर इज़ एन अनकाउंटेबल नाउन एंड ऑलवेज़ टेक्स अ सिंगुलर वर्ब।",
+    "Cattle and people are plural nouns taking plural verbs. || कैटल एंड पीपल आर प्लूरल नाउंस टेकिंग प्लूरल वर्ब्स।",
+    "Scissors is always used in plural form. || सिज़र्स इज़ ऑलवेज़ यूज़्ड इन प्लूरल फॉर्म।"
+   ],
+   "trick": "Uncountable nouns (furniture, luggage, news) take singular verb. || अनकाउंटेबल नाउंस (फर्नीचर, लगेज, न्यूज) टेक सिंगुलर वर्ब।"
+  },
+  {
+   "q": "What is the collective noun for a group of wolves? || व्हॉट इज़ द कलेक्टिव नाउन फॉर अ ग्रुप ऑफ वोल्व्स?",
+   "options": [
+    "Swarm || स्वॉर्म",
+    "Flock || फ्लॉक",
+    "Pack || पैक",
+    "Shoal || शोअल"
+   ],
+   "answer": "C",
+   "points": [
+    "A group of wolves or dogs hunting together is called a pack. || अ ग्रुप ऑफ वोल्व्स और डॉग्स हंटिंग टुगेदर इज़ कॉल्ड अ पैक।",
+    "A group of birds or sheep is called a flock. || अ ग्रुप ऑफ बर्ड्स और शीप इज़ कॉल्ड अ फ्लॉक।",
+    "A group of insects or bees is called a swarm. || अ ग्रुप ऑफ इंसेक्ट्स और बीज़ इज़ कॉल्ड अ स्वॉर्म।"
+   ],
+   "trick": "Wolves hunt together in a Pack! || वोल्व्स हंट टुगेदर इन अ पैक!"
+  },
+  {
+   "q": "What is the correct plural form of the noun 'Ox'? || व्हॉट इज़ द करेक्ट प्लूरल फॉर्म ऑफ द नाउन 'ऑक्स'?",
+   "options": [
+    "Oxen || ऑक्सेन",
+    "Oxes || ऑक्सेस",
+    "Oxs || ऑक्सस",
+    "Oxens || ऑक्सेन्स"
+   ],
+   "answer": "A",
+   "points": [
+    "The plural of ox is oxen, formed by adding '-en'. || द प्लूरल ऑफ ऑक्स इज़ ऑक्सेन, फॉर्म्ड बाय एडिंग '-एन'।",
+    "Child becomes children in the plural form. || चाइल्ड बिकम्स चिल्ड्रेन इन द प्लूरल फॉर्म।",
+    "Foot becomes feet and goose becomes geese in the plural form. || फुट बिकम्स फीट एंड गूस बिकम्स गीज इन द प्लूरल फॉर्म।"
+   ],
+   "trick": "Ox becomes Oxen, Child becomes Children. || ऑक्स बिकम्स ऑक्सेन, चाइल्ड बिकम्स चिल्ड्रेन।"
+  },
+  {
+   "q": "Which category of noun does 'Honesty' belong to? || व्हिच कैटेगरी ऑफ नाउन डज़ 'ऑनेस्टी' बिलोंग टू?",
+   "options": [
+    "Material Noun || मटीरियल नाउन",
+    "Proper Noun || प्रॉपर नाउन",
+    "Collective Noun || कलेक्टिव नाउन",
+    "Abstract Noun || एब्स्ट्रेक्ट नाउन"
+   ],
+   "answer": "D",
+   "points": [
+    "Honesty is a quality that cannot be touched, so it is an Abstract Noun. || ऑनेस्टी इज़ अ क्वालिटी दैट कैननॉट बी टच्ड, सो इट इज़ एन एब्स्ट्रेक्ट नाउन।",
+    "Proper Noun refers to a specific name of a person, place, or thing. || प्रॉपर नाउन रिफर्स टू अ स्पेसिफिक नेम ऑफ अ पर्सन, प्लेस, और थिंग।",
+    "Material Noun refers to matter or substance like gold, iron. || मटीरियल नाउन रिफर्स टू मैटर और सब्सटेंस लाइक गोल्ड, आयरन।"
+   ],
+   "trick": "Qualities, feelings, and ideas are Abstract Nouns. || क्वालिटीज़, फीलिंग्स, एंड आइडियाज आर एब्स्ट्रेक्ट नाउंस।"
+  }
+ ]
+}

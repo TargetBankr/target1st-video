@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "पहले जवाब सोचिए, फिर मिलाइए! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 32 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 17",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 41",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "पहले जवाब सोचिए, फिर मिलाइए!",
+  "intro_small": "5 प्रश्न · आख़िर तक देखिए",
+  "promo": true,
+  "reel_of": "17/20"
+ },
+ "questions": [
+  {
+   "q": "मोरनी पहाड़ियों की औसत ऊँचाई लगभग कितनी मानी जाती है?",
+   "options": [
+    "1220 मीटर",
+    "950 मीटर",
+    "650 मीटर",
+    "1500 मीटर"
+   ],
+   "answer": "A",
+   "points": [
+    "मोरनी पहाड़ियों की औसत ऊँचाई लगभग 1220 मीटर है।",
+    "इस पहाड़ी क्षेत्र की सबसे ऊँची चोटी करोह (1514 मीटर) है।",
+    "यह क्षेत्र शिवालिक पर्वतमाला की बाह्य तलहटी का हिस्सा है।"
+   ],
+   "trick": "मोरनी की औसत ऊँचाई बारहा सौ बीस (1220) मीटर।"
+  },
+  {
+   "q": "ऐतिहासिक 'तोशाम अभिलेख' किस पहाड़ी से प्राप्त हुआ है?",
+   "options": [
+    "तोशाम पहाड़ी",
+    "ढोसी पहाड़ी",
+    "मोरनी पहाड़ी",
+    "कोटला पहाड़ी"
+   ],
+   "answer": "A",
+   "points": [
+    "तोशाम अभिलेख भिवानी की तोशाम पहाड़ी की चट्टान पर उत्कीर्ण है।",
+    "यह अभिलेख गुप्त काल (चौथी-पाँचवीं शताब्दी) से संबंधित है।",
+    "इसमें आचार्य सोमत्रात और विष्णु मंदिर निर्माण का उल्लेख है।"
+   ],
+   "trick": "तोशाम नाम से ही तोशाम पहाड़ी का अभिलेख।"
+  },
+  {
+   "q": "सफेद थोथा (White Vitriol) का रासायनिक सूत्र क्या है?",
+   "options": [
+    "FeSO4.7H2O",
+    "ZnSO4.7H2O",
+    "CuSO4.5H2O",
+    "Na2SO4.10H2O"
+   ],
+   "answer": "B",
+   "points": [
+    "सफेद थोथा का रासायनिक सूत्र ZnSO4.7H2O (जिंक सल्फेट) है।",
+    "जिंक के लवण सामान्यतः सफेद रंग के होते हैं।",
+    "इसमें भी क्रिस्टलन जल के 7 अणु होते हैं।"
+   ],
+   "trick": "Zn (जिंक) = सफेद (White)"
+  },
+  {
+   "q": "संगमरमर और चूना पत्थर का रासायनिक सूत्र क्या है?",
+   "options": [
+    "CaO",
+    "CaCO3",
+    "Ca(OH)2",
+    "CaCl2"
+   ],
+   "answer": "B",
+   "points": [
+    "संगमरमर, चूना पत्थर और चॉक तीनों का सूत्र CaCO3 (कैल्शियम कार्बोनेट) है।",
+    "अंडे का बाहरी छिलका भी मुख्य रूप से इसी का बना होता है।",
+    "तप्त करने पर यह CaO और CO2 में टूट जाता है।"
+   ],
+   "trick": "पत्थर / मार्बल = CaCO3 (कैल्शियम कार्बोनेट)"
+  },
+  {
+   "q": "वर्ष 2017 में हरियाणा में कौन-से दो नए प्रशासनिक मंडल बनाए गए?",
+   "options": [
+    "करनाल और फरीदाबाद",
+    "जींद और सिरसा",
+    "अंबाला और हिसार",
+    "रेवाड़ी और पलवल"
+   ],
+   "answer": "A",
+   "points": [
+    "वर्ष 2017 में करनाल और फरीदाबाद को नए मंडल का दर्जा दिया गया।",
+    "इसके बाद हरियाणा में मंडलों की संख्या 4 से बढ़कर 6 हो गई।",
+    "करनाल मंडल में करनाल, पानीपत और कैथल जिले आते हैं।"
+   ],
+   "trick": "2017 में नए मंडल = क-फ (करनाल + फरीदाबाद)"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "channel": "Target1st",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+0%",
+  "countdown": 3,
+  "intro": "सिर्फ़ 1 मिनट, 5 प्रश्न! आख़िर तक देखिए और अपना स्कोर कमेंट में बताइए।",
+  "outro": "रोज़ ऐसे प्रश्नों के लिए Target1st को फॉलो करें।",
+  "outro_show": "फॉलो करें",
+  "theme": "royal",
+  "layout": "grid",
+  "format": "quiz",
+  "tts": "gemini",
+  "sarvam_model": "bulbul:v4-flash",
+  "sarvam_speaker": "roopa_hi_narration",
+  "checkpoint_every": 10,
+  "checkpoint_secs": 5,
+  "qr": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "pronounce": {
+   "RBI": "आर बी आई",
+   "SBI": "एस बी आई",
+   "UPSC": "यू पी एस सी",
+   "GDP": "जी डी पी",
+   "CAG": "कैग",
+   "SSC": "एस एस सी",
+   "GS": "जी एस",
+   "CGL": "सी जी एल",
+   "CHSL": "सी एच एस एल",
+   "MTS": "एम टी एस",
+   "GD": "जी डी"
+  },
+  "key_slot": 4,
+  "filler_lines": [],
+  "filler_every": [
+   7,
+   8
+  ],
+  "speech_prep": true,
+  "speech_prep_key_slot": 2,
+  "gemini_voice": "Puck",
+  "gemini_speed": 1.15,
+  "gemini_models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "gemini_batch": 2,
+  "title": "Haryana Group D Practice Set 32 (Haryana GK, Indian GK, Science, Hindi, English) · भाग 20",
+  "subtitle": "MEGA REVISION HARYANA GROUP D - 41",
+  "promo_items": [
+   {
+    "url": "https://target1st.in/products/hrn-hi/",
+    "label": "EBOOK (ALL SUBJECTS)"
+   },
+   {
+    "url": "https://prep.target1st.in/app/haryana-group-d",
+    "label": "MOCK PAPER"
+   }
+  ],
+  "promo_title": "नोट्स और मॉक टेस्ट के लिए स्कैन कीजिए",
+  "aspect": "reel",
+  "max_points": 2,
+  "intro_show": "सिर्फ़ 1 मिनट, 5 प्रश्न!",
+  "intro_small": "अपनी तैयारी जाँचिए",
+  "promo": true,
+  "reel_of": "20/20"
+ },
+ "questions": [
+  {
+   "q": "What is the correct possessive form for a non-living object like 'Table'? || व्हॉट इज़ द करेक्ट पजेसिव फॉर्म फॉर अ नॉन-लिविंग ऑब्जेक्ट लाइक 'टेबल'?",
+   "options": [
+    "Tables leg || टेबल लेग",
+    "Table's leg || टेबल्स लेग",
+    "Leg of the table || लेग ऑफ द टेबल",
+    "Table leg's || टेबल लेग्स"
+   ],
+   "answer": "C",
+   "points": [
+    "Apostrophe 's' is not used with non-living things; use 'of' instead. || एपोस्ट्रोफी 's' इज़ नॉट यूज़्ड विद नॉन-लिविंग थिंग्स; यूज़ 'ऑफ' इंसटीड।",
+    "Living beings take apostrophe 's', e.g., Ram's book. || लिविंग बीइंग्स टेक एपोस्ट्रोफी 's', जैसे, राम्स बुक।",
+    "Time, distance, and weight can take apostrophe 's' even if non-living. || टाइम, डिस्टेंस, एंड वेट कैन टेक एपोस्ट्रोफी 's' ईवन इफ नॉन-लिविंग।"
+   ],
+   "trick": "Non-living things prefer 'of' over apostrophe 's'! || नॉन-लिविंग थिंग्स प्रेफर 'ऑफ' ओवर एपोस्ट्रोफी 's'!"
+  },
+  {
+   "q": "Which of the following nouns is always used in the plural form? || व्हिच ऑफ द फॉलोइंग नाउंस इज़ ऑलवेज़ यूज़्ड इन द प्लूरल फॉर्म?",
+   "options": [
+    "Scenery || सीनरी",
+    "Advice || एडवाइस",
+    "Information || इंफॉर्मेशन",
+    "Spectacles || स्पेक्टेकल्स"
+   ],
+   "answer": "D",
+   "points": [
+    "Spectacles consists of two identical parts and is always plural. || स्पेक्टेकल्स कंसिस्ट्स ऑफ टू आइडेंटिकल पार्ट्स एंड इज़ ऑलवेज़ प्लूरल।",
+    "Advice, Information, and Scenery are uncountable singular nouns. || एडवाइस, इंफॉर्मेशन, एंड सीनरी आर अनकाउंटेबल सिंगुलर नाउंस।",
+    "To make spectacles singular, use 'a pair of spectacles'. || टू मेक स्पेक्टेकल्स सिंगुलर, यूज़ 'अ पेयर ऑफ स्पेक्टेकल्स'।"
+   ],
+   "trick": "Two-part items (spectacles, scissors, trousers) are always plural. || टू-पार्ट आइटम्स आर ऑलवेज़ प्लूरल।"
+  },
+  {
+   "q": "What is the correct plural form of the noun 'Criterion'? || व्हॉट इज़ द करेक्ट प्लूरल फॉर्म ऑफ द नाउन 'क्राइटेरियन'?",
+   "options": [
+    "Criteriones || क्राइटेरियन्स",
+    "Criterions || क्राइटेरियन्स",
+    "Criterias || क्राइटेरियास",
+    "Criteria || क्राइटेरिया"
+   ],
+   "answer": "D",
+   "points": [
+    "Nouns ending in -on of Greek origin change -on to -a in plural. || नाउंस एंडिंग इन -ऑन ऑफ ग्रीक ओरिजिन चेंज -ऑन टू -ए इन प्लूरल।",
+    "Phenomenon becomes phenomena in the plural form. || फिनोमिनाॉन बिकम्स फिनोमिना इन द प्लूरल फॉर्म।",
+    "Criterion is singular while criteria is plural. || क्राइटेरियन इज़ सिंगुलर व्हाइल क्राइटेरिया इज़ प्लूरल।"
+   ],
+   "trick": "Greek '-on' becomes '-a' in plural (Criterion -> Criteria). || ग्रीक '-ऑन' बिकम्स '-ए' इन प्लूरल (क्राइटेरियन -> क्राइटेरिया)।"
+  },
+  {
+   "q": "What is the correct plural form of 'Commander-in-chief'? || व्हॉट इज़ द करेक्ट प्लूरल फॉर्म ऑफ 'कमांड-इन-चीफ'?",
+   "options": [
+    "Commanders-in-chief || कमांडर्स-इन-चीफ",
+    "Commander-in-chiefs || कमांडर-इन-चीफ्स",
+    "Commanders-in-chiefs || कमांडर्स-इन-चीफ्स",
+    "Commander-ins-chief || कमांडर-इन्स-चीफ"
+   ],
+   "answer": "A",
+   "points": [
+    "In compound nouns, plural 's' is added to the root word. || इन कंपाउंड नाउंस, प्लूरल 's' इज़ एडेड टू द रूट वर्ड।",
+    "Passer-by becomes passers-by in plural form. || पासर-बाय बिकम्स पासर्स-बाय इन प्लूरल फॉर्म।",
+    "Son-in-law becomes sons-in-law in plural form. || सन-इन-लॉ बिकम्स संस-इन-लॉ इन प्लूरल फॉर्म।"
+   ],
+   "trick": "Add 's' to the main/principal word in compound nouns. || ऐड 's' टू द मेन/प्रिंसिपल वर्ड इन कंपाउंड नाउंस।"
+  },
+  {
+   "q": "Which of the following nouns is plural in form but singular in meaning? || व्हिच ऑफ द फॉलोइंग नाउंस इज़ प्लूरल इन फॉर्म बट सिंगुलर इन मीनिंग?",
+   "options": [
+    "Police || पुलिस",
+    "Trousers || ट्राउज़र्स",
+    "Cattle || कैटल",
+    "Mathematics || मैथमेटिक्स"
+   ],
+   "answer": "D",
+   "points": [
+    "Mathematics ends in 's' but refers to a single subject, taking a singular verb. || मैथमेटिक्स एंड्स इन 's' बट रिफर्स टू अ सिंगल सब्जेक्ट, टेकिंग अ सिंगुलर वर्ब।",
+    "Physics, News, Innings, and Rickets also take singular verbs. || फिजिक्स, न्यूज, इनिंग्स, एंड रिकेट्स ऑल्सो टेक सिंगुलर वर्ब्स।",
+    "Trousers, Cattle, and Police take plural verbs. || ट्राउज़र्स, कैटल, एंड पुलिस टेक प्लूरल वर्ब्स।"
+   ],
+   "trick": "Subjects ending in '-ics' are singular in meaning! || सब्जेक्ट्स एंडिंग इन '-िक्स' आर सिंगुलर इन मीनिंग!"
+  }
+ ]
+}
